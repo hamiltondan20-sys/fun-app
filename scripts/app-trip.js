@@ -915,7 +915,16 @@ function getBlueprintTopPlaces() {
       }
 
       // When stops are registered places, describe the route from their real distances.
-      const longestMove = (day.item?.timeline || [])
+      // Days with guide places: compare every pair of stops, since open time can sit between two of them.
+      // A stop with no location could be anywhere, so then nothing is said about the whole day.
+      const isGuideDay = namedStops.some((step) => window.HB_GUIDE_PLACES?.isGuideStop(step));
+      const spreadKm = isGuideDay ? window.HB_GUIDE_PLACES.spreadKm(namedStops) : null;
+      if (spreadKm !== null) {
+        return spreadKm < 2.5
+          ? `All named stops are within about ${spreadKm} km of each other, so most of the day can be on foot.`
+          : `The farthest stops are about ${spreadKm} km apart in a straight line, so plan some public transport or a taxi.`;
+      }
+      const longestMove = isGuideDay ? null : (day.item?.timeline || [])
         .filter((step) => step.travelFromPrevious?.distanceKm != null)
         .sort((left, right) => right.travelFromPrevious.distanceKm - left.travelFromPrevious.distanceKm)[0];
       if (longestMove) {
@@ -7146,11 +7155,34 @@ function getBlueprintTopPlaces() {
       if (!hbState.currentTrip || isResearchedTrip(hbState.currentTrip)) return 0;
       const guide = window.HB_GUIDE_PLACES?.lookup(destination, () => {
         if (hbState.appState.destination !== destination || !hbState.currentTrip) return;
+        // The locations arrived while a new trip was still being built: build it again, grouped by location.
+        // A trip already on screen or saved is never rearranged.
+        if (hbState.activePanelId === "thinking-panel") {
+          hbState.currentTrip = buildGeneratedTrip();
+          hbState.liveDraftTrip = cloneData(hbState.currentTrip);
+          renderTrip();
+          return;
+        }
         // Redraw the plan only when a stop gained its pin number.
         if (window.HB_GUIDE_PLACES.connect(hbState.currentTrip, window.HB_GUIDE_PLACES.lookup(destination).places)) renderTrip();
         else renderTripMap();
       });
       return guide?.state === "ready" ? window.HB_GUIDE_PLACES.connect(hbState.currentTrip, guide.places) : 0;
+    }
+
+    // Distance from the stop just before, for stops with guide locations. Worked out on every draw, so it stays
+    // right when stops are added, removed or reordered. Nothing is claimed across a stop with no location.
+    function refreshGuideTravel(trip) {
+      if (!trip || isResearchedTrip(trip)) return;
+      (trip.days || []).forEach((day) => {
+        (day.item?.timeline || []).forEach((step, index, timeline) => {
+          const [from, to] = [timeline[index - 1]?.place, step.place];
+          if (!window.HB_GUIDE_PLACES?.isGuideStop(step)) return;
+          if (from?.snapshot && to?.snapshot) {
+            step.travelFromPrevious = describeTravel({ id: from.id, coordinates: from.snapshot }, { id: to.id, coordinates: to.snapshot });
+          } else delete step.travelFromPrevious;
+        });
+      });
     }
 
     function renderTrip() {
@@ -7159,6 +7191,7 @@ function getBlueprintTopPlaces() {
       }
       tidyTripWording(hbState.currentTrip);
       connectGuideStops();
+      refreshGuideTravel(hbState.currentTrip);
       refreshJournalView();
       // Once a trip has been built or restored here, every edit re-renders, so this keeps the browser copy current.
       if (hbState.tripAutosaveEnabled) {

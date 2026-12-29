@@ -1594,6 +1594,8 @@ function updatePrimaryCta() {
         setActivePanel("build-panel");
         return;
       }
+      // Load the city's place locations while the visitor reviews the summary, so the plan can use them.
+      window.HB_GUIDE_PLACES?.lookup(hbState.appState.destination);
       renderBlueprint();
       setActivePanel("blueprint-panel");
     }

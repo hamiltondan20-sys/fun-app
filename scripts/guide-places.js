@@ -104,6 +104,90 @@
     return places.slice().sort((a, b) => reach(a) - reach(b)).slice(0, Math.max(1, Math.ceil(places.length * 0.8)));
   }
 
+  function distanceKm(a, b) {
+    const radians = (value) => (value * Math.PI) / 180;
+    const x = radians(b.lng - a.lng) * Math.cos(radians((a.lat + b.lat) / 2));
+    return Math.hypot(x, radians(b.lat - a.lat)) * 6371;
+  }
+
+  // The greatest distance between any two of these stops, to one decimal; null if one has no location.
+  function spreadKm(steps) {
+    const points = (steps || []).map((step) => step?.place?.snapshot);
+    if (points.length < 2 || points.some((point) => !Number.isFinite(point?.lat) || !Number.isFinite(point?.lng))) return null;
+    const longest = Math.max(...points.flatMap((a, index) => points.slice(index + 1).map((b) => distanceKm(a, b))));
+    return Math.max(0.1, Math.round(longest * 10) / 10);
+  }
+
+  const unique = (...lists) => [...new Set(lists.flat().filter((name) => typeof name === "string" && name))];
+  // Each day: its headline sight comes first, then the stops chosen to sit near it, by the list they come from.
+  const DAY_SLOTS = [
+    { breakfast: "breakfasts", lunch: "lunches", second: "sights", dinner: "dinners" },
+    { lunch: "lunches", second: "sights", evening: "bars" },
+    { lunch: "lunches", second: "sights", dinner: "dinners" },
+    { breakfast: "breakfasts", lunch: "lunches", second: "sights", dinner: "dinners" },
+    { breakfast: "breakfasts", lunch: "lunches", coffee: "coffees" }
+  ];
+  const RANK_KM = 0.12; // How much farther a place may be to be chosen over the next one in the guide's list.
+  // How far a stop may be from the rest of its day. Past this, the plan says "lunch near ..." instead.
+  const REACH_KM = { breakfast: 2, lunch: 2, coffee: 2, dinner: 4, evening: 4 };
+  const NEARBY = { breakfast: "breakfast", lunch: "lunch", coffee: "coffee", dinner: "dinner", evening: "evening drinks" };
+
+  // Five days from a guide's own lists: headline sights in the guide's order, and around each one the
+  // nearest places that no other day uses. A place without a location can still headline a day, but isn't
+  // suggested as "nearby". Returns null when there's too little to group.
+  function planDays(detail, places) {
+    const located = new Map((places || []).map((place) => [place.name, place]));
+    const food = unique(detail.bestBreakfast, detail.bestLunch, detail.bestDinner, detail.bestRestaurants, detail.bestCocktails, detail.bestBakeries, detail.bestCoffee);
+    const isSight = (name) => (located.has(name) ? !isFood(located.get(name)) : true) && !food.includes(name);
+    const eats = (name) => food.includes(name) || (located.has(name) && isFood(located.get(name)));
+    const pools = {
+      sights: unique(detail.bestFirstTimers, detail.bestAttractions, detail.bestUnique, detail.bestCouples, detail.bestSolo, detail.bestKids, detail.bestBudget, detail.bestLuxury).filter(isSight),
+      breakfasts: unique(detail.bestBreakfast, detail.bestBakeries, detail.bestCoffee),
+      lunches: unique(detail.bestLunch, detail.bestRestaurants, (detail.bestBudget || []).filter(eats)),
+      dinners: unique(detail.bestDinner, detail.bestRestaurants, (detail.bestLuxury || []).filter(eats)),
+      bars: unique(detail.bestCocktails, detail.bestDinner),
+      coffees: unique(detail.bestCoffee, detail.bestBakeries, detail.bestBreakfast)
+    };
+    if (pools.sights.length < DAY_SLOTS.length || pools.sights.filter((name) => located.has(name)).length < 4 || ["breakfasts", "lunches", "dinners"].some((pool) => !pools[pool].length)) return null;
+
+    const headlines = pools.sights.slice(0, DAY_SLOTS.length);
+    const used = new Set(headlines);
+    const days = headlines.map((headline) => ({ headline }));
+    const centerOf = (items) => ({ lat: items.reduce((sum, item) => sum + item.lat, 0) / items.length, lng: items.reduce((sum, item) => sum + item.lng, 0) / items.length });
+    // A day sits where its located stops are. A headline sight without a location is taken to be central.
+    const middle = centerOf(overview(places).slice(0, 5));
+    const dayCenter = (day) => {
+      const known = Object.values(day).map((name) => located.get(name)).filter(Boolean);
+      return known.length ? centerOf(known) : middle;
+    };
+    // Settle the closest pairings first across all days, so one day can't take a place that suits another better.
+    const fill = (slots) => {
+      const centers = days.map(dayCenter);
+      const choices = slots.flatMap(({ dayIndex, slot, pool }) => pools[pool].map((name, rank) => ({ dayIndex, slot, name, rank, place: located.get(name) })))
+        .filter((choice) => choice.place)
+        .map((choice) => ({ ...choice, distance: distanceKm(centers[choice.dayIndex], choice.place) }))
+        .filter((choice) => choice.distance <= (REACH_KM[choice.slot] || Infinity));
+      choices.sort((x, y) => (x.distance + x.rank * RANK_KM) - (y.distance + y.rank * RANK_KM));
+      choices.forEach(({ dayIndex, slot, name }) => {
+        if (days[dayIndex][slot] || used.has(name)) return;
+        days[dayIndex][slot] = name;
+        used.add(name);
+      });
+      // Nothing suitable left: say where to look instead of repeating a place or crossing the city.
+      slots.filter(({ dayIndex, slot }) => !days[dayIndex][slot]).forEach(({ dayIndex, slot }) => {
+        const headline = days[dayIndex].headline;
+        days[dayIndex][slot] = slot === "second"
+          ? pools.sights.find((name) => !used.has(name)) || `Time around ${headline.replace(/\s*\(.*?\)/g, "")}`
+          : `${NEARBY[slot]} near ${headline.replace(/\s*\(.*?\)/g, "")}`;
+        used.add(days[dayIndex][slot]);
+      });
+    };
+    const slotsFor = (...names) => DAY_SLOTS.flatMap((slots, dayIndex) => names.filter((name) => slots[name]).map((slot) => ({ dayIndex, slot, pool: slots[slot] })));
+    // Dinners and bars have the shortest lists, so they choose before lunches and cafés.
+    [["second"], ["dinner", "evening"], ["lunch"], ["breakfast", "coffee"]].forEach((names) => fill(slotsFor(...names)));
+    return days;
+  }
+
   const cities = new Map();
   let index = null;
   const fetchJson = async (file) => {
@@ -112,10 +196,14 @@
     return response.json();
   };
 
-  // What is known now: { state: "loading" | "ready", places }. `onReady` runs once, when a first request finishes.
+  // What is known now: { state: "loading" | "ready", places }. While loading, the latest `onReady` is called when it finishes.
   function lookup(destination, onReady) {
-    if (cities.has(destination)) return cities.get(destination);
-    const entry = { state: "loading", places: [] };
+    if (cities.has(destination)) {
+      const known = cities.get(destination);
+      if (known.state === "loading" && onReady) known.onReady = onReady;
+      return known;
+    }
+    const entry = { state: "loading", places: [], onReady };
     cities.set(destination, entry);
     (async () => {
       try {
@@ -128,10 +216,13 @@
         cities.delete(destination);
       }
       entry.state = "ready";
-      onReady?.();
+      entry.onReady?.();
     })();
     return entry;
   }
 
-  root.HB_GUIDE_PLACES = { kindOf, isFood, isGuideStop, remaining, suggestMinutes, insertIndex, placeNamedIn, connect, buildStep, overview, lookup };
+  // Places already loaded for a city given by name alone ("Prague"), for building a plan without waiting.
+  const loadedFor = (cityName) => [...cities].find(([key, entry]) => entry.state === "ready" && (key === cityName || key.startsWith(`${cityName},`)))?.[1].places || [];
+
+  root.HB_GUIDE_PLACES = { kindOf, isFood, isGuideStop, remaining, suggestMinutes, insertIndex, placeNamedIn, connect, buildStep, overview, planDays, distanceKm, spreadKm, lookup, loadedFor };
 })(typeof window !== "undefined" ? window : globalThis);

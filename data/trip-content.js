@@ -698,31 +698,47 @@ function getGuideDetailForTripCity(city) {
       const cocktails = uniqueList(detail.bestCocktails, detail.bestCouples, detail.bestLuxury);
       const lighterStops = uniqueList(detail.bestUnique, detail.bestBudget, detail.bestSolo, detail.bestKids);
 
-      const openingBreakfast = getIndexedValue(breakfasts, 0, `${city} breakfast start`);
-      const openingAttraction = getIndexedValue(attractions, 0, `${areas[0]} walk`);
-      const openingLunch = getIndexedValue(lunches, 0, `${areas[0]} lunch`);
-      const openingDinner = getIndexedValue(dinners, 0, `${areas[0]} dinner`);
+      // In cities whose guide places have map locations, each day is grouped around its headline sight.
+      const loadedPlaces = window.HB_GUIDE_PLACES?.loadedFor(city) || [];
+      const grouped = loadedPlaces.length ? window.HB_GUIDE_PLACES.planDays(detail, loadedPlaces) : null;
 
-      const dayTwoAttraction = getIndexedValue(attractions, 1, openingAttraction);
-      const dayTwoLunch = getIndexedValue(lunches, 1, openingLunch);
-      const dayTwoFollowThrough = getIndexedValue(lighterStops, 0, `${areas[1] || areas[0]} walk`);
-      const dayTwoEvening = getIndexedValue(cocktails, 0, getIndexedValue(dinners, 1, openingDinner));
+      const openingBreakfast = grouped?.[0].breakfast || getIndexedValue(breakfasts, 0, `${city} breakfast start`);
+      const openingAttraction = grouped?.[0].headline || getIndexedValue(attractions, 0, `${areas[0]} walk`);
+      const openingLunch = grouped?.[0].lunch || getIndexedValue(lunches, 0, `${areas[0]} lunch`);
+      const openingDinner = grouped?.[0].dinner || getIndexedValue(dinners, 0, `${areas[0]} dinner`);
 
-      const dayThreeAttraction = getIndexedValue(attractions, 2, dayTwoAttraction);
-      const dayThreeLunch = getIndexedValue(lunches, 2, dayTwoLunch);
-      const dayThreeFollowThrough = getIndexedValue(lighterStops, 1, `${areas[2] || areas[1] || areas[0]} neighborhood time`);
-      const dayThreeDinner = getIndexedValue(dinners, 2, openingDinner);
+      const dayTwoAttraction = grouped?.[1].headline || getIndexedValue(attractions, 1, openingAttraction);
+      const dayTwoLunch = grouped?.[1].lunch || getIndexedValue(lunches, 1, openingLunch);
+      const dayTwoFollowThrough = grouped?.[1].second || getIndexedValue(lighterStops, 0, `${areas[1] || areas[0]} walk`);
+      const dayTwoEvening = grouped?.[1].evening || getIndexedValue(cocktails, 0, getIndexedValue(dinners, 1, openingDinner));
 
-      const dayFourOpening = getIndexedValue(breakfasts, 1, openingBreakfast);
-      const dayFourAnchor = getIndexedValue(lighterStops, 2, dayThreeAttraction);
-      const dayFourLunch = getIndexedValue(lunches, 0, openingLunch);
-      const dayFourLate = getIndexedValue(detail.bestCouples, 0, getIndexedValue(detail.bestLuxury, 0, `${areas[3] || areas[2] || areas[1] || areas[0]} scenic stretch`));
-      const dayFourEvent = getIndexedValue(dinners, 3, getIndexedValue(cocktails, 1, openingDinner));
+      const dayThreeAttraction = grouped?.[2].headline || getIndexedValue(attractions, 2, dayTwoAttraction);
+      const dayThreeLunch = grouped?.[2].lunch || getIndexedValue(lunches, 2, dayTwoLunch);
+      const dayThreeFollowThrough = grouped?.[2].second || getIndexedValue(lighterStops, 1, `${areas[2] || areas[1] || areas[0]} neighborhood time`);
+      const dayThreeDinner = grouped?.[2].dinner || getIndexedValue(dinners, 2, openingDinner);
 
-      const dayFiveBreakfast = getIndexedValue(detail.bestBakeries, 0, getIndexedValue(breakfasts, 2, openingBreakfast));
-      const dayFiveStop = getIndexedValue(lighterStops, 3, getIndexedValue(attractions, 3, `${areas[4] || areas[1] || areas[0]} walk`));
-      const dayFiveLunch = getIndexedValue(lunches, 1, openingLunch);
-      const dayFiveClose = getIndexedValue(detail.bestCoffee, 0, getIndexedValue(detail.bestCocktails, 2, `${areas[4] || areas[1] || areas[0]} final pause`));
+      const dayFourOpening = grouped?.[3].breakfast || getIndexedValue(breakfasts, 1, openingBreakfast);
+      const dayFourAnchor = grouped?.[3].headline || getIndexedValue(lighterStops, 2, dayThreeAttraction);
+      const dayFourLunch = grouped?.[3].lunch || getIndexedValue(lunches, 0, openingLunch);
+      const dayFourLate = grouped?.[3].second || getIndexedValue(detail.bestCouples, 0, getIndexedValue(detail.bestLuxury, 0, `${areas[3] || areas[2] || areas[1] || areas[0]} scenic stretch`));
+      const dayFourEvent = grouped?.[3].dinner || getIndexedValue(dinners, 3, getIndexedValue(cocktails, 1, openingDinner));
+
+      const dayFiveBreakfast = grouped?.[4].breakfast || getIndexedValue(detail.bestBakeries, 0, getIndexedValue(breakfasts, 2, openingBreakfast));
+      const dayFiveStop = grouped?.[4].headline || getIndexedValue(lighterStops, 3, getIndexedValue(attractions, 3, `${areas[4] || areas[1] || areas[0]} walk`));
+      const dayFiveLunch = grouped?.[4].lunch || getIndexedValue(lunches, 1, openingLunch);
+      const dayFiveClose = grouped?.[4].coffee || getIndexedValue(detail.bestCoffee, 0, getIndexedValue(detail.bestCocktails, 2, `${areas[4] || areas[1] || areas[0]} final pause`));
+      const openingAfternoon = grouped?.[0].second || dayTwoFollowThrough;
+
+      // "lunch near the Uffizi": no named place suits, so it's free time in the right part of town.
+      const isNearby = (label) => /^(breakfast|lunch|coffee|dinner|evening drinks) near /.test(label);
+      const capitalized = (label) => `${label.charAt(0).toUpperCase()}${label.slice(1)}`;
+      const stop = (prefix, label) => (isNearby(label) ? capitalized(label) : `${prefix} ${label}`);
+      const markNearby = (days) => days.map((day) => ({
+        ...day,
+        timeline: day.timeline.map((step) => (/^(Breakfast|Lunch|Coffee|Dinner|Evening drinks) near /.test(step.title) && grouped
+          ? { ...step, copy: "Pick somewhere you like the look of nearby, so the day stays in one part of the city.", kind: "flexible" }
+          : step))
+      }));
       const formatMealTitle = (label, type) => {
         const cleaned = String(label || "").replace(/^(a|an)\s+/i, "").trim();
         if (!cleaned) return `${type} nearby`;
@@ -741,7 +757,7 @@ function getGuideDetailForTripCity(city) {
         ? shortName(first)
         : nameDay(first, shortName(second)));
 
-      return [
+      return markNearby([
         {
           title: nameDay(openingAttraction, "a relaxed first evening"),
           rationale: `${city} starts better when the first day already has a few named anchors instead of a vague landing window.`,
@@ -755,7 +771,7 @@ function getGuideDetailForTripCity(city) {
             { time: "9:00 AM", title: formatMealTitle(openingBreakfast, "Breakfast"), copy: `Start somewhere concrete so the day begins with an actual destination, not just spare time.` },
             { time: "10:30 AM", title: openingAttraction, copy: `Use the morning for one place that instantly makes ${city} feel real and worth being in.` },
             { time: "1:00 PM", title: formatMealTitle(openingLunch, "Lunch"), copy: `Keep lunch purposeful and nearby so the day stays coherent instead of dissolving into transit.` },
-            { time: "4:00 PM", title: dayTwoFollowThrough, copy: `Let one nearby walk, market, or neighborhood stop carry the afternoon without starting a second major route.` },
+            { time: "4:00 PM", title: openingAfternoon, copy: `Let one nearby walk, market, or neighborhood stop carry the afternoon without starting a second major route.` },
             { time: "7:00 PM", title: formatMealTitle(openingDinner, "Dinner"), copy: `Finish with a real first-night table so the opening day lands as a memory, not just a check-in day.` }
           ]
         },
@@ -772,7 +788,7 @@ function getGuideDetailForTripCity(city) {
             { time: "9:30 AM", title: dayTwoAttraction, copy: `Lead with one of the day's clearest reasons to be in ${city} while energy is still high.` },
             { time: "12:30 PM", title: formatMealTitle(dayTwoLunch, "Lunch"), copy: `Use lunch as part of the agenda, not just a blank placeholder between attractions.` },
             { time: "3:00 PM", title: dayTwoFollowThrough, copy: `Stay with the neighborhood or theme long enough that the day feels shaped rather than chopped apart.` },
-            { time: "7:00 PM", title: dayTwoEvening, copy: `Let the evening close with a real bar, dinner, or local experience that still feels tied to the day's route.` }
+            { time: "7:00 PM", title: isNearby(dayTwoEvening) ? capitalized(dayTwoEvening) : dayTwoEvening, copy: `Let the evening close with a real bar, dinner, or local experience that still feels tied to the day's route.` }
           ]
         },
         {
@@ -782,7 +798,7 @@ function getGuideDetailForTripCity(city) {
           timeShape: "Main sight day with a calmer finish",
           weather: `Starting earlier and staying nearby helps the biggest stop feel better instead of just busier.`,
           itemTitle: `${dayThreeAttraction} + slower close`,
-          itemBody: `Give ${dayThreeAttraction} the clearest window, keep lunch at ${dayThreeLunch} nearby, and let ${dayThreeFollowThrough} carry the afternoon into a calmer finish.`,
+          itemBody: `Give ${dayThreeAttraction} the clearest window, keep ${isNearby(dayThreeLunch) ? "lunch" : `lunch at ${dayThreeLunch}`} nearby, and let ${dayThreeFollowThrough} carry the afternoon into a calmer finish.`,
           fit: `The trip gets a true marquee day here, but one that still reads like a believable agenda.`,
           timeline: [
             { time: "9:00 AM", title: dayThreeAttraction, copy: `Give the main sight the best part of the day so it feels like the real center of gravity.` },
@@ -798,14 +814,14 @@ function getGuideDetailForTripCity(city) {
           timeShape: "Measured daytime flow + stronger night",
           weather: `Keeping the first half lighter gives the later reservation or event more impact without making the day feel empty.`,
           itemTitle: `${dayFourAnchor} + standout evening`,
-          itemBody: `Begin at ${dayFourOpening}, use ${dayFourAnchor} and ${dayFourLunch} to give the day a real middle, then build toward ${dayFourEvent} after the scenic or atmospheric lead-in at ${dayFourLate}.`,
+          itemBody: `Begin ${isNearby(dayFourOpening) ? `with ${dayFourOpening}` : `at ${dayFourOpening}`}, use ${dayFourAnchor} and ${dayFourLunch} to give the day a real middle, then build toward ${dayFourEvent} after the scenic or atmospheric lead-in at ${dayFourLate}.`,
           fit: `It closes the loop between daytime and nighttime, so the whole day reads like a planned sequence and not just an evening booking.`,
           timeline: [
-            { time: "9:30 AM", title: `Breakfast or coffee at ${dayFourOpening}`, copy: `Begin with a real place so the day gets moving cleanly instead of drifting.` },
+            { time: "9:30 AM", title: stop("Breakfast or coffee at", dayFourOpening), copy: `Begin with a real place so the day gets moving cleanly instead of drifting.` },
             { time: "11:00 AM", title: dayFourAnchor, copy: `Use the late morning for one worthwhile stop that gives the day a visible backbone.` },
             { time: "1:30 PM", title: formatMealTitle(dayFourLunch, "Lunch"), copy: `Keep the midday break concrete and nearby so the evening can stay the special part without the rest feeling vague.` },
             { time: "4:30 PM", title: dayFourLate, copy: `Use the later stretch for a romantic, scenic, or locally atmospheric lead-in rather than a filler gap.` },
-            { time: "7:30 PM", title: `Evening reservation at ${dayFourEvent}`, copy: `This is the moment the day has been building toward, whether it lands as dinner, drinks, or a destination-style night out.` }
+            { time: "7:30 PM", title: stop("Evening reservation at", dayFourEvent), copy: `This is the moment the day has been building toward, whether it lands as dinner, drinks, or a destination-style night out.` }
           ]
         },
         {
@@ -815,16 +831,16 @@ function getGuideDetailForTripCity(city) {
           timeShape: "Soft landing with real stops",
           weather: `A gentler final day works better when it still has one or two places that feel intentionally chosen.`,
           itemTitle: `${dayFiveStop} + calmer finish`,
-          itemBody: `Start at ${dayFiveBreakfast}, make ${dayFiveStop} the last named stop, pause for ${dayFiveLunch}, and close with ${dayFiveClose} before packing or departure takes over.`,
+          itemBody: `Start ${isNearby(dayFiveBreakfast) ? `with ${dayFiveBreakfast}` : `at ${dayFiveBreakfast}`}, make ${dayFiveStop} the last named stop, pause for ${dayFiveLunch}, and close with ${dayFiveClose} before packing or departure takes over.`,
           fit: `It keeps the ending useful and memorable without pretending the final day should behave like a full flagship itinerary.`,
           timeline: [
-            { time: "9:30 AM", title: `Start at ${dayFiveBreakfast}`, copy: `Open with one last place that still feels local and worth remembering.` },
+            { time: "9:30 AM", title: stop("Start at", dayFiveBreakfast), copy: `Open with one last place that still feels local and worth remembering.` },
             { time: "11:30 AM", title: dayFiveStop, copy: `Give the day one more exact attraction, market, district, or viewpoint instead of leaving the close shapeless.` },
             { time: "1:30 PM", title: formatMealTitle(dayFiveLunch, "Lunch"), copy: `Make lunch part of the plan so the last stretch still feels designed.` },
-            { time: "4:00 PM", title: dayFiveClose, copy: `Finish with a final coffee, drink, or neighborhood pause that lets the trip taper off gracefully.` }
+            { time: "4:00 PM", title: isNearby(dayFiveClose) ? capitalized(dayFiveClose) : dayFiveClose, copy: `Finish with a final coffee, drink, or neighborhood pause that lets the trip taper off gracefully.` }
           ]
         }
-      ];
+      ]);
     }
 
 window.HB_TRIP_HELPERS.getConcreteTripTemplates = function(city, areas) {

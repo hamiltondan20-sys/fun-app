@@ -163,3 +163,45 @@ test("no plan names a placeholder where a neighborhood should be", () => {
     [...areas, ...titles].forEach((text) => assert.doesNotMatch(text, /our main base|A nearby area|flexible day-trip area|undefined/, `${name}: ${text}`));
   });
 });
+
+test("guide-built days stay in one part of town and never use a place twice", () => {
+  const planner = vm.createContext({ window: { HB_DATA: {} }, URL });
+  ["data/destinations.js", "data/country-guides.js", "data/city-guides.js", "data/trip-content.js", "data/top-100-destinations.js", "data/destination-expansion.js", "scripts/guide-places.js"].forEach((file) => vm.runInContext(read(file), planner));
+  const { HB_TRIP_HELPERS: helpers, HB_GUIDE_PLACES: places, HB_DATA: content } = planner.window;
+  let grouped = 0;
+  cities.forEach(({ city, data }) => {
+    const name = city.split(",")[0];
+    const days = places.planDays(content.cityGuideDetailData[city], data.places);
+    if (!days) return;
+    const located = new Map(data.places.map((item) => [item.name, item]));
+    const used = days.flatMap((day) => Object.values(day));
+    assert.equal(new Set(used).size, used.length, `${city} repeats a place`);
+    days.forEach((day) => {
+      const known = Object.values(day).map((item) => located.get(item)).filter(Boolean);
+      known.forEach((a) => known.forEach((b) => assert.ok(distanceKm(a, b) < 9, `${city}: ${a.name} and ${b.name} are too far apart for one day`)));
+      // Only a headline sight may lack a location; anything else would be a guess at "nearby".
+      Object.entries(day).filter(([slot]) => !["headline", "second"].includes(slot)).forEach(([, item]) => assert.ok(located.has(item) || / near /.test(item), `${city}: ${item}`));
+    });
+    places.loadedFor = () => data.places;
+    const templates = helpers.getConcreteTripTemplates(name, helpers.getAreaSet(name));
+    if (!templates[0].title.includes("relaxed first evening")) return;
+    grouped += 1;
+    templates.flatMap((day) => day.timeline).forEach((step) => {
+      assert.doesNotMatch(step.title, /undefined|null| at (breakfast|lunch|coffee|dinner|evening drinks) near /);
+      assert.equal(/^(Breakfast|Lunch|Coffee|Dinner|Evening drinks) near /.test(step.title), step.kind === "flexible", step.title);
+    });
+  });
+  assert.ok(grouped >= 6, `${grouped} cities grouped`);
+});
+
+test("a guide with too few mapped sights keeps its own order", () => {
+  assert.equal(guide.planDays({ bestFirstTimers: ["City Museum"], bestLunch: ["Cafe"] }, [place]), null);
+  assert.equal(guide.loadedFor("Nowhere").length, 0);
+});
+
+test("the day's spread covers every pair, and says nothing when a stop has no location", () => {
+  const at = (lat) => ({ place: { snapshot: { lat, lng: 14.42 } } });
+  assert.equal(guide.spreadKm([at(50.08), at(50.085), at(50.1)]), 2.2);
+  assert.equal(guide.spreadKm([at(50.08), { title: "Somewhere" }]), null);
+  assert.equal(guide.spreadKm([at(50.08)]), null);
+});
