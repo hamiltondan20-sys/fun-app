@@ -54,6 +54,10 @@ test("a location is accepted only when it agrees with the reviewed record", () =
   assert.equal(judge(place, result({ name: "Tram Museum" }), center), "", "another name");
   assert.equal(judge(place, result({ category: "highway" }), center), "", "a street, not a place");
   assert.equal(judge(place, result({ category: "amenity", type: "ferry_terminal" }), center), "", "a ferry stop named after it");
+  assert.equal(judge(place, result({ category: "amenity", type: "cafe", address: {} }), center), "", "a cafe with a sight's name");
+  const outside = { lat: "52.5", lon: "4.9", address: { road: "Main Street", house_number: "12", postcode: "46360" } };
+  assert.equal(judge({ ...place, address: "Main Street 12, 46002" }, result(outside), center), "", "the same street in another town");
+  assert.equal(judge({ ...place, address: "Main Street 12, 46360" }, result(outside), center), "name and street address");
   const cafe = { ...place, name: "Corner Cafe", kind: "cafe" };
   const branch = result({ name: "Corner Cafe", address: { road: "Other Road", house_number: "3" }, extratags: { website: "https://museum.example" } });
   assert.equal(judge(cafe, result({ name: "Corner Cafe", address: {} }), center), "", "a cafe needs more than its name");
@@ -77,6 +81,9 @@ test("reviewers' notes don't reach travelers as part of an address", () => {
   assert.equal(displayAddress("Via Alberto Cadlolo, 101 (hotel address; no separate restaurant address)"), "");
   assert.equal(displayAddress("No street address published; entrance on the square"), "");
   assert.equal(displayAddress("Conservancy listed at 717 Fifth Avenue, New York"), "");
+  assert.equal(displayAddress("Museum Square 2 (from https://museum.example/visit)"), "Museum Square 2");
+  assert.equal(displayAddress("Public entrance: Hill Road 28 | 1000 Town"), "Hill Road 28, 1000 Town");
+  assert.equal(displayAddress("Map link on the site gives coordinates 36.42, 25.43"), "");
   assert.equal(displayAddress("Main Street 1 (main entrance); second shop: Other Road 2"), "Main Street 1");
 });
 
@@ -177,6 +184,7 @@ test("guide-built days stay in one part of town and never use a place twice", ()
     const used = days.flatMap((day) => Object.values(day));
     assert.equal(new Set(used).size, used.length, `${city} repeats a place`);
     days.forEach((day) => {
+      if (!located.has(day.headline)) [day.breakfast, day.lunch].filter(Boolean).forEach((item) => assert.match(item, / near /, `${city}: ${item}`));
       const known = Object.values(day).map((item) => located.get(item)).filter(Boolean);
       known.forEach((a) => known.forEach((b) => assert.ok(distanceKm(a, b) < 9, `${city}: ${a.name} and ${b.name} are too far apart for one day`)));
       // Only a headline sight may lack a location; anything else would be a guess at "nearby".

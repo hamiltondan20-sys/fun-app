@@ -19,10 +19,19 @@ const SITS_IN = new Set(["meal", "cafe", "bar", "bakery"]);
 const NOT_A_PLACE = new Set(["highway", "railway", "place", "public_transport", "aeroway", "landuse"]);
 // Things named after a sight without being it.
 const NAMED_AFTER = new Set(["ferry_terminal", "bicycle_rental", "board", "map", "guidepost", "parking", "parking_entrance", "bus_station", "taxi", "toilets"]);
-// Matches a person reviewed and turned down (2026-12-28).
+// Matches a person reviewed and turned down (2026-12-28 and 2026-12-29).
 const TURNED_DOWN = {
   "Athens, Greece": { Hytra: "the map result is not at the address the guide checked" },
   "Madrid, Spain": { "Museo Sorolla": "the map result is the house museum, which is temporarily closed; the open site is on Calle Zurbano" },
+  "Chiang Mai, Thailand": {
+    "Elephant Nature Park": "the map result is the booking office in town, not the park",
+    "Café Kantary (Nimmanhaemin Soi 12)": "the map result is on a different side street"
+  },
+  "Santorini, Greece": {
+    Selene: "the map result is not in Fira, where the guide checked it",
+    "Santorini Sailing": "the map result is an office, not where trips leave",
+    "Caldera Yachting": "the map result is an office, not where trips leave"
+  },
   "San Francisco, United States": { "Cable cars (Powell & Market)": "a set of lines, not one place" }
 };
 const MAX_KM = 45;
@@ -76,6 +85,15 @@ const namesOf = (result) => [result.name, ...Object.values(result.namedetails ||
 const siteOf = (result) => host(result.extratags?.website || result.extratags?.["contact:website"] || result.extratags?.url || "");
 const roadOf = (result) => result.address?.road || result.address?.pedestrian || result.address?.square || result.address?.footway || "";
 
+// Same street names turn up in neighboring towns, so a result away from the center must share the postcode.
+export function inAnotherTown(address, result, center) {
+  const point = { lat: Number(result.lat), lng: Number(result.lon) };
+  const found = String(result.address?.postcode || "").replace(/\s/g, "");
+  if (distanceKm(point, center) < 5 || !/^\d{4,6}$/.test(found)) return false;
+  const written = String(address).match(/\b\d{4,6}\b/g) || [];
+  return written.some((code) => code.length === found.length) && !written.includes(found);
+}
+
 // Judge one search result against the reviewed record. Returns the reason it can be trusted, or "".
 export function judge(place, result, center, siblings = []) {
   const point = { lat: Number(result.lat), lng: Number(result.lon) };
@@ -85,14 +103,19 @@ export function judge(place, result, center, siblings = []) {
   if (!namesOf(result).some((name) => namesAgree(name, plainName(place.name)))) return "";
   const road = roadAgrees(roadOf(result), place.address);
   const number = numberAgrees(result.address?.house_number, place.address);
-  if (road && number === "agrees") return "name and street address";
+  const elsewhere = inAnotherTown(place.address, result, center);
+  if (road && number === "agrees" && !elsewhere) return "name and street address";
   const sameSite = siteOf(result) && siteOf(result) === host(place.url);
   // A chain's branches share a website, so the site settles it only when one branch was found.
   const branches = siblings.filter((other) => siteOf(other) === siteOf(result)
     && distanceKm(point, { lat: Number(other.lat), lng: Number(other.lon) }) > 0.15);
   if (sameSite && !branches.length && !(road && number === "conflicts") && !/\(/.test(place.name)) return "name and official website";
+  // From here on only the name and perhaps the street agree, so the town has to as well.
+  if (elsewhere) return "";
   if (road && number === "unknown") return "name and street";
   if (SITS_IN.has(place.kind)) return "";
+  // "Belfort" the café is not Belfort the belfry.
+  if (place.kind !== "market" && ["cafe", "restaurant", "bar", "pub", "fast_food", "hotel"].includes(result.type)) return "";
   // Sights are one of a kind: an exact name is enough when no other result carries it elsewhere.
   const exact = namesOf(result).some((name) => fold(name) === fold(plainName(place.name)));
   const twins = siblings.filter((other) => namesOf(other).some((name) => fold(name) === fold(plainName(place.name)))
@@ -102,8 +125,8 @@ export function judge(place, result, center, siblings = []) {
 
 // The research records keep reviewers' quotes and notes; travelers only need the address.
 export function displayAddress(address) {
-  if (!address || /\b(listed at|office at|located at|will take you)\b/i.test(address) || /\b(no|not|without)\b.{0,30}\b(address|published|given)\b/i.test(address)) return "";
-  return address.replace(/["“”«»]/g, "").replace(/^(ingresso|entrance|entrada|entr[ée]e|eingang|address|visitor entrance)\s*:\s*/i, "").replace(/\s*\((?=[^)]*\b(address|entrance|office|shop|branch|second|site|page|listed|published|hotel|also|per|the|its|main|same|near|inside|as)\b)[^)]*\)/gi, "")
+  if (!address || /\b(listed at|office at|located (at|beneath)|will take you|directions link|map link|coordinates|beach near)\b/i.test(address) || /\b(no|not|without)\b.{0,30}\b(address|published|given)\b/i.test(address)) return "";
+  return address.replace(/["“”«»]/g, "").replace(/\s*\([^)]*https?:[^)]*\)/gi, "").replace(/^([\p{L} ]{0,20}(ingresso|entrance|entrada|entr[ée]e|eingang|address|location)\s*:|the entrance of)\s*/iu, "").replace(/\s+\|\s+/g, ", ").replace(/\s*\((?=[^)]*\b(address|entrance|office|shop|branch|second|site|page|listed|published|hotel|also|per|the|its|main|same|near|inside|as|given|from|desk)\b)[^)]*\)/gi, "")
     .split(/[;]| \/ /)[0].replace(/\s+/g, " ").replace(/\s+([,.])/g, "$1").replace(/[\s,.–-]+$/, "").trim();
 }
 
@@ -172,7 +195,7 @@ async function main() {
       const query = hit ? "" : addressQuery(place.address, city);
       if (query) {
         hit = (await search(query)).find((result) => distanceKm({ lat: Number(result.lat), lng: Number(result.lon) }, center) <= MAX_KM
-          && result.address?.house_number && numberAgrees(result.address.house_number, query) === "agrees" && roadAgrees(roadOf(result), query)) || null;
+          && result.address?.house_number && numberAgrees(result.address.house_number, query) === "agrees" && roadAgrees(roadOf(result), query) && !inAnotherTown(place.address, result, center)) || null;
         if (hit) basis = "street address";
       }
       if (!hit) pick(await search(plainName(place.name), center));

@@ -15,21 +15,49 @@
   "slug": "barcelona",
   "places": 18
  },
+ "Bologna, Italy": {
+  "slug": "bologna",
+  "places": 25
+ },
+ "Bruges, Belgium": {
+  "slug": "bruges",
+  "places": 27
+ },
+ "Brussels, Belgium": {
+  "slug": "brussels",
+  "places": 17
+ },
  "Budapest, Hungary": {
   "slug": "budapest",
   "places": 23
+ },
+ "Chiang Mai, Thailand": {
+  "slug": "chiang-mai",
+  "places": 9
  },
  "Copenhagen, Denmark": {
   "slug": "copenhagen",
   "places": 25
  },
+ "Dubrovnik, Croatia": {
+  "slug": "dubrovnik",
+  "places": 9
+ },
  "Florence, Italy": {
   "slug": "florence",
   "places": 23
  },
+ "Granada, Spain": {
+  "slug": "granada",
+  "places": 25
+ },
  "Istanbul, Turkey": {
   "slug": "istanbul",
   "places": 15
+ },
+ "Krakow, Poland": {
+  "slug": "krakow",
+  "places": 21
  },
  "Kyoto, Japan": {
   "slug": "kyoto",
@@ -43,17 +71,37 @@
   "slug": "madrid",
   "places": 20
  },
+ "Malaga, Spain": {
+  "slug": "malaga",
+  "places": 20
+ },
  "Milan, Italy": {
   "slug": "milan",
   "places": 24
+ },
+ "Naples, Italy": {
+  "slug": "naples",
+  "places": 16
+ },
+ "New Orleans, United States": {
+  "slug": "new-orleans",
+  "places": 30
  },
  "New York, United States": {
   "slug": "new-york",
   "places": 23
  },
+ "Nice, France": {
+  "slug": "nice",
+  "places": 23
+ },
  "Prague, Czechia": {
   "slug": "prague",
   "places": 26
+ },
+ "Reykjavik, Iceland": {
+  "slug": "reykjavik",
+  "places": 24
  },
  "Rome, Italy": {
   "slug": "rome",
@@ -63,20 +111,52 @@
   "slug": "san-francisco",
   "places": 22
  },
+ "Santorini, Greece": {
+  "slug": "santorini",
+  "places": 9
+ },
+ "Seattle, United States": {
+  "slug": "seattle",
+  "places": 23
+ },
  "Seoul, South Korea": {
   "slug": "seoul",
   "places": 14
+ },
+ "Seville, Spain": {
+  "slug": "seville",
+  "places": 23
+ },
+ "Stockholm, Sweden": {
+  "slug": "stockholm",
+  "places": 29
  },
  "Sydney, Australia": {
   "slug": "sydney",
   "places": 22
  },
+ "Taipei, Taiwan": {
+  "slug": "taipei",
+  "places": 8
+ },
  "Tokyo, Japan": {
   "slug": "tokyo",
   "places": 9
  },
+ "Valencia, Spain": {
+  "slug": "valencia",
+  "places": 14
+ },
  "Venice, Italy": {
   "slug": "venice",
+  "places": 17
+ },
+ "Verona, Italy": {
+  "slug": "verona",
+  "places": 18
+ },
+ "Washington, D.C., United States": {
+  "slug": "washington",
   "places": 17
  }
 }

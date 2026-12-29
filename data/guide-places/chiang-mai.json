@@ -1,0 +1,115 @@
+{
+ "city": "Chiang Mai, Thailand",
+ "retrievedOn": "2026-12-29",
+ "attribution": "© OpenStreetMap contributors, ODbL 1.0",
+ "places": [
+  {
+   "id": "plc_guide_chiang_mai_lanna-folklife-museum",
+   "name": "Lanna Folklife Museum",
+   "kind": "museum",
+   "address": "Former Provincial Court building opposite the Three Kings Monument, ถนนพระปกเกล้า ต.ศรีภูมิ อ.เมือง จ.เชียงใหม่ 50200 (Phra Pokklao Road, Si Phum)",
+   "url": "https://www.cmocity.com/lanna-folklife-museum",
+   "checkedOn": "2026-12-12",
+   "lat": 18.79018,
+   "lng": 98.98841,
+   "osm": "way/261338789",
+   "basis": "name of a one-of-a-kind sight"
+  },
+  {
+   "id": "plc_guide_chiang_mai_chiang-mai-national-museum",
+   "name": "Chiang Mai National Museum",
+   "kind": "museum",
+   "address": "ถนนซุปเปอร์ไฮเวย์ เชียงใหม่-ลำปาง ตำบลช้างเผือก อำเภอเมือง จังหวัดเชียงใหม่ (Chiang Mai-Lampang Super Highway, Chang Phueak)",
+   "url": "https://www.finearts.go.th/chiangmaimuseum",
+   "checkedOn": "2026-12-12",
+   "lat": 18.81161,
+   "lng": 98.97664,
+   "osm": "way/200414775",
+   "basis": "name of a one-of-a-kind sight"
+  },
+  {
+   "id": "plc_guide_chiang_mai_kalm-village",
+   "name": "Kalm Village",
+   "kind": "museum",
+   "address": "14 Soi 4, Phrapokklao Rd. Muang Chiang Mai, Chiang Mai, 50200, Thailand",
+   "url": "https://www.kalmvillage.com/visit",
+   "checkedOn": "2026-12-12",
+   "lat": 18.78352,
+   "lng": 98.98646,
+   "osm": "way/1537949051",
+   "basis": "name and official website"
+  },
+  {
+   "id": "plc_guide_chiang_mai_monk-chat-wat-suan-dok",
+   "name": "Monk Chat (Wat Suan Dok)",
+   "kind": "landmark",
+   "address": "Wat Suan Dok, Suthep Road, Chiang Mai 50200 Thailand",
+   "url": "https://www.monkchat.net",
+   "checkedOn": "2026-12-12",
+   "lat": 18.78723,
+   "lng": 98.968,
+   "osm": "node/9787440617",
+   "basis": "name of a one-of-a-kind sight"
+  },
+  {
+   "id": "plc_guide_chiang_mai_one-nimman",
+   "name": "One Nimman",
+   "kind": "market",
+   "address": "1NIMMANHAEMIN ROAD, SUTHEP, MUENG CHIANG MAI, THAILAND 50200",
+   "url": "https://www.onenimman.com",
+   "checkedOn": "2026-12-12",
+   "lat": 18.80013,
+   "lng": 98.96807,
+   "osm": "way/627946317",
+   "basis": "name and official website"
+  },
+  {
+   "id": "plc_guide_chiang_mai_maya-lifestyle-shopping-center",
+   "name": "Maya Lifestyle Shopping Center",
+   "kind": "market",
+   "address": "55 Moo 5, Huay Kaew Rd. Chang Phuak, Muang Chiang Mai, Chiang Mai 50300",
+   "url": "https://www.mayashoppingcenter.com",
+   "checkedOn": "2026-12-12",
+   "lat": 18.80243,
+   "lng": 98.9673,
+   "osm": "way/249154472",
+   "basis": "name and official website"
+  },
+  {
+   "id": "plc_guide_chiang_mai_kiti-panit",
+   "name": "Kiti Panit",
+   "kind": "meal",
+   "address": "19 Tha Pae Road, Chiang Mai 5O1OO",
+   "url": "https://www.kitipanit.com",
+   "checkedOn": "2026-12-12",
+   "lat": 18.78797,
+   "lng": 99.0005,
+   "osm": "node/11031642806",
+   "basis": "name and official website"
+  },
+  {
+   "id": "plc_guide_chiang_mai_ponganes-coffee-roasters",
+   "name": "Ponganes Coffee Roasters",
+   "kind": "cafe",
+   "address": "11/2 Soi 1 Inthawaroros rd. Si Phum Sub-district, Mueang Chiang Mai District, Chiang Mai 50200, Thailand",
+   "url": "https://www.ponganes.com",
+   "checkedOn": "2026-12-12",
+   "lat": 18.79067,
+   "lng": 98.98424,
+   "osm": "node/4655307491",
+   "basis": "name and official website"
+  },
+  {
+   "id": "plc_guide_chiang_mai_asia-scenic-thai-cooking-school",
+   "name": "Asia Scenic Thai Cooking School",
+   "kind": "landmark",
+   "address": "31 Rachadumneon Soi 5, Chiang Mai 50200, Thailand",
+   "url": "https://www.asiascenic.com",
+   "checkedOn": "2026-12-12",
+   "lat": 18.78966,
+   "lng": 98.99114,
+   "osm": "node/3015620954",
+   "basis": "name of a one-of-a-kind sight"
+  }
+ ]
+}

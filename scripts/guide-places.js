@@ -154,7 +154,8 @@
     const used = new Set(headlines);
     const days = headlines.map((headline) => ({ headline }));
     const centerOf = (items) => ({ lat: items.reduce((sum, item) => sum + item.lat, 0) / items.length, lng: items.reduce((sum, item) => sum + item.lng, 0) / items.length });
-    // A day sits where its located stops are. A headline sight without a location is taken to be central.
+    // A day sits where its located stops are. A headline sight without a location could be out of town, so the
+    // meals around it are "near" it; the later afternoon and evening are planned back in the center.
     const middle = centerOf(overview(places).slice(0, 5));
     const dayCenter = (day) => {
       const known = Object.values(day).map((name) => located.get(name)).filter(Boolean);
@@ -164,7 +165,7 @@
     const fill = (slots) => {
       const centers = days.map(dayCenter);
       const choices = slots.flatMap(({ dayIndex, slot, pool }) => pools[pool].map((name, rank) => ({ dayIndex, slot, name, rank, place: located.get(name) })))
-        .filter((choice) => choice.place)
+        .filter((choice) => choice.place && (located.has(days[choice.dayIndex].headline) || !["breakfast", "lunch"].includes(choice.slot)))
         .map((choice) => ({ ...choice, distance: distanceKm(centers[choice.dayIndex], choice.place) }))
         .filter((choice) => choice.distance <= (REACH_KM[choice.slot] || Infinity));
       choices.sort((x, y) => (x.distance + x.rank * RANK_KM) - (y.distance + y.rank * RANK_KM));

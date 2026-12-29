@@ -1,0 +1,103 @@
+{
+ "city": "Taipei, Taiwan",
+ "retrievedOn": "2026-12-29",
+ "attribution": "© OpenStreetMap contributors, ODbL 1.0",
+ "places": [
+  {
+   "id": "plc_guide_taipei_chiang-kai-shek-memorial-hall",
+   "name": "Chiang Kai-shek Memorial Hall",
+   "kind": "landmark",
+   "address": "No.21, Zhongshan S.Rd., Zhongzheng Dist.,Taipei City 100012, Taiwan (R.O.C)",
+   "url": "https://www.cksmh.gov.tw/en/cp.aspx?n=6369",
+   "checkedOn": "2026-12-06",
+   "lat": 25.03458,
+   "lng": 121.52178,
+   "osm": "way/1052759757",
+   "basis": "name and street address"
+  },
+  {
+   "id": "plc_guide_taipei_national-taiwan-museum-main-building",
+   "name": "National Taiwan Museum (Main Building)",
+   "kind": "museum",
+   "address": "No. 2, Xiangyang Rd., Zhongzheng Dist., Taipei City 100007",
+   "url": "https://www.ntm.gov.tw/en/cp.aspx?n=5674",
+   "checkedOn": "2026-12-06",
+   "lat": 25.04276,
+   "lng": 121.515,
+   "osm": "way/1050624691",
+   "basis": "name and street address"
+  },
+  {
+   "id": "plc_guide_taipei_taipei-fine-arts-museum",
+   "name": "Taipei Fine Arts Museum",
+   "kind": "museum",
+   "address": "No.181, Sec. 3, Zhongshan N. Rd., Zhongshan Dist., Taipei City 104227, Taiwan",
+   "url": "https://www.tfam.museum/index.aspx?ddlLang=en-us",
+   "checkedOn": "2026-12-06",
+   "lat": 25.07203,
+   "lng": 121.52466,
+   "osm": "relation/11736180",
+   "basis": "name and official website"
+  },
+  {
+   "id": "plc_guide_taipei_huashan-1914-creative-park",
+   "name": "Huashan 1914 Creative Park",
+   "kind": "landmark",
+   "address": "No. 1, Sec. 1, Bade Rd., Zhongzheng Dist., Taipei City 10058, Taiwan",
+   "url": "https://www.huashan1914.com/w/huashan1914_en/index",
+   "checkedOn": "2026-12-06",
+   "lat": 25.04461,
+   "lng": 121.52918,
+   "osm": "relation/5177809",
+   "basis": "name and official website"
+  },
+  {
+   "id": "plc_guide_taipei_taipei-101-observatory",
+   "name": "Taipei 101 Observatory",
+   "kind": "scenic",
+   "address": "89F.,No. 7, Sec. 5, Xinyi Rd., Xinyi Dist., Taipei City 110, Taiwan (R.O.C.)",
+   "url": "https://www.taipei-101.com.tw/en/observatory",
+   "checkedOn": "2026-12-06",
+   "lat": 25.03352,
+   "lng": 121.56481,
+   "osm": "node/4584957701",
+   "basis": "name and official website"
+  },
+  {
+   "id": "plc_guide_taipei_taipei-astronomical-museum",
+   "name": "Taipei Astronomical Museum",
+   "kind": "museum",
+   "address": "111013 臺北市士林區基河路363號",
+   "url": "https://tam.gov.taipei/cp.aspx?n=D7A6936DE433333F",
+   "checkedOn": "2026-12-06",
+   "lat": 25.09599,
+   "lng": 121.51852,
+   "osm": "way/315852781",
+   "basis": "name of a one-of-a-kind sight"
+  },
+  {
+   "id": "plc_guide_taipei_tairroir",
+   "name": "Taïrroir",
+   "kind": "meal",
+   "address": "6F No.299, Lequn 3rd Rd., Zhongshan Dist., Taipei City 104, Taiwan",
+   "url": "https://tairroir.com/reservation?locale=en",
+   "checkedOn": "2026-12-06",
+   "lat": 25.08278,
+   "lng": 121.55925,
+   "osm": "node/13371632793",
+   "basis": "name and street address"
+  },
+  {
+   "id": "plc_guide_taipei_addiction-aquatic-development",
+   "name": "Addiction Aquatic Development",
+   "kind": "market",
+   "address": "No.18, Aly. 2, Ln. 410, Minzu E. Rd., Zhongshan Dist., Taipei City",
+   "url": "https://www.addiction.com.tw/",
+   "checkedOn": "2026-12-06",
+   "lat": 25.06669,
+   "lng": 121.53693,
+   "osm": "node/4264711889",
+   "basis": "name of a one-of-a-kind sight"
+  }
+ ]
+}

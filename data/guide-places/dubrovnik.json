@@ -1,0 +1,115 @@
+{
+ "city": "Dubrovnik, Croatia",
+ "retrievedOn": "2026-12-29",
+ "attribution": "© OpenStreetMap contributors, ODbL 1.0",
+ "places": [
+  {
+   "id": "plc_guide_dubrovnik_maritime-museum-fort-saint-john",
+   "name": "Maritime Museum (Fort St John)",
+   "kind": "museum",
+   "address": "Maritime Museum (Fort St John)",
+   "url": "https://www.dumus.hr/en/opening-hours/",
+   "checkedOn": "2026-12-03",
+   "lat": 42.63985,
+   "lng": 18.11238,
+   "osm": "node/3040735714",
+   "basis": "name of a one-of-a-kind sight"
+  },
+  {
+   "id": "plc_guide_dubrovnik_museum-of-modern-art-dubrovnik",
+   "name": "Museum of Modern Art Dubrovnik",
+   "kind": "museum",
+   "address": "Put Frana Supila 23, 20000 Dubrovnik",
+   "url": "https://www.ugdubrovnik.hr/en/",
+   "checkedOn": "2026-12-03",
+   "lat": 42.64179,
+   "lng": 18.11784,
+   "osm": "way/1174830334",
+   "basis": "name and street address"
+  },
+  {
+   "id": "plc_guide_dubrovnik_dulcic-masle-pulitika-gallery",
+   "name": "Dulčić Masle Pulitika Gallery",
+   "kind": "museum",
+   "address": "Držićeva poljana 1",
+   "url": "https://www.ugdubrovnik.hr/en/",
+   "checkedOn": "2026-12-03",
+   "lat": 42.64005,
+   "lng": 18.11086,
+   "osm": "node/6355976985",
+   "basis": "name of a one-of-a-kind sight"
+  },
+  {
+   "id": "plc_guide_dubrovnik_pantarul",
+   "name": "Pantarul",
+   "kind": "meal",
+   "address": "Kralja Tomislava 1, Dubrovnik, 20000, Croatia",
+   "url": "https://www.pantarul.com/contact-3/",
+   "checkedOn": "2026-12-03",
+   "lat": 42.65408,
+   "lng": 18.07746,
+   "osm": "node/4283721794",
+   "basis": "name and street address"
+  },
+  {
+   "id": "plc_guide_dubrovnik_stara-loza-prijeko-palace",
+   "name": "Stara Loza (Prijeko Palace)",
+   "kind": "meal",
+   "address": "Prijeko 22, 20000 Dubrovnik, Croatia",
+   "url": "https://www.prijekopalace.com/",
+   "checkedOn": "2026-12-03",
+   "lat": 42.64183,
+   "lng": 18.10883,
+   "osm": "node/6469271985",
+   "basis": "name and street address"
+  },
+  {
+   "id": "plc_guide_dubrovnik_gradska-kavana-arsenal",
+   "name": "Gradska Kavana Arsenal",
+   "kind": "cafe",
+   "address": "Pred Dvorom 1, 20 000 Dubrovnik, Croatia",
+   "url": "https://www.nautikarestaurants.com/gradska-kavana-arsenal/",
+   "checkedOn": "2026-12-03",
+   "lat": 42.64048,
+   "lng": 18.11017,
+   "osm": "way/620727220",
+   "basis": "street address"
+  },
+  {
+   "id": "plc_guide_dubrovnik_dvino-wine-bar",
+   "name": "D'vino Wine Bar",
+   "kind": "bar",
+   "address": "Palmotićeva 4a, 20000 Dubrovnik, Hrvatska (Croatia)",
+   "url": "https://www.dvino.net/",
+   "checkedOn": "2026-12-03",
+   "lat": 42.6416,
+   "lng": 18.10853,
+   "osm": "node/897592313",
+   "basis": "name and street address"
+  },
+  {
+   "id": "plc_guide_dubrovnik_sunset-lounge-hotel-dubrovnik-palace",
+   "name": "Sunset Lounge (Hotel Dubrovnik Palace)",
+   "kind": "bar",
+   "address": "Hotel Dubrovnik Palace, Masarykov Put 20, 20 000 Dubrovnik",
+   "url": "https://www.adriaticluxuryhotels.com/hotel-dubrovnik-palace/",
+   "checkedOn": "2026-12-03",
+   "lat": 42.65123,
+   "lng": 18.0608,
+   "osm": "node/13781696955",
+   "basis": "name and street"
+  },
+  {
+   "id": "plc_guide_dubrovnik_elafiti-restaurant-hotel-dubrovnik-palac",
+   "name": "Elafiti Restaurant (Hotel Dubrovnik Palace)",
+   "kind": "meal",
+   "address": "Hotel Dubrovnik Palace, Masarykov Put 20, 20 000 Dubrovnik",
+   "url": "https://www.adriaticluxuryhotels.com/hotel-dubrovnik-palace/",
+   "checkedOn": "2026-12-03",
+   "lat": 42.65134,
+   "lng": 18.061,
+   "osm": "node/13781696954",
+   "basis": "name and street"
+  }
+ ]
+}

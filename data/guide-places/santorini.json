@@ -1,0 +1,115 @@
+{
+ "city": "Santorini, Greece",
+ "retrievedOn": "2026-12-29",
+ "attribution": "© OpenStreetMap contributors, ODbL 1.0",
+ "places": [
+  {
+   "id": "plc_guide_santorini_museum-of-prehistoric-thera",
+   "name": "Museum of Prehistoric Thera",
+   "kind": "museum",
+   "address": "",
+   "url": "https://cyclades.culture.gov.gr/en/location/the-museum-of-prehistoric-thera/",
+   "checkedOn": "2026-12-10",
+   "lat": 36.4165,
+   "lng": 25.43258,
+   "osm": "way/142786287",
+   "basis": "name of a one-of-a-kind sight"
+  },
+  {
+   "id": "plc_guide_santorini_archaeological-museum-of-thera",
+   "name": "Archaeological Museum of Thera",
+   "kind": "museum",
+   "address": "",
+   "url": "https://cyclades.culture.gov.gr/en/location/the-archaeological-museum-of-thira/",
+   "checkedOn": "2026-12-10",
+   "lat": 36.42001,
+   "lng": 25.4311,
+   "osm": "node/2480854632",
+   "basis": "name of a one-of-a-kind sight"
+  },
+  {
+   "id": "plc_guide_santorini_santorini-cable-car",
+   "name": "Santorini Cable Car",
+   "kind": "scenic",
+   "address": "",
+   "url": "https://www.scc.gr/timetable.htm",
+   "checkedOn": "2026-12-10",
+   "lat": 36.41966,
+   "lng": 25.42898,
+   "osm": "way/627462333",
+   "basis": "name and official website"
+  },
+  {
+   "id": "plc_guide_santorini_hatzidakis-winery",
+   "name": "Hatzidakis Winery",
+   "kind": "bar",
+   "address": "Pyrgos Kallistis",
+   "url": "https://www.hatzidakiswines.gr/en/visit-us/",
+   "checkedOn": "2026-12-10",
+   "lat": 36.37134,
+   "lng": 25.43935,
+   "osm": "node/4418910291",
+   "basis": "name and official website"
+  },
+  {
+   "id": "plc_guide_santorini_v-lounge",
+   "name": "V Lounge",
+   "kind": "cafe",
+   "address": "Ipapantis Walkway, Fira 84700, Santorini, Greece",
+   "url": "https://www.santorini-vlounge.com/",
+   "checkedOn": "2026-12-10",
+   "lat": 36.41759,
+   "lng": 25.43157,
+   "osm": "node/5946747423",
+   "basis": "name and official website"
+  },
+  {
+   "id": "plc_guide_santorini_kokkalo",
+   "name": "Kokkalo",
+   "kind": "meal",
+   "address": "25th March Street, Fira, Santorini",
+   "url": "https://kokkalosantorini.com/",
+   "checkedOn": "2026-12-10",
+   "lat": 36.42272,
+   "lng": 25.43171,
+   "osm": "node/6588737689",
+   "basis": "name and official website"
+  },
+  {
+   "id": "plc_guide_santorini_aktaion",
+   "name": "Aktaion",
+   "kind": "meal",
+   "address": "Aktaion Restaurant, Firostefani, Santorini",
+   "url": "https://www.aktaionsantorini.com/",
+   "checkedOn": "2026-12-10",
+   "lat": 36.42507,
+   "lng": 25.42886,
+   "osm": "node/3587333835",
+   "basis": "name and official website"
+  },
+  {
+   "id": "plc_guide_santorini_pyrgos-restaurant",
+   "name": "Pyrgos Restaurant",
+   "kind": "meal",
+   "address": "Pyrgos Santorini, Greece. PC 84701",
+   "url": "https://www.pyrgos-santorini.com/",
+   "checkedOn": "2026-12-10",
+   "lat": 36.38441,
+   "lng": 25.44411,
+   "osm": "node/6515540785",
+   "basis": "name and official website"
+  },
+  {
+   "id": "plc_guide_santorini_metaxi-mas",
+   "name": "Metaxi Mas",
+   "kind": "meal",
+   "address": "Exo Gonia, Santorini, PC 84700",
+   "url": "https://santorini-metaximas.gr/en/",
+   "checkedOn": "2026-12-10",
+   "lat": 36.38795,
+   "lng": 25.45736,
+   "osm": "node/4121096989",
+   "basis": "name and official website"
+  }
+ ]
+}
