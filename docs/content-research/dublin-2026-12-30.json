@@ -1,0 +1,168 @@
+{
+  "city": "Dublin, Ireland",
+  "checkedOn": "2026-12-30",
+  "method": "Addresses only, for places reviewed in October 2026. Each was read on the place's own website, or that of the public body that runs it, by automated fetch. Opening hours and other details were not re-checked.",
+  "confirmed": [
+    {
+      "name": "Book of Kells Experience",
+      "kind": "museum",
+      "url": "https://www.visittrinity.ie/book-of-kells-experience/",
+      "address": "",
+      "note": "no street address printed"
+    },
+    {
+      "name": "Guinness Storehouse",
+      "kind": "museum",
+      "url": "https://www.guinness-storehouse.com/en/visit",
+      "address": "St. James's Gate, Dublin 8, D08 VF8H",
+      "addressUrl": "https://www.guinness-storehouse.com/en/visit"
+    },
+    {
+      "name": "National Gallery of Ireland",
+      "kind": "museum",
+      "url": "https://www.nationalgallery.ie/visit-us/visitor-guide",
+      "address": "",
+      "note": "site refused automated reading (HTTP 403)"
+    },
+    {
+      "name": "EPIC The Irish Emigration Museum",
+      "kind": "museum",
+      "url": "https://epicchq.com/visit/epic-location-custom-house-quay/",
+      "address": "CHQ, Custom House Quay, Dublin 1, D01 R9Y0",
+      "addressUrl": "https://epicchq.com/visit/epic-location-custom-house-quay/"
+    },
+    {
+      "name": "MoLI - Museum of Literature Ireland",
+      "kind": "museum",
+      "url": "https://moli.ie/visit/",
+      "address": "86 St Stephen's Green, Dublin 2, D02 XY43",
+      "addressUrl": "https://moli.ie/visit/",
+      "localName": "Museum of Literature Ireland"
+    },
+    {
+      "name": "St Stephen's Green walk",
+      "kind": "park",
+      "url": "https://heritageireland.ie/places-to-visit/st-stephens-green/",
+      "address": "St. Stephen's Green, Dublin 2, D02 DX88",
+      "addressUrl": "https://heritageireland.ie/places-to-visit/st-stephens-green/",
+      "localName": "St Stephen's Green"
+    },
+    {
+      "name": "National Botanic Gardens (Glasnevin)",
+      "kind": "park",
+      "url": "https://heritageireland.ie/visit/places-to-visit/national-botanic-garden/",
+      "address": "Glasnevin, Dublin 9, D09 VY63",
+      "addressUrl": "https://heritageireland.ie/visit/places-to-visit/national-botanic-garden/"
+    },
+    {
+      "name": "The Winding Stair Bookshop",
+      "kind": "scenic",
+      "url": "https://www.winding-stair.com/bookshop.html",
+      "address": "40 Lower Ormond Quay, Dublin 1",
+      "addressUrl": "https://www.winding-stair.com/bookshop.html"
+    },
+    {
+      "name": "The Winding Stair",
+      "kind": "meal",
+      "url": "https://www.winding-stair.com/",
+      "address": "40 Lower Ormond Quay, Dublin 1",
+      "addressUrl": "https://www.winding-stair.com/"
+    },
+    {
+      "name": "Pickle",
+      "kind": "meal",
+      "url": "https://picklerestaurant.com/",
+      "address": "43 Camden Street, Dublin 2",
+      "addressUrl": "https://picklerestaurant.com/contact/"
+    },
+    {
+      "name": "Chapter One by Mickael Viljanen",
+      "kind": "meal",
+      "url": "https://chapteronerestaurant.com/reserve-a-table/",
+      "address": "18-19 Parnell Sq, Dublin 1",
+      "addressUrl": "https://chapteronerestaurant.com/reserve-a-table/",
+      "localName": "Chapter One"
+    },
+    {
+      "name": "Glovers Alley",
+      "kind": "meal",
+      "url": "https://www.gloversalley.com/",
+      "address": "128 Stephen's Green, Dublin 2",
+      "addressUrl": "https://www.gloversalley.com/"
+    },
+    {
+      "name": "D'Olier Street Restaurant",
+      "kind": "meal",
+      "url": "https://www.dolierstreetrestaurant.com/",
+      "address": "D'Olier Chambers, D'Olier Street, Dublin, D02 H589",
+      "addressUrl": "https://www.dolierstreetrestaurant.com/",
+      "note": "the site misprints the street as D'Oiler"
+    },
+    {
+      "name": "Brother Hubbard North (Capel Street)",
+      "kind": "cafe",
+      "url": "https://brotherhubbard.ie/locations/",
+      "address": "153 Capel St, Dublin 1",
+      "addressUrl": "https://brotherhubbard.ie/locations/",
+      "localName": "Brother Hubbard"
+    },
+    {
+      "name": "Two Pups (Francis Street)",
+      "kind": "cafe",
+      "url": "https://www.twopupscoffee.com/",
+      "address": "74 Francis St, The Liberties, Dublin 8",
+      "addressUrl": "https://www.twopupscoffee.com/"
+    },
+    {
+      "name": "3fe (Grand Canal Street)",
+      "kind": "cafe",
+      "url": "https://3fe.com/pages/locations/grand-canal-street",
+      "address": "32-34 Grand Canal Street Lower, Grand Canal Dock, Dublin, D02 TD58",
+      "addressUrl": "https://3fe.com/pages/locations/grand-canal-street"
+    },
+    {
+      "name": "Bretzel Bakery (Portobello)",
+      "kind": "bakery",
+      "url": "https://www.bretzel.ie/",
+      "address": "",
+      "note": "no street address printed"
+    },
+    {
+      "name": "Il Valentino (Grand Canal Dock)",
+      "kind": "bakery",
+      "url": "https://www.ilvalentino.ie/",
+      "address": "5 Gallery Quay, Grand Canal Dock, Dublin 2, D02 N265",
+      "addressUrl": "https://www.ilvalentino.ie/"
+    },
+    {
+      "name": "Cloud Picker Cafe (Pearse Street)",
+      "kind": "cafe",
+      "url": "https://cloudpickercoffee.ie/pages/find-us",
+      "address": "42 Pearse Street, Dublin, D02 KA44",
+      "addressUrl": "https://cloudpickercoffee.ie/pages/find-us",
+      "localName": "Cloud Picker"
+    },
+    {
+      "name": "BAR 1661",
+      "kind": "bar",
+      "url": "https://bar1661.ie/",
+      "address": "1-5 Green St, Dublin 7",
+      "addressUrl": "https://bar1661.ie/"
+    },
+    {
+      "name": "Vintage Cocktail Club",
+      "kind": "bar",
+      "url": "https://vintagecocktailclub.com/",
+      "address": "Powerscourt Townhouse Centre, 59 William St S, Dublin 2, D02 DC83",
+      "addressUrl": "https://vintagecocktailclub.com/",
+      "note": "moved here; older map entries may show Crown Alley"
+    },
+    {
+      "name": "Peruke & Periwig",
+      "kind": "bar",
+      "url": "https://www.peruke.ie/",
+      "address": "31 Dawson Street, Dublin 2, D02 DR58",
+      "addressUrl": "https://www.peruke.ie/"
+    }
+  ]
+}

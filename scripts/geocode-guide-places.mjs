@@ -19,9 +19,10 @@ const SITS_IN = new Set(["meal", "cafe", "bar", "bakery"]);
 const NOT_A_PLACE = new Set(["highway", "railway", "place", "public_transport", "aeroway", "landuse"]);
 // Things named after a sight without being it.
 const NAMED_AFTER = new Set(["ferry_terminal", "bicycle_rental", "board", "map", "guidepost", "parking", "parking_entrance", "bus_station", "taxi", "toilets"]);
-// Matches a person reviewed and turned down (2026-12-28 and 2026-12-29).
+// Matches a person reviewed and turned down (2026-12-28 to 2026-12-30).
 const TURNED_DOWN = {
   "Athens, Greece": { Hytra: "the map result is not at the address the guide checked" },
+  "Dublin, Ireland": { "Vintage Cocktail Club": "the map still shows its old home in Crown Alley; it moved to Powerscourt Townhouse" },
   "Madrid, Spain": { "Museo Sorolla": "the map result is the house museum, which is temporarily closed; the open site is on Calle Zurbano" },
   "Chiang Mai, Thailand": {
     "Elephant Nature Park": "the map result is the booking office in town, not the park",
@@ -81,6 +82,8 @@ export function distanceKm(a, b) {
 }
 
 const plainName = (name) => name.replace(/\s*\(.*?\)/g, "").trim();
+// A record can give the name used locally, when the guide spells it another way ("Schoenbrunn Palace").
+const knownAs = (place) => [place.localName, plainName(place.name)].filter(Boolean);
 const namesOf = (result) => [result.name, ...Object.values(result.namedetails || {})].filter(Boolean);
 const siteOf = (result) => host(result.extratags?.website || result.extratags?.["contact:website"] || result.extratags?.url || "");
 const roadOf = (result) => result.address?.road || result.address?.pedestrian || result.address?.square || result.address?.footway || "";
@@ -100,7 +103,7 @@ export function judge(place, result, center, siblings = []) {
   const category = result.category || result.class;
   if (!Number.isFinite(point.lat) || !Number.isFinite(point.lng) || distanceKm(point, center) > MAX_KM) return "";
   if (NOT_A_PLACE.has(category) || NAMED_AFTER.has(result.type)) return "";
-  if (!namesOf(result).some((name) => namesAgree(name, plainName(place.name)))) return "";
+  if (!namesOf(result).some((name) => knownAs(place).some((known) => namesAgree(name, known)))) return "";
   const road = roadAgrees(roadOf(result), place.address);
   const number = numberAgrees(result.address?.house_number, place.address);
   const elsewhere = inAnotherTown(place.address, result, center);
@@ -117,8 +120,9 @@ export function judge(place, result, center, siblings = []) {
   // "Belfort" the café is not Belfort the belfry.
   if (place.kind !== "market" && ["cafe", "restaurant", "bar", "pub", "fast_food", "hotel"].includes(result.type)) return "";
   // Sights are one of a kind: an exact name is enough when no other result carries it elsewhere.
-  const exact = namesOf(result).some((name) => fold(name) === fold(plainName(place.name)));
-  const twins = siblings.filter((other) => namesOf(other).some((name) => fold(name) === fold(plainName(place.name)))
+  const isExact = (other) => namesOf(other).some((name) => knownAs(place).some((known) => fold(name) === fold(known)));
+  const exact = isExact(result);
+  const twins = siblings.filter((other) => isExact(other)
     && distanceKm(point, { lat: Number(other.lat), lng: Number(other.lon) }) > 0.6);
   return exact && !twins.length && ["tourism", "historic", "leisure", "amenity", "building", "man_made", "natural", "shop"].includes(category) ? "name of a one-of-a-kind sight" : "";
 }
@@ -191,14 +195,14 @@ async function main() {
         const rank = ["name and street address", "name and official website", "name and street", "name of a one-of-a-kind sight"];
         if (reason && (!hit || rank.indexOf(reason) < rank.indexOf(basis))) [hit, basis] = [result, reason];
       });
-      pick(await search(`${plainName(place.name)}, ${city}`));
+      pick(await search(`${knownAs(place)[0]}, ${city}`));
       const query = hit ? "" : addressQuery(place.address, city);
       if (query) {
         hit = (await search(query)).find((result) => distanceKm({ lat: Number(result.lat), lng: Number(result.lon) }, center) <= MAX_KM
           && result.address?.house_number && numberAgrees(result.address.house_number, query) === "agrees" && roadAgrees(roadOf(result), query) && !inAnotherTown(place.address, result, center)) || null;
         if (hit) basis = "street address";
       }
-      if (!hit) pick(await search(plainName(place.name), center));
+      if (!hit) pick(await search(knownAs(place)[0], center));
       if (!hit) { missed.push(place.name); continue; }
       places.push({
         id: `plc_guide_${record.replace(/-\d{4}-\d{2}-\d{2}$/, "").replace(/-/g, "_")}_${slugOf(place.name) || `${hit.osm_type}-${hit.osm_id}`}`,

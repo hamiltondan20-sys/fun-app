@@ -730,13 +730,20 @@ function getGuideDetailForTripCity(city) {
       const openingAfternoon = grouped?.[0].second || dayTwoFollowThrough;
 
       // "lunch near the Uffizi": no named place suits, so it's free time in the right part of town.
-      const isNearby = (label) => /^(breakfast|lunch|coffee|dinner|evening drinks) near /.test(label);
+      const isNearby = (label) => /^(time around|(breakfast|lunch|coffee|dinner|evening drinks) near) /i.test(label);
       const capitalized = (label) => `${label.charAt(0).toUpperCase()}${label.slice(1)}`;
       const stop = (prefix, label) => (isNearby(label) ? capitalized(label) : `${prefix} ${label}`);
       const markNearby = (days) => days.map((day) => ({
         ...day,
-        timeline: day.timeline.map((step) => (/^(Breakfast|Lunch|Coffee|Dinner|Evening drinks) near /.test(step.title) && grouped
-          ? { ...step, copy: "Pick somewhere you like the look of nearby, so the day stays in one part of the city.", kind: "flexible" }
+        timeline: day.timeline.map((step) => (grouped && isNearby(step.title)
+          ? {
+            ...step,
+            title: capitalized(step.title),
+            copy: /^time around /i.test(step.title)
+              ? "Stay longer, walk the streets nearby, or add a place from the map."
+              : "Pick somewhere you like the look of nearby, so the day stays in one part of the city.",
+            kind: "flexible"
+          }
           : step))
       }));
       const formatMealTitle = (label, type) => {
@@ -753,7 +760,7 @@ function getGuideDetailForTripCity(city) {
       const shortName = (label) => String(label || "").replace(/\s*\(.*?\)/g, "").trim();
       const isGeneric = (label) => /^(an?|the|some|one)\s/i.test(label) || label.length > 48;
       const nameDay = (first, ending) => (isGeneric(shortName(first)) ? shortName(first) : `${shortName(first)} and ${ending}`);
-      const nameBoth = (first, second) => (shortName(first) === shortName(second) || isGeneric(shortName(second))
+      const nameBoth = (first, second) => (shortName(first) === shortName(second) || isGeneric(shortName(second)) || /^time around /.test(second)
         ? shortName(first)
         : nameDay(first, shortName(second)));
 

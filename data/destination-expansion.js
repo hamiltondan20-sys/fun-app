@@ -468,7 +468,7 @@ window.HB_DATA = window.HB_DATA || {};
     "Il Valentino (Grand Canal Dock)": "Il Valentino 5 Gallery Quay Grand Canal Dock",
     "Cloud Picker Cafe (Pearse Street)": "Cloud Picker Cafe 42 Pearse Street",
     "BAR 1661": "BAR 1661 1-5 Green Street",
-    "Vintage Cocktail Club": "Vintage Cocktail Club 15 Crown Alley",
+    "Vintage Cocktail Club": "Vintage Cocktail Club Powerscourt Townhouse Centre 59 South William Street",
     "Peruke & Periwig": "Peruke and Periwig 31 Dawson Street"
   };
   const dublin = data.cityGuideData.find((guide) => guide.city === "Dublin, Ireland");
@@ -489,7 +489,7 @@ window.HB_DATA = window.HB_DATA || {};
       "A first Dublin trip does not need a packed schedule. Choose the Book of Kells Experience for the manuscript and library, EPIC for stories of Irish emigration, or the Guinness Storehouse for its visitor exhibition. The Storehouse visit is not the same as a working-brewery tour. At Trinity, most Long Room books have been removed for redevelopment, so check what is on display rather than expecting every shelf to be full.",
       "You can spend less without filling the day with compromises. The National Gallery's permanent collection is free, with separate charges for some exhibitions. St Stephen's Green has paths and a playground; check the park's closing time. The National Botanic Gardens in Glasnevin also offer free garden entry, but allow for the journey out of the center and check glasshouse access separately. For a literary stop, visit MoLI on St Stephen's Green or browse The Winding Stair Bookshop on Lower Ormond Quay.",
       "Choose a food stop near the part of Dublin you are visiting. Brother Hubbard North is on Capel Street, Two Pups is on Francis Street, and 3fe's Grand Canal Street cafe serves daytime meals as well as coffee. Two Pups makes its pastries through its own Bold Boy Bakery. Try Bretzel Bakery in Portobello or Il Valentino at Grand Canal Dock for a bakery stop. Cloud Picker's Pearse Street cafe lists Monday-to-Saturday opening, so check before planning a Sunday coffee there.",
-      "For dinner, compare The Winding Stair's Irish menu with Pickle's North Indian cooking, or set aside a longer meal for Chapter One, Glovers Alley, or D'Olier Street. Chapter One says it cannot accommodate plant-based, dairy-free, or egg-free diets; contact the restaurant before booking if that affects your party. Pickle says its space is not wheelchair accessible. For cocktails, choose BAR 1661 on Green Street, Vintage Cocktail Club in Temple Bar, or Peruke & Periwig on Dawson Street. Confirm access and current opening details directly rather than assuming every venue suits every traveler."
+      "For dinner, compare The Winding Stair's Irish menu with Pickle's North Indian cooking, or set aside a longer meal for Chapter One, Glovers Alley, or D'Olier Street. Chapter One says it cannot accommodate plant-based, dairy-free, or egg-free diets; contact the restaurant before booking if that affects your party. Pickle says its space is not wheelchair accessible. For cocktails, choose BAR 1661 on Green Street, Vintage Cocktail Club in Powerscourt Townhouse, or Peruke & Periwig on Dawson Street. Confirm access and current opening details directly rather than assuming every venue suits every traveler."
     ],
     summaryCards: [
       ["First visit", "One timed attraction, a free gallery visit, and room for a walk."],

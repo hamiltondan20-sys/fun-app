@@ -1,0 +1,172 @@
+{
+  "city": "Edinburgh, United Kingdom",
+  "checkedOn": "2026-12-30",
+  "method": "Addresses only, for places reviewed in October 2026. Each was read on the place's own website, or that of the public body that runs it, by automated fetch. Opening hours and other details were not re-checked.",
+  "confirmed": [
+    {
+      "name": "Edinburgh Castle",
+      "kind": "landmark",
+      "url": "https://www.edinburghcastle.scot/plan-your-visit/",
+      "address": "The Esplanade, Edinburgh EH1 2NG",
+      "addressUrl": "https://www.edinburghcastle.scot/plan-your-visit/getting-here/"
+    },
+    {
+      "name": "National Museum of Scotland",
+      "kind": "museum",
+      "url": "https://www.nms.ac.uk/national-museum-of-scotland",
+      "address": "Chambers Street, Edinburgh, EH1 1JF",
+      "addressUrl": "https://www.nms.ac.uk/national-museum-of-scotland"
+    },
+    {
+      "name": "Scottish National Gallery",
+      "kind": "museum",
+      "url": "https://www.nationalgalleries.org/visit/scottish-national-gallery",
+      "address": "",
+      "note": "site refused automated reading (HTTP 403)"
+    },
+    {
+      "name": "Palace of Holyroodhouse",
+      "kind": "landmark",
+      "url": "https://www.rct.uk/visit/palace-of-holyroodhouse",
+      "address": "",
+      "note": "site refused automated reading (HTTP 403)"
+    },
+    {
+      "name": "Arthur's Seat",
+      "kind": "scenic",
+      "url": "https://www.historicenvironment.scot/visit/all/holyrood-park/",
+      "address": "Queen's Drive, Edinburgh",
+      "addressUrl": "https://www.historicenvironment.scot/visit/all/holyrood-park/plan-your-visit/",
+      "note": "address of Holyrood Park"
+    },
+    {
+      "name": "Royal Botanic Garden Edinburgh",
+      "kind": "park",
+      "url": "https://www.rbge.org.uk/visit/royal-botanic-garden-edinburgh/",
+      "address": "Inverleith Row, Edinburgh EH3 5LR",
+      "addressUrl": "https://www.rbge.org.uk/visit/royal-botanic-garden-edinburgh/"
+    },
+    {
+      "name": "Camera Obscura & World of Illusions",
+      "kind": "museum",
+      "url": "https://www.camera-obscura.co.uk/",
+      "address": "549 Castlehill, The Royal Mile, Edinburgh, EH1 2ND",
+      "addressUrl": "https://www.camera-obscura.co.uk/"
+    },
+    {
+      "name": "Dynamic Earth",
+      "kind": "museum",
+      "url": "https://dynamicearth.org.uk/",
+      "address": "Holyrood Road, Edinburgh EH8 8AS",
+      "addressUrl": "https://dynamicearth.org.uk/plan-your-visit/getting-here/"
+    },
+    {
+      "name": "Scottish Poetry Library",
+      "kind": "museum",
+      "url": "https://www.scottishpoetrylibrary.org.uk/visit/",
+      "address": "5 Crichton's Close, Canongate, Edinburgh EH8 8DT",
+      "addressUrl": "https://www.scottishpoetrylibrary.org.uk/visit/"
+    },
+    {
+      "name": "The Kitchin",
+      "kind": "meal",
+      "url": "https://thekitchin.com/",
+      "address": "78 Commercial Quay, Leith, Edinburgh EH6 6LX",
+      "addressUrl": "https://thekitchin.com/"
+    },
+    {
+      "name": "Restaurant Martin Wishart",
+      "kind": "meal",
+      "url": "https://restaurantmartinwishart.co.uk/enquiries/",
+      "address": "54 The Shore, Leith, Edinburgh EH6 6RA",
+      "addressUrl": "https://restaurantmartinwishart.co.uk/enquiries/"
+    },
+    {
+      "name": "Timberyard",
+      "kind": "meal",
+      "url": "https://www.timberyard.co/",
+      "address": "10 Lady Lawson Street, Edinburgh, EH3 9DS",
+      "addressUrl": "https://www.timberyard.co/"
+    },
+    {
+      "name": "The Scran & Scallie",
+      "kind": "meal",
+      "url": "https://scranandscallie.com/",
+      "address": "1 Comely Bank Road, Stockbridge, Edinburgh EH4 1DR",
+      "addressUrl": "https://scranandscallie.com/"
+    },
+    {
+      "name": "Howies Waterloo",
+      "kind": "meal",
+      "url": "https://www.howies.uk.com/venues/howies-waterloo-place/",
+      "address": "29 Waterloo Place, Edinburgh EH1 3BQ",
+      "addressUrl": "https://www.howies.uk.com/venues/howies-waterloo-place/"
+    },
+    {
+      "name": "Dishoom Edinburgh",
+      "kind": "meal",
+      "url": "https://www.dishoom.com/edinburgh/",
+      "address": "3a St Andrew Square, Edinburgh EH2 2BD",
+      "addressUrl": "https://www.dishoom.com/edinburgh/",
+      "localName": "Dishoom"
+    },
+    {
+      "name": "Soderberg Pavilion",
+      "kind": "cafe",
+      "url": "https://www.soderberg.uk/pavilion",
+      "address": "1 Lister Square, Edinburgh, EH3 9GL",
+      "addressUrl": "https://www.soderberg.uk/pavilion",
+      "localName": "Söderberg Pavilion"
+    },
+    {
+      "name": "Twelve Triangles (Brunswick Street)",
+      "kind": "bakery",
+      "url": "https://twelvetriangles.co.uk/visit-us",
+      "address": "90 Brunswick St, Edinburgh, EH7 5HU",
+      "addressUrl": "https://twelvetriangles.co.uk/visit-us"
+    },
+    {
+      "name": "Lannan Bakery",
+      "kind": "bakery",
+      "url": "https://www.lannanbakery.com/",
+      "address": "29-35 Hamilton Place, Stockbridge, Edinburgh EH3 5BA",
+      "addressUrl": "https://lannan.co.uk/"
+    },
+    {
+      "name": "The Milkman (7 Cockburn Street)",
+      "kind": "cafe",
+      "url": "https://themilkman.coffee/",
+      "address": "7 Cockburn Street, Edinburgh, EH1 1BP",
+      "addressUrl": "https://themilkman.coffee/"
+    },
+    {
+      "name": "Fortitude Coffee (Hamilton Place)",
+      "kind": "cafe",
+      "url": "https://www.fortitudecoffee.com/contact",
+      "address": "66 Hamilton Place, Edinburgh, EH3 5AZ",
+      "addressUrl": "https://www.fortitudecoffee.com/contact"
+    },
+    {
+      "name": "Bramble",
+      "kind": "bar",
+      "url": "https://www.bramblebar.co.uk/",
+      "address": "16a Queen Street, Edinburgh EH2 1JE",
+      "addressUrl": "https://www.bramblebar.co.uk/"
+    },
+    {
+      "name": "The Devil's Advocate",
+      "kind": "bar",
+      "url": "https://www.devilsadvocateedinburgh.co.uk/",
+      "address": "9 Advocate's Close, Edinburgh, EH1 1ND",
+      "addressUrl": "https://www.devilsadvocateedinburgh.co.uk/"
+    },
+    {
+      "name": "Copper Blossom",
+      "kind": "bar",
+      "url": "https://copperblossom.com/",
+      "address": "107 George St, Edinburgh, EH2 3ES",
+      "addressUrl": "https://copperblossom.com/",
+      "note": "basement"
+    }
+  ]
+}

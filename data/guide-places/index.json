@@ -39,9 +39,17 @@
   "slug": "copenhagen",
   "places": 25
  },
+ "Dublin, Ireland": {
+  "slug": "dublin",
+  "places": 15
+ },
  "Dubrovnik, Croatia": {
   "slug": "dubrovnik",
   "places": 9
+ },
+ "Edinburgh, United Kingdom": {
+  "slug": "edinburgh",
+  "places": 23
  },
  "Florence, Italy": {
   "slug": "florence",
@@ -78,6 +86,10 @@
  "Milan, Italy": {
   "slug": "milan",
   "places": 24
+ },
+ "Munich, Germany": {
+  "slug": "munich",
+  "places": 14
  },
  "Naples, Italy": {
   "slug": "naples",
@@ -154,6 +166,10 @@
  "Verona, Italy": {
   "slug": "verona",
   "places": 18
+ },
+ "Vienna, Austria": {
+  "slug": "vienna",
+  "places": 15
  },
  "Washington, D.C., United States": {
   "slug": "washington",

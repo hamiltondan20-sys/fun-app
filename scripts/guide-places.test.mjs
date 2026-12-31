@@ -194,9 +194,11 @@ test("guide-built days stay in one part of town and never use a place twice", ()
     const templates = helpers.getConcreteTripTemplates(name, helpers.getAreaSet(name));
     if (!templates[0].title.includes("relaxed first evening")) return;
     grouped += 1;
+    templates.forEach((day) => assert.doesNotMatch(day.title, /time around/i));
     templates.flatMap((day) => day.timeline).forEach((step) => {
       assert.doesNotMatch(step.title, /undefined|null| at (breakfast|lunch|coffee|dinner|evening drinks) near /);
-      assert.equal(/^(Breakfast|Lunch|Coffee|Dinner|Evening drinks) near /.test(step.title), step.kind === "flexible", step.title);
+      assert.equal(/^(Time around|(Breakfast|Lunch|Coffee|Dinner|Evening drinks) near) /.test(step.title), step.kind === "flexible", step.title);
+      assert.doesNotMatch(step.title, /^\p{Ll}/u);
     });
   });
   assert.ok(grouped >= 6, `${grouped} cities grouped`);

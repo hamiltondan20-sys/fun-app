@@ -129,7 +129,7 @@
   ];
   const RANK_KM = 0.12; // How much farther a place may be to be chosen over the next one in the guide's list.
   // How far a stop may be from the rest of its day. Past this, the plan says "lunch near ..." instead.
-  const REACH_KM = { breakfast: 2, lunch: 2, coffee: 2, dinner: 4, evening: 4 };
+  const REACH_KM = { breakfast: 2, lunch: 2, coffee: 2, dinner: 4, evening: 4, second: 6 };
   const NEARBY = { breakfast: "breakfast", lunch: "lunch", coffee: "coffee", dinner: "dinner", evening: "evening drinks" };
 
   // Five days from a guide's own lists: headline sights in the guide's order, and around each one the
@@ -150,7 +150,13 @@
     };
     if (pools.sights.length < DAY_SLOTS.length || pools.sights.filter((name) => located.has(name)).length < 4 || ["breakfasts", "lunches", "dinners"].some((pool) => !pools[pool].length)) return null;
 
-    const headlines = pools.sights.slice(0, DAY_SLOTS.length);
+    // With too few sights to give every day two, next-door sights share a day instead of heading one each.
+    const isShort = pools.sights.length < DAY_SLOTS.length + DAY_SLOTS.filter((slots) => slots.second).length;
+    const apart = !isShort ? [] : pools.sights.reduce((chosen, name) => {
+      const nextDoor = chosen.some((other) => located.has(name) && located.has(other) && distanceKm(located.get(name), located.get(other)) < 0.5);
+      return nextDoor ? chosen : [...chosen, name];
+    }, []);
+    const headlines = (apart.length >= DAY_SLOTS.length ? apart : pools.sights).slice(0, DAY_SLOTS.length);
     const used = new Set(headlines);
     const days = headlines.map((headline) => ({ headline }));
     const centerOf = (items) => ({ lat: items.reduce((sum, item) => sum + item.lat, 0) / items.length, lng: items.reduce((sum, item) => sum + item.lng, 0) / items.length });
@@ -178,7 +184,7 @@
       slots.filter(({ dayIndex, slot }) => !days[dayIndex][slot]).forEach(({ dayIndex, slot }) => {
         const headline = days[dayIndex].headline;
         days[dayIndex][slot] = slot === "second"
-          ? pools.sights.find((name) => !used.has(name)) || `Time around ${headline.replace(/\s*\(.*?\)/g, "")}`
+          ? pools.sights.find((name) => !used.has(name) && !located.has(name)) || `time around ${headline.replace(/\s*\(.*?\)/g, "")}`
           : `${NEARBY[slot]} near ${headline.replace(/\s*\(.*?\)/g, "")}`;
         used.add(days[dayIndex][slot]);
       });

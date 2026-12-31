@@ -1,0 +1,122 @@
+{
+  "city": "Vienna, Austria",
+  "checkedOn": "2026-12-30",
+  "method": "Addresses only, for places reviewed in October 2026. Each was read on the place's own website, or that of the public body that runs it, by automated fetch. Opening hours and other details were not re-checked.",
+  "confirmed": [
+    {
+      "name": "Schoenbrunn Palace",
+      "kind": "landmark",
+      "url": "https://www.schoenbrunn.at/en",
+      "address": "Schönbrunner Schloßstraße 47, 1130 Vienna",
+      "addressUrl": "https://www.schoenbrunn.at/en/visitor-information/how-to-get-here",
+      "localName": "Schloss Schönbrunn"
+    },
+    {
+      "name": "Upper Belvedere",
+      "kind": "museum",
+      "url": "https://www.belvedere.at/en/visit/upper-belvedere",
+      "address": "",
+      "note": "site refused automated reading (HTTP 403)"
+    },
+    {
+      "name": "ALBERTINA (Albertinaplatz)",
+      "kind": "museum",
+      "url": "https://www.albertina.at/en/",
+      "address": "Albertinaplatz 1, 1010 Vienna",
+      "addressUrl": "https://www.albertina.at/en/"
+    },
+    {
+      "name": "Schoenbrunn Zoo",
+      "kind": "park",
+      "url": "https://www.zoovienna.at/en/zoo-and-visitors/visitor-information/",
+      "address": "Seckendorff-Gudent-Weg, 1130 Wien",
+      "addressUrl": "https://www.zoovienna.at/en/zoo-and-visitors/how-to-get-there/",
+      "localName": "Tiergarten Schönbrunn",
+      "note": "car park address; no house number printed"
+    },
+    {
+      "name": "Natural History Museum Vienna",
+      "kind": "museum",
+      "url": "https://www.nhm.at/en",
+      "address": "Maria-Theresien-Platz, 1010 Wien",
+      "addressUrl": "https://www.nhm.at/en",
+      "localName": "Naturhistorisches Museum"
+    },
+    {
+      "name": "Vienna State Opera",
+      "kind": "landmark",
+      "url": "https://www.wiener-staatsoper.at/en/",
+      "address": "Opernring 2, 1010 Wien",
+      "addressUrl": "https://www.wiener-staatsoper.at/en/getting-here/",
+      "localName": "Wiener Staatsoper"
+    },
+    {
+      "name": "Mozarthaus Vienna",
+      "kind": "museum",
+      "url": "https://www.mozarthausvienna.at/en",
+      "address": "Domgasse 5, 1010 Vienna",
+      "addressUrl": "https://www.mozarthausvienna.at/en"
+    },
+    {
+      "name": "Demel (Kohlmarkt)",
+      "kind": "cafe",
+      "url": "https://www.demel.com/",
+      "address": "Kohlmarkt 14, 1010 Wien",
+      "addressUrl": "https://www.demel.com/"
+    },
+    {
+      "name": "Joseph Brot (Fuehrichgasse)",
+      "kind": "bakery",
+      "url": "https://www.joseph.co.at/en/standorte/",
+      "address": "Führichgasse 6, 1010 Vienna",
+      "addressUrl": "https://www.joseph.co.at/en/standorte/",
+      "localName": "Joseph Brot"
+    },
+    {
+      "name": "MOTTO am Fluss",
+      "kind": "meal",
+      "url": "https://mottoamfluss.at/en/",
+      "address": "Franz-Josefs-Kai 2, 1010 Wien",
+      "addressUrl": "https://mottoamfluss.at/en/contact/"
+    },
+    {
+      "name": "Figlmueller (Wollzeile)",
+      "kind": "meal",
+      "url": "https://www.figlmueller.at/en/wollzeile/",
+      "address": "Wollzeile 5, 1010 Vienna",
+      "addressUrl": "https://www.figlmueller.at/en/wollzeile/",
+      "localName": "Figlmüller"
+    },
+    {
+      "name": "Meissl & Schadn (Vienna)",
+      "kind": "meal",
+      "url": "https://meisslundschadn.at/en/meissl-schadn-vienna/",
+      "address": "Schubertring 10–12, 1010 Vienna",
+      "addressUrl": "https://meisslundschadn.at/en/meissl-schadn-vienna/"
+    },
+    {
+      "name": "KunstHausWien",
+      "kind": "museum",
+      "url": "https://www.kunsthauswien.com/en/",
+      "address": "Untere Weißgerberstraße 13, 1030 Vienna",
+      "addressUrl": "https://www.kunsthauswien.com/en/",
+      "localName": "Kunst Haus Wien"
+    },
+    {
+      "name": "Leopold Museum",
+      "kind": "museum",
+      "url": "https://www.leopoldmuseum.org/en/visit/opening-hours",
+      "address": "Museumsplatz 1, 1070 Wien",
+      "addressUrl": "https://www.leopoldmuseum.org/en/visit/getting-here"
+    },
+    {
+      "name": "St. Stephen's Cathedral",
+      "kind": "landmark",
+      "url": "https://www.stephanskirche.at/",
+      "address": "Stephansplatz 1, 1010 Wien",
+      "addressUrl": "https://stephansdom-wien.at/kontakt",
+      "localName": "Stephansdom",
+      "note": "the site's directions link gives Stephansplatz 3"
+    }
+  ]
+}

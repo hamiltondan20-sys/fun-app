@@ -1,0 +1,121 @@
+{
+  "city": "Munich, Germany",
+  "checkedOn": "2026-12-30",
+  "method": "Addresses only, for places reviewed in October 2026. Each was read on the place's own website, or that of the public body that runs it, by automated fetch. Opening hours and other details were not re-checked.",
+  "confirmed": [
+    {
+      "name": "Deutsches Museum (Museumsinsel)",
+      "kind": "museum",
+      "url": "https://www.deutsches-museum.de/en",
+      "address": "Museumsinsel 1, 80538 Munich",
+      "addressUrl": "https://www.deutsches-museum.de/en"
+    },
+    {
+      "name": "Munich Residence",
+      "kind": "landmark",
+      "url": "https://www.residenz-muenchen.de/englisch/tourist/opening.htm",
+      "address": "Residenzstraße 1, 80333 München",
+      "addressUrl": "https://www.residenz-muenchen.de/englisch/service/contact.htm",
+      "localName": "Residenz München",
+      "note": "printed as the administration's address"
+    },
+    {
+      "name": "BMW Welt",
+      "kind": "landmark",
+      "url": "https://www.bmw-welt.com/en/index.html",
+      "address": "Am Olympiapark 1, 80809 Munich",
+      "addressUrl": "https://www.bmw-welt.com/en/footer/metanavigation/kontakt.html"
+    },
+    {
+      "name": "BMW Museum",
+      "kind": "museum",
+      "url": "https://www.bmw-welt.com/en/index.html",
+      "address": "Am Olympiapark 2, 80809 Munich",
+      "addressUrl": "https://www.bmw-welt.com/en/footer/metanavigation/kontakt.html"
+    },
+    {
+      "name": "Munich Documentation Centre for the History of National Socialism",
+      "kind": "museum",
+      "url": "https://www.nsdoku.de/en",
+      "address": "Max-Mannheimer-Platz 1, 80333 Munich",
+      "addressUrl": "https://www.nsdoku.de/en",
+      "localName": "NS-Dokumentationszentrum München"
+    },
+    {
+      "name": "Augustiner Klosterwirt",
+      "kind": "meal",
+      "url": "https://www.augustiner-klosterwirt.de/index.php",
+      "address": "",
+      "note": "site returned an error (HTTP 500)"
+    },
+    {
+      "name": "Restaurant Tantris",
+      "kind": "meal",
+      "url": "https://tantris.de/en/",
+      "address": "Johann-Fichte-Straße 7, 80805 München",
+      "addressUrl": "https://tantris.de/en/",
+      "localName": "Tantris"
+    },
+    {
+      "name": "Rischart (Cafe am Marienplatz)",
+      "kind": "cafe",
+      "url": "https://www.rischart.de/filialen/cafes/",
+      "address": "Marienplatz 18, 80331 München",
+      "addressUrl": "https://www.rischart.de/filialen/cafes/",
+      "localName": "Rischart"
+    },
+    {
+      "name": "Hofbraeuhaus Muenchen",
+      "kind": "meal",
+      "url": "https://www.hofbraeuhaus.de/en/",
+      "address": "Platzl 9, 80331 Munich",
+      "addressUrl": "https://www.hofbraeuhaus.de/en/",
+      "localName": "Hofbräuhaus"
+    },
+    {
+      "name": "Schumann's Bar (Hofgarten)",
+      "kind": "bar",
+      "url": "https://www.schumanns.de/de/schumanns-bar.html",
+      "address": "Odeonsplatz 6-7, 80539 München",
+      "addressUrl": "https://www.schumanns.de/de/schumanns-bar.html"
+    },
+    {
+      "name": "Man versus Machine (Glockenbach)",
+      "kind": "cafe",
+      "url": "https://mvsm.coffee/pages/mvsm-locations",
+      "address": "Müllerstr. 23, 80469 München",
+      "addressUrl": "https://mvsm.coffee/pages/mvsm-locations"
+    },
+    {
+      "name": "Dallmayr Cafe Bistro",
+      "kind": "cafe",
+      "url": "https://www.dallmayr.com/de/delikatessenhaus/cafe-bistro/",
+      "address": "Dienerstraße 14, 80331 München",
+      "addressUrl": "https://www.dallmayr.com/de/delikatessenhaus/cafe-bistro/",
+      "localName": "Dallmayr"
+    },
+    {
+      "name": "Hellabrunn Zoo",
+      "kind": "park",
+      "url": "https://www.hellabrunn.de/en/",
+      "address": "Tierparkstr. 30, 81543 München",
+      "addressUrl": "https://www.hellabrunn.de/en/",
+      "localName": "Tierpark Hellabrunn"
+    },
+    {
+      "name": "Alte Pinakothek",
+      "kind": "museum",
+      "url": "https://www.pinakothek.de/en/alte-pinakothek",
+      "address": "Barer Strasse 27, 80333 Munich",
+      "addressUrl": "https://www.pinakothek.de/en/alte-pinakothek",
+      "note": "entrance on Theresienstrasse"
+    },
+    {
+      "name": "Lenbachhaus",
+      "kind": "museum",
+      "url": "https://www.lenbachhaus.de/en/visit/plan-your-visit",
+      "address": "",
+      "note": "site refused automated reading (HTTP 403)"
+    }
+  ]
+}
