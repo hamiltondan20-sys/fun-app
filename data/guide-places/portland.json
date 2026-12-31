@@ -1,0 +1,163 @@
+{
+ "city": "Portland, United States",
+ "retrievedOn": "2026-12-31",
+ "attribution": "© OpenStreetMap contributors, ODbL 1.0",
+ "places": [
+  {
+   "id": "plc_guide_portland_portland-japanese-garden",
+   "name": "Portland Japanese Garden",
+   "kind": "park",
+   "address": "611 SW Kingston Avenue, Portland, OR 97205",
+   "url": "https://japanesegarden.org/hours-admission/",
+   "checkedOn": "2026-12-21",
+   "lat": 45.51882,
+   "lng": -122.7081,
+   "osm": "way/130713767",
+   "basis": "name and official website"
+  },
+  {
+   "id": "plc_guide_portland_lan-su-chinese-garden",
+   "name": "Lan Su Chinese Garden",
+   "kind": "park",
+   "address": "239 NW Everett Street, Portland, OR 97209",
+   "url": "https://lansugarden.org/visit/",
+   "checkedOn": "2026-12-21",
+   "lat": 45.52569,
+   "lng": -122.67297,
+   "osm": "way/32482549",
+   "basis": "name and official website"
+  },
+  {
+   "id": "plc_guide_portland_portland-art-museum",
+   "name": "Portland Art Museum",
+   "kind": "museum",
+   "address": "1219 SW Park Ave. Portland, OR 97205",
+   "url": "https://portlandartmuseum.org/",
+   "checkedOn": "2026-12-21",
+   "lat": 45.51655,
+   "lng": -122.68341,
+   "osm": "way/1453455016",
+   "basis": "name and official website"
+  },
+  {
+   "id": "plc_guide_portland_omsi",
+   "name": "OMSI",
+   "kind": "museum",
+   "address": "1945 SE Water Ave, Portland, OR 97214",
+   "url": "https://omsi.edu/",
+   "checkedOn": "2026-12-21",
+   "lat": 45.50835,
+   "lng": -122.66566,
+   "osm": "way/57903098",
+   "basis": "name and official website"
+  },
+  {
+   "id": "plc_guide_portland_oregon-zoo",
+   "name": "Oregon Zoo",
+   "kind": "park",
+   "address": "4001 SW Canyon Road, Portland, OR 97221",
+   "url": "https://www.oregonzoo.org/visit",
+   "checkedOn": "2026-12-21",
+   "lat": 45.50981,
+   "lng": -122.71269,
+   "osm": "way/35969760",
+   "basis": "name and official website"
+  },
+  {
+   "id": "plc_guide_portland_pittock-mansion",
+   "name": "Pittock Mansion",
+   "kind": "museum",
+   "address": "3229 NW Pittock Drive Portland, OR 97210",
+   "url": "https://pittockmansion.org/visit/",
+   "checkedOn": "2026-12-21",
+   "lat": 45.5252,
+   "lng": -122.71624,
+   "osm": "way/73908289",
+   "basis": "name and official website"
+  },
+  {
+   "id": "plc_guide_portland_oregon-historical-society-museum",
+   "name": "Oregon Historical Society Museum",
+   "kind": "museum",
+   "address": "1200 SW Park Ave, Portland, OR 97205",
+   "url": "https://www.ohs.org/visit/",
+   "checkedOn": "2026-12-21",
+   "lat": 45.51586,
+   "lng": -122.68218,
+   "osm": "way/141453085",
+   "basis": "name and official website"
+  },
+  {
+   "id": "plc_guide_portland_international-rose-test-garden",
+   "name": "International Rose Test Garden",
+   "kind": "park",
+   "address": "400 SW Kingston Avenue Portland, OR 97210",
+   "url": "https://www.portland.gov/parks/washington-park-international-rose-test-garden",
+   "checkedOn": "2026-12-21",
+   "lat": 45.51933,
+   "lng": -122.70511,
+   "osm": "relation/11988114",
+   "basis": "name and official website"
+  },
+  {
+   "id": "plc_guide_portland_hoyt-arboretum",
+   "name": "Hoyt Arboretum",
+   "kind": "park",
+   "address": "4000 SW Fairview Blvd, Portland, OR 97221",
+   "url": "https://www.hoytarboretum.org/visit/plan-your-visit/",
+   "checkedOn": "2026-12-21",
+   "lat": 45.5158,
+   "lng": -122.71645,
+   "osm": "relation/11988110",
+   "basis": "name and official website"
+  },
+  {
+   "id": "plc_guide_portland_portland-chinatown-museum",
+   "name": "Portland Chinatown Museum",
+   "kind": "museum",
+   "address": "127 NW Third Avenue, Portland, OR 97209",
+   "url": "https://www.portlandchinatownmuseum.org/",
+   "checkedOn": "2026-12-21",
+   "lat": 45.52434,
+   "lng": -122.67362,
+   "osm": "node/6442437042",
+   "basis": "name and official website"
+  },
+  {
+   "id": "plc_guide_portland_le-pigeon",
+   "name": "Le Pigeon",
+   "kind": "meal",
+   "address": "738 E BURNSIDE ST PORTLAND, OR 97214",
+   "url": "https://www.lepigeon.com/",
+   "checkedOn": "2026-12-21",
+   "lat": 45.5228,
+   "lng": -122.65784,
+   "osm": "node/5079898215",
+   "basis": "name and street address"
+  },
+  {
+   "id": "plc_guide_portland_kachka",
+   "name": "Kachka",
+   "kind": "meal",
+   "address": "960 SE 11th Ave., Portland, OR 97214",
+   "url": "https://www.kachkapdx.com/",
+   "checkedOn": "2026-12-21",
+   "lat": 45.51574,
+   "lng": -122.6545,
+   "osm": "node/6217866645",
+   "basis": "name and official website"
+  },
+  {
+   "id": "plc_guide_portland_teardrop-lounge",
+   "name": "Teardrop Lounge",
+   "kind": "bar",
+   "address": "1015 NW Everett Street, Portland, Oregon",
+   "url": "https://www.teardroplounge.com/",
+   "checkedOn": "2026-12-21",
+   "lat": 45.52524,
+   "lng": -122.68165,
+   "osm": "node/6348632863",
+   "basis": "name and official website"
+  }
+ ]
+}

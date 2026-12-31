@@ -94,9 +94,9 @@
    "address": "40 Lower Ormond Quay, Dublin 1",
    "url": "https://www.winding-stair.com/",
    "checkedOn": "2026-10-04",
-   "lat": 53.34664,
-   "lng": -6.26368,
-   "osm": "way/660336977",
+   "lat": 53.34661,
+   "lng": -6.2637,
+   "osm": "node/10262421453",
    "basis": "name and street address"
   },
   {

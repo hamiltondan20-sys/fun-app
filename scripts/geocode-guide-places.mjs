@@ -16,6 +16,7 @@ import { fileURLToPath, pathToFileURL } from "node:url";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const SITS_IN = new Set(["meal", "cafe", "bar", "bakery"]);
+const SERVES = new Set(["restaurant", "cafe", "bar", "pub", "fast_food", "food_court", "nightclub", "bakery", "pastry", "confectionery", "chocolate", "coffee", "deli", "ice_cream", "winery", "biergarten"]);
 const NOT_A_PLACE = new Set(["highway", "railway", "place", "public_transport", "aeroway", "landuse"]);
 // Things named after a sight without being it.
 const NAMED_AFTER = new Set(["ferry_terminal", "bicycle_rental", "board", "map", "guidepost", "parking", "parking_entrance", "bus_station", "taxi", "toilets"]);
@@ -129,8 +130,8 @@ export function judge(place, result, center, siblings = []) {
 
 // The research records keep reviewers' quotes and notes; travelers only need the address.
 export function displayAddress(address) {
-  if (!address || /\b(listed at|office at|located (at|beneath)|will take you|directions link|map link|coordinates|beach near)\b/i.test(address) || /\b(no|not|without)\b.{0,30}\b(address|published|given)\b/i.test(address)) return "";
-  return address.replace(/["“”«»]/g, "").replace(/\s*\([^)]*https?:[^)]*\)/gi, "").replace(/^([\p{L} ]{0,20}(ingresso|entrance|entrada|entr[ée]e|eingang|address|location)\s*:|the entrance of)\s*/iu, "").replace(/\s+\|\s+/g, ", ").replace(/\s*\((?=[^)]*\b(address|entrance|office|shop|branch|second|site|page|listed|published|hotel|also|per|the|its|main|same|near|inside|as|given|from|desk)\b)[^)]*\)/gi, "")
+  if (!address || /\b(listed at|office at|located (at|beneath|in|on)|bounded by|company address|moved to|will take you|directions link|map link|coordinates|beach near)\b/i.test(address) || /\b(no|not|without)\b.{0,30}\b(address|published|given)\b/i.test(address)) return "";
+  return address.replace(/["“”«»]/g, "").replace(/\s*\([^)]*https?:[^)]*\)/gi, "").replace(/^([\p{L} ]{0,20}(ingresso|entrance|entrada|entr[ée]e|eingang|address|adresse|location)\s*:|the entrance of|exhibitions shown at)\s*/iu, "").replace(/\s+\|\s+/g, ", ").replace(/\s*\((?=[^)]*\b(address|entrance|office|shop|branch|second|site|page|listed|published|hotel|also|per|the|its|main|same|near|inside|as|given|gives|from|desk|impressum|legal notice|sic|rendered)\b)[^)]*\)/gi, "")
     .split(/[;]| \/ /)[0].replace(/\s+/g, " ").replace(/\s+([,.])/g, "$1").replace(/[\s,.–-]+$/, "").trim();
 }
 
@@ -193,7 +194,9 @@ async function main() {
       const pick = (results) => results.forEach((result) => {
         const reason = judge(place, result, center, results);
         const rank = ["name and street address", "name and official website", "name and street", "name of a one-of-a-kind sight"];
-        if (reason && (!hit || rank.indexOf(reason) < rank.indexOf(basis))) [hit, basis] = [result, reason];
+        // Of two equal matches for somewhere to eat, take the one that serves food, not a hotel of that name.
+        const better = hit && reason === basis && SITS_IN.has(place.kind) && SERVES.has(result.type) && !SERVES.has(hit.type);
+        if (reason && (!hit || better || rank.indexOf(reason) < rank.indexOf(basis))) [hit, basis] = [result, reason];
       });
       pick(await search(`${knownAs(place)[0]}, ${city}`));
       const query = hit ? "" : addressQuery(place.address, city);

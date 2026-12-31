@@ -1,6 +1,6 @@
 {
  "city": "Santorini, Greece",
- "retrievedOn": "2026-12-29",
+ "retrievedOn": "2026-12-31",
  "attribution": "© OpenStreetMap contributors, ODbL 1.0",
  "places": [
   {
@@ -109,6 +109,18 @@
    "lat": 36.38795,
    "lng": 25.45736,
    "osm": "node/4121096989",
+   "basis": "name and official website"
+  },
+  {
+   "id": "plc_guide_santorini_to-psaraki",
+   "name": "To Psaraki",
+   "kind": "meal",
+   "address": "Vlychada Marina, Santorini, 84700, Greece",
+   "url": "https://www.topsaraki.gr/",
+   "checkedOn": "2026-12-10",
+   "lat": 36.33799,
+   "lng": 25.43505,
+   "osm": "node/9697534817",
    "basis": "name and official website"
   }
  ]

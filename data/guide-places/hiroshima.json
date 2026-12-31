@@ -1,0 +1,127 @@
+{
+ "city": "Hiroshima, Japan",
+ "retrievedOn": "2026-12-31",
+ "attribution": "© OpenStreetMap contributors, ODbL 1.0",
+ "places": [
+  {
+   "id": "plc_guide_hiroshima_hiroshima-peace-memorial-museum",
+   "name": "Hiroshima Peace Memorial Museum",
+   "kind": "museum",
+   "address": "1-2 Nakajima-cho, Naka-ku, Hiroshima 730-0811 Japan",
+   "url": "https://hpmmuseum.jp/?lang=eng",
+   "checkedOn": "2026-10-28",
+   "lat": 34.39181,
+   "lng": 132.4521,
+   "osm": "way/60867023",
+   "basis": "name and official website"
+  },
+  {
+   "id": "plc_guide_hiroshima_peace-memorial-park",
+   "name": "Peace Memorial Park",
+   "kind": "park",
+   "address": "広島市中区中島町1及び大手町1-10",
+   "url": "https://www.city.hiroshima.lg.jp/site/hiroshima-park/7480.html",
+   "checkedOn": "2026-10-28",
+   "lat": 34.39318,
+   "lng": 132.4523,
+   "osm": "relation/1971933",
+   "basis": "name and official website"
+  },
+  {
+   "id": "plc_guide_hiroshima_hiroshima-castle-ninomaru",
+   "name": "Hiroshima Castle (Ninomaru)",
+   "kind": "landmark",
+   "address": "〒730-0011 広島市中区基町21番1号",
+   "url": "https://hiroshimacastle.jp/",
+   "checkedOn": "2026-10-28",
+   "lat": 34.40215,
+   "lng": 132.45954,
+   "osm": "way/145661233",
+   "basis": "name of a one-of-a-kind sight"
+  },
+  {
+   "id": "plc_guide_hiroshima_itsukushima-shrine",
+   "name": "Itsukushima Shrine",
+   "kind": "landmark",
+   "address": "1-1 Miyajima-cho, Hatsukaichi, Hiroshima 739-0588",
+   "url": "https://www.itsukushimajinja.jp/en/admission.html",
+   "checkedOn": "2026-10-28",
+   "lat": 34.29653,
+   "lng": 132.31901,
+   "osm": "way/1306168429",
+   "basis": "name and official website"
+  },
+  {
+   "id": "plc_guide_hiroshima_orizuru-tower",
+   "name": "Orizuru Tower",
+   "kind": "scenic",
+   "address": "1-2-1 Ootemachi, Naka-ku, Hiroshima, Hiroshima-pref., 730-0051",
+   "url": "https://www.orizurutower.jp/en/access/",
+   "checkedOn": "2026-10-28",
+   "lat": 34.39567,
+   "lng": 132.45469,
+   "osm": "way/105823445",
+   "basis": "name and official website"
+  },
+  {
+   "id": "plc_guide_hiroshima_hiroshima-museum-of-art",
+   "name": "Hiroshima Museum of Art",
+   "kind": "museum",
+   "address": "3 - 2 Motomachi, Naka-ku, Hiroshima Japan",
+   "url": "https://www.hiroshima-museum.jp/en/",
+   "checkedOn": "2026-10-28",
+   "lat": 34.39862,
+   "lng": 132.45811,
+   "osm": "relation/1398010",
+   "basis": "name of a one-of-a-kind sight"
+  },
+  {
+   "id": "plc_guide_hiroshima_hiroshima-prefectural-art-museum",
+   "name": "Hiroshima Prefectural Art Museum",
+   "kind": "museum",
+   "address": "〒730-0014 広島市中区上幟町2-22",
+   "url": "https://www.hpam.jp/museum/",
+   "checkedOn": "2026-10-28",
+   "lat": 34.39997,
+   "lng": 132.46612,
+   "osm": "way/69827597",
+   "basis": "name and official website"
+  },
+  {
+   "id": "plc_guide_hiroshima_daisho-in",
+   "name": "Daisho-in",
+   "kind": "landmark",
+   "address": "〒739-0592 広島県廿日市市宮島町210",
+   "url": "https://daisho-in.com/",
+   "checkedOn": "2026-10-28",
+   "lat": 34.29173,
+   "lng": 132.31858,
+   "osm": "way/111989802",
+   "basis": "name and official website"
+  },
+  {
+   "id": "plc_guide_hiroshima_miyajima-public-aquarium",
+   "name": "Miyajima Public Aquarium",
+   "kind": "museum",
+   "address": "〒739-0534 広島県廿日市市宮島町10-3",
+   "url": "https://www.miyajima-aqua.jp/guide/",
+   "checkedOn": "2026-10-28",
+   "lat": 34.29548,
+   "lng": 132.31565,
+   "osm": "node/1423631831",
+   "basis": "name and official website"
+  },
+  {
+   "id": "plc_guide_hiroshima_hiroshima-national-peace-memorial-hall-f",
+   "name": "Hiroshima National Peace Memorial Hall for the Atomic Bomb Victims",
+   "kind": "museum",
+   "address": "1-6 Nakajima-cho, Naka-ku, Hiroshima City 730-0811",
+   "url": "https://www.hiro-tsuitokinenkan.go.jp/en/",
+   "checkedOn": "2026-10-28",
+   "lat": 34.39311,
+   "lng": 132.45344,
+   "osm": "way/196472299",
+   "basis": "name and official website"
+  }
+ ]
+}

@@ -1,6 +1,6 @@
 {
  "city": "Budapest, Hungary",
- "retrievedOn": "2026-12-29",
+ "retrievedOn": "2026-12-31",
  "attribution": "© OpenStreetMap contributors, ODbL 1.0",
  "places": [
   {
@@ -154,9 +154,9 @@
    "address": "1051 Budapest Vörösmarty Square 7-8",
    "url": "https://www.gerbeaud.hu/en/",
    "checkedOn": "2026-10-25",
-   "lat": 47.49708,
-   "lng": 19.05038,
-   "osm": "relation/11897",
+   "lat": 47.49701,
+   "lng": 19.05034,
+   "osm": "node/276510449",
    "basis": "name and street address"
   },
   {
