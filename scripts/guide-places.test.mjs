@@ -229,3 +229,39 @@ test("every location confirmed by hand is on the map as recorded, with a reason"
     });
   });
 });
+
+test("the rebuilt New York, Rome, Tokyo and Barcelona plans use only reviewed places, once each, on compact days", () => {
+  const planner = vm.createContext({ window: { HB_DATA: {} } });
+  vm.runInContext(read("data/trip-content.js"), planner);
+  const helpers = planner.window.HB_TRIP_HELPERS;
+  // Its website refused our checks, so the plan names it and says so instead of describing it.
+  const unchecked = "Colosseum and Roman Forum";
+  const fewestPins = { "New York, United States": 19, "Rome, Italy": 16, "Tokyo, Japan": 11, "Barcelona, Spain": 16 };
+  Object.entries(fewestPins).forEach(([city, fewest]) => {
+    const { data } = cities.find((item) => item.city === city);
+    const reviewed = Object.keys(ledger[city].placeSources).map((name) => ({ name }));
+    const days = helpers.getConcreteTripTemplates(city.split(",")[0], ["A", "B", "C"]);
+    assert.equal(days.length, 5, city);
+    assert.match(days[4].timeline.at(-1).title, /^Pack and travel$/, city);
+    const used = [];
+    let pins = 0;
+    days.forEach((day) => {
+      // A day with free time or five stops is never padded with an invented stop.
+      assert.ok(day.timeline.length >= 5 || day.timeline.some((step) => step.kind === "flexible"), day.title);
+      const spots = day.timeline.filter((step) => step.kind !== "flexible").map((step) => {
+        if (step.title === unchecked) {
+          assert.match(step.copy, /haven't been able to confirm/);
+          return null;
+        }
+        const named = guide.placeNamedIn(step.title, reviewed);
+        assert.ok(named, `${city}: ${step.title} isn't in the reviewed guide`);
+        used.push(named.name);
+        return guide.placeNamedIn(step.title, data.places);
+      }).filter(Boolean);
+      pins += spots.length;
+      spots.forEach((a) => spots.forEach((b) => assert.ok(distanceKm(a, b) < 10, `${city}: ${a.name} and ${b.name}`)));
+    });
+    assert.equal(new Set(used).size, used.length, `${city} repeats a place`);
+    assert.ok(pins >= fewest, `${city}: ${pins} pins`);
+  });
+});

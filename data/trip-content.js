@@ -1234,144 +1234,268 @@ window.HB_TRIP_HELPERS.getConcreteTripTemplates = function(city, areas) {
             ]
           }
         ],
+        // Rebuilt 2026-12-31 from places in the reviewed guide. "weather" holds closing days and booking notes.
         Rome: [
           {
-            title: "First evening in Centro Storico",
-            rationale: "This keeps the first day simple while still giving you a real taste of central Rome.",
-            highlight: "Piazza Navona",
-            timeShape: "Light and flexible",
-            weather: "Stay close to the center so the first day feels easy.",
-            itemTitle: "Piazza Navona + Armando al Pantheon",
-            itemBody: "Use the first afternoon for Piazza Navona, the Pantheon area, and a low-pressure first dinner nearby.",
-            fit: "It lets the trip start with atmosphere, not a giant checklist.",
+            title: "The Colosseum and the Capitoline Hill",
+            rationale: "Ancient Rome first: the Colosseum and Forum in the morning, then the museums on the hill beside them.",
+            highlight: "Colosseum and Roman Forum",
+            timeShape: "Ruins morning, museum afternoon, evening drinks",
+            weather: "Book the Colosseum ahead on its official site, colosseo.it. We couldn't check its hours ourselves. The Capitoline Museums close early on 24 and 31 December.",
+            itemTitle: "Colosseum + Musei Capitolini + Drink Kong",
+            itemBody: "See the Colosseum and the Roman Forum in the morning, have lunch nearby, visit the Capitoline Museums in the afternoon, and end in Monti with drinks at Drink Kong.",
+            fit: "The ruins, the museums and the evening bar sit close together, so there is little crossing the city.",
             timeline: [
-              { time: "3:00 PM", title: "Check in near Centro Storico", copy: "Settle in before using the late afternoon for one central area." },
-              { time: "5:00 PM", title: "Piazza Navona + Pantheon walk", copy: "Start with two of the easiest classic Rome moments to pair together." },
-              { time: "7:30 PM", title: "Dinner at Armando al Pantheon", copy: "A classic first dinner near the center keeps the evening simple." }
+              { time: "9:00 AM", title: "Colosseum and Roman Forum", copy: "Book tickets ahead on the official site, colosseo.it, and check the hours there; we haven't been able to confirm them." },
+              { time: "12:30 PM", title: "Lunch near the Forum (your choice)", copy: "Nothing is booked.", kind: "flexible" },
+              { time: "2:30 PM", title: "Musei Capitolini", copy: "On Piazza del Campidoglio. Usually open every day until 7:30 PM, with last admission an hour before closing." },
+              { time: "5:30 PM", title: "Walk and dinner in Monti (your choice)", copy: "Nothing is booked; look around the streets between the Forum and your evening stop.", kind: "flexible" },
+              { time: "8:30 PM", title: "Evening drinks at Drink Kong", copy: "Piazza di San Martino ai Monti 8. Open from 6:30 PM; it takes online reservations for up to six people." }
             ]
           },
           {
-            title: "Forum morning + long lunch in Monti",
-            rationale: "The ancient Rome portion gets real weight here, then the day eases into one of the best nearby neighborhoods.",
-            highlight: "Roman Forum",
-            timeShape: "Planned, with room to wander",
-            weather: "Start earlier because the ancient sites take more out of the day than they look like they will.",
-            itemTitle: "Forum + Monti afternoon",
-            itemBody: "Put the Roman Forum and Colosseum stretch first, then use Monti for lunch and a slower follow-through.",
-            fit: "It handles the big history piece well without letting it wipe out the rest of the day.",
-            timeline: [
-              { time: "9:00 AM", title: "Colosseum + Roman Forum", copy: "Do the heaviest sightseeing stretch earlier while energy is highest." },
-              { time: "12:30 PM", title: "Lunch at La Taverna dei Fori Imperiali", copy: "Stay close by and let lunch slow the day down." },
-              { time: "4:00 PM", title: "Monti wandering", copy: "Use the late afternoon for a neighborhood that still feels Roman without another major site." }
-            ]
-          },
-          {
-            title: "Trastevere + Vatican contrast day",
-            rationale: "This day pairs one major sight with a neighborhood that feels lived-in and memorable afterward.",
+            title: "The Vatican Museums and St. Peter's",
+            rationale: "The two big Vatican visits share one day, with pizza between them and dinner in Trastevere.",
             highlight: "Vatican Museums",
-            timeShape: "Balanced with time for meals",
-            weather: "Keep the afternoon easier after the Vatican stretch.",
-            itemTitle: "Vatican morning + Trastevere evening",
-            itemBody: "Handle the Vatican first, then let Trastevere take over the evening with dinner and slower streets.",
-            fit: "It makes the day feel complete without stacking too many big-ticket sights.",
+            timeShape: "Museum morning, basilica afternoon, Trastevere dinner",
+            weather: "The Vatican Museums are closed on Sundays, except the last one of the month. Da Enzo al 29 is closed on Sundays too.",
+            itemTitle: "Vatican Museums + St. Peter's Basilica + Da Enzo al 29",
+            itemBody: "Start early at the Vatican Museums, have pizza at Pizzarium, see St. Peter's Basilica in the afternoon, and finish with dinner at Da Enzo al 29 in Trastevere.",
+            fit: "Both Vatican visits happen on one trip across the city.",
             timeline: [
-              { time: "9:00 AM", title: "Vatican Museums", copy: "Use the morning for the main Vatican visit while crowds are easier to handle." },
-              { time: "1:00 PM", title: "Lunch at Roscioli", copy: "Give the middle of the day a real meal instead of grabbing something rushed." },
-              { time: "7:30 PM", title: "Dinner at Da Enzo al 29", copy: "End in Trastevere where the evening naturally feels warmer and more local." }
+              { time: "8:30 AM", title: "Vatican Museums", copy: "Open from 8 AM, Monday to Saturday. Buy tickets only at tickets.museivaticani.va; the museums warn about lookalike sites.", closedDays: ["sun"], closedNote: "Closed on Sundays, except the last one of the month." },
+              { time: "12:30 PM", title: "Lunch at Pizzarium (Via della Meloria)", copy: "Via della Meloria 43. Its hours are not on its website, so check before you go." },
+              { time: "2:30 PM", title: "St. Peter's Basilica", copy: "The security entrance is on the right side of St. Peter's Square as you face the basilica. The dome closes earlier than the church." },
+              { time: "4:30 PM", title: "Free time before dinner", copy: "Rest, or walk along the river toward Trastevere.", kind: "flexible" },
+              { time: "7:00 PM", title: "Dinner at Da Enzo al 29", copy: "Via dei Vascellari 29. It doesn't take reservations, so arrive near the 6:30 PM opening for a shorter wait.", closedDays: ["sun"] }
+            ]
+          },
+          {
+            title: "Doria Pamphilj, the Ara Pacis and the Pincio",
+            rationale: "A quieter museum day that ends with a view over the city.",
+            highlight: "Galleria Doria Pamphilj",
+            timeShape: "Two museums, then a terrace view",
+            weather: "Galleria Doria Pamphilj is closed on Wednesdays, and Supplizio on Sundays.",
+            itemTitle: "Galleria Doria Pamphilj + Ara Pacis + Pincio terrace",
+            itemBody: "Visit Galleria Doria Pamphilj in the morning, have a quick lunch at Supplizio, see the Ara Pacis in the afternoon, and walk up to the Pincio.",
+            fit: "Every stop is in or beside the historic center.",
+            timeline: [
+              { time: "10:00 AM", title: "Galleria Doria Pamphilj", copy: "Enter at Via del Corso 305. Tickets can be booked online.", closedDays: ["wed"] },
+              { time: "12:30 PM", title: "Lunch at Supplizio", copy: "Via dei Banchi Vecchi 143. Lunch is served from noon to 3:30 PM, Monday to Saturday.", closedDays: ["sun"] },
+              { time: "2:30 PM", title: "Museo dell'Ara Pacis", copy: "On Lungotevere in Augusta. Usually open every day until 7:30 PM." },
+              { time: "4:30 PM", title: "Passeggiata del Pincio", copy: "A park terrace above Piazza del Popolo. It is always open, and there is bike rental nearby." },
+              { time: "7:30 PM", title: "Dinner near Piazza del Popolo (your choice)", copy: "Nothing is booked.", kind: "flexible" }
+            ]
+          },
+          {
+            title: "The Appian Way and a special dinner",
+            rationale: "Open space in the morning, a free afternoon, and the trip's big dinner.",
+            highlight: "La Pergola",
+            timeShape: "Park morning, free afternoon, booked dinner",
+            weather: "Book La Pergola well ahead and ask which days it is open. The Appian Way park and the restaurant are on opposite sides of the city, so go back to your hotel in between.",
+            itemTitle: "Appian Way park + La Pergola",
+            itemBody: "Spend the morning in the Appian Way park, take the afternoon off, and have dinner at La Pergola.",
+            fit: "The free afternoon gives you time to change and cross the city before dinner.",
+            timeline: [
+              { time: "9:30 AM", title: "Parco Regionale dell'Appia Antica", copy: "Via Appia Antica 42. The park has bike rental; check its website for weather alerts before you go." },
+              { time: "12:30 PM", title: "Lunch near the Appian Way (your choice)", copy: "Nothing is booked.", kind: "flexible" },
+              { time: "2:30 PM", title: "Free afternoon", copy: "Go back to your hotel and rest before dinner.", kind: "flexible" },
+              { time: "7:30 PM", title: "Dinner at La Pergola", copy: "In the Rome Cavalieri hotel on Via Alberto Cadlolo. Book a table online or by phone; plan a taxi each way." }
+            ]
+          },
+          {
+            title: "The Pantheon and the Trevi Fountain",
+            rationale: "An easy last day: a bakery breakfast and two central sights, with the afternoon kept for packing.",
+            highlight: "Pantheon",
+            timeShape: "Short central walk, then time to pack",
+            weather: "Armando al Pantheon is closed on Sundays and takes bookings online only.",
+            itemTitle: "Pantheon + Trevi Fountain + a last Roman lunch",
+            itemBody: "Have breakfast at Antico Forno Roscioli, see the Pantheon and the Trevi Fountain, and finish with lunch at Armando al Pantheon before you pack.",
+            fit: "Everything is within a short walk, so it is easy to stop early.",
+            timeline: [
+              { time: "8:30 AM", title: "Breakfast at Antico Forno Roscioli (Via dei Chiavari)", copy: "Via dei Chiavari 34. The bakery opens at 7:30 AM every day." },
+              { time: "10:00 AM", title: "Pantheon", copy: "Open from 9 AM. Book a ticket on its official site, pantheonroma.com." },
+              { time: "11:30 AM", title: "Trevi Fountain", copy: "You can see it for free from outside. Going down to the water costs €2 for visitors, and opens at 11:30 AM on Mondays and Fridays." },
+              { time: "1:00 PM", title: "Lunch at Armando al Pantheon", copy: "Salita de' Crescenzi 31. Lunch starts at 12:30 PM; book online.", closedDays: ["sun"] },
+              { time: "3:00 PM", title: "Pack and travel", copy: "Keep the rest of the day for checkout and the journey.", kind: "flexible" }
             ]
           }
         ],
+        // Rebuilt 2026-12-31 from places in the reviewed guide. "weather" holds closing days and booking notes.
         Tokyo: [
           {
-            title: "First night in Shinjuku",
-            rationale: "The first night stays practical and energetic without asking too much from you after a long flight.",
-            highlight: "Omoide Yokocho",
-            timeShape: "Light and flexible",
-            weather: "Keep the first stretch of Tokyo close and low-friction.",
-            itemTitle: "Shinjuku walk + Omoide Yokocho dinner",
-            itemBody: "Start with Shinjuku's energy, then keep dinner close by in one of the city's easiest first-night areas.",
-            fit: "It feels unmistakably Tokyo, but still respects that arrival day has limits.",
-            timeline: [
-              { time: "4:00 PM", title: "Check in around Shinjuku", copy: "Get comfortable first so Tokyo feels exciting, not demanding, on the first night." },
-              { time: "6:00 PM", title: "Shinjuku station-side walk", copy: "Take in the lights and energy without turning the first evening into a route-planning exercise." },
-              { time: "7:30 PM", title: "Dinner in Omoide Yokocho", copy: "A compact first-night food stop makes Tokyo feel real right away without extra friction." }
-            ]
-          },
-          {
-            title: "Asakusa + Senso-ji morning",
-            rationale: "Tokyo's traditional side gets enough room here to feel immersive instead of rushed.",
+            title: "Asakusa, Tokyo Skytree and Ueno",
+            rationale: "Old Tokyo first: the city's best-known temple, the tower across the river, and the national museum.",
             highlight: "Senso-ji",
-            timeShape: "Planned, with room to wander",
-            weather: "Give Asakusa enough time to feel like a district, not just one temple stop.",
-            itemTitle: "Senso-ji + Sumida side afternoon",
-            itemBody: "Build the day around Senso-ji, local snacks, and the slower rhythm around Asakusa afterward.",
-            fit: "It lets the traditional side of Tokyo breathe instead of squeezing it between busier districts.",
+            timeShape: "Temple morning, tower, museum afternoon",
+            weather: "Tokyo National Museum is closed on Mondays, or the next day when Monday is a holiday, and from December 26 to 31.",
+            itemTitle: "Senso-ji + Tokyo Skytree + Tokyo National Museum",
+            itemBody: "Visit Senso-ji in the morning, go up Tokyo Skytree before lunch, and spend the afternoon at Tokyo National Museum in Ueno Park.",
+            fit: "All three are on the same side of the city.",
             timeline: [
-              { time: "9:30 AM", title: "Senso-ji and Nakamise", copy: "Get here early enough that the temple district still feels immersive rather than just crowded." },
-              { time: "12:30 PM", title: "Lunch at Daikokuya Tempura", copy: "Keep lunch rooted in Asakusa so the district has time to feel complete." },
-              { time: "4:00 PM", title: "Tokyo Skytree view", copy: "Finish with a skyline contrast that still makes sense from this side of the city." }
+              { time: "9:00 AM", title: "Senso-ji", copy: "The main hall opens at 6:30 AM from October to March, and closes at 5 PM." },
+              { time: "11:30 AM", title: "Tokyo Skytree", copy: "Check the day's opening hours on the tower's site before you go." },
+              { time: "1:30 PM", title: "Lunch near Tokyo Skytree (your choice)", copy: "Nothing is booked.", kind: "flexible" },
+              { time: "3:00 PM", title: "Tokyo National Museum", copy: "In Ueno Park. It closes at 5 PM on most days and 8 PM on Fridays and Saturdays; last admission is 30 minutes before.", closedDays: ["mon"] },
+              { time: "6:30 PM", title: "Dinner around Ueno or Asakusa (your choice)", copy: "Nothing is booked.", kind: "flexible" }
             ]
           },
           {
-            title: "Shibuya + Harajuku contrast day",
-            rationale: "This brings together Tokyo's high-energy side and its style-heavy side without wasting the day in transit.",
-            highlight: "Shibuya Crossing",
-            timeShape: "Balanced with time for meals",
-            weather: "Keep the route simple so the neighborhoods can do the work.",
-            itemTitle: "Shibuya Crossing + Harajuku afternoon",
-            itemBody: "Anchor the day around Shibuya Crossing, then move into Harajuku and Omotesando without overbuilding it.",
-            fit: "It feels like a classic Tokyo day, while still giving each neighborhood enough space to be itself.",
+            title: "Meiji Jingu and Shibuya",
+            rationale: "A forest shrine in the morning and the rooftop view over Shibuya at the end of the afternoon.",
+            highlight: "SHIBUYA SKY",
+            timeShape: "Shrine morning, rooftop view, noodles",
+            weather: "Buy Shibuya Sky tickets ahead if you can; you can't take bags onto the rooftop. Meiji Jingu's gates follow sunrise and sunset.",
+            itemTitle: "Meiji Jingu + SHIBUYA SKY",
+            itemBody: "Start with coffee at Fuglen Tokyo, walk through Meiji Jingu, have udon for lunch, spend the afternoon in Harajuku, and go up to Shibuya Sky before ramen in Ebisu.",
+            fit: "The day stays on the west side of the city, from the shrine down to Ebisu.",
             timeline: [
-              { time: "10:00 AM", title: "Meiji Jingu start", copy: "A calmer start helps the rest of the Shibuya and Harajuku contrast land better." },
-              { time: "1:00 PM", title: "Lunch at Uobei Shibuya Dogenzaka", copy: "Keep lunch central and straightforward before the busiest part of the day arrives." },
-              { time: "6:00 PM", title: "Shibuya Sky view", copy: "End with a skyline payoff that makes the whole district feel worth it." }
+              { time: "8:30 AM", title: "Breakfast at Fuglen Tokyo (Tomigaya)", copy: "Coffee and baked goods from 7 AM every day." },
+              { time: "10:00 AM", title: "Meiji Jingu", copy: "Open every day. The gates open at sunrise and close at sunset." },
+              { time: "12:30 PM", title: "Lunch at Udon Shin", copy: "In Yoyogi, open from 11 AM. Noodles take 10 to 15 minutes after you order; you can reserve online." },
+              { time: "2:30 PM", title: "Free time in Harajuku", copy: "Nothing is scheduled. Walk or shop on the way to Shibuya.", kind: "flexible" },
+              { time: "5:00 PM", title: "SHIBUYA SKY", copy: "The last entry is at 9:20 PM. Leave your bags before you go up to the roof." },
+              { time: "7:30 PM", title: "Dinner at AFURI (Ebisu)", copy: "Ramen until late, every day. This branch does not take cash." }
+            ]
+          },
+          {
+            title: "teamLab Planets and Roppongi",
+            rationale: "Digital art by the bay, then a museum and a city view at the top of the same Roppongi tower.",
+            highlight: "teamLab Planets TOKYO",
+            timeShape: "Art morning, tower afternoon, izakaya dinner",
+            weather: "Mori Art Museum closes at 5 PM on Tuesdays. Check the closed days for teamLab Planets when you book.",
+            itemTitle: "teamLab Planets + Mori Art Museum + Tokyo City View",
+            itemBody: "Spend the morning at teamLab Planets, cross to Roppongi for Mori Art Museum and Tokyo City View, and have dinner at Gonpachi.",
+            fit: "The museum and the view share a building, and dinner is close to it.",
+            timeline: [
+              { time: "10:00 AM", title: "teamLab Planets TOKYO", copy: "Book ahead on the official site, and check that your date isn't a closed day." },
+              { time: "1:00 PM", title: "Lunch on the way to Roppongi (your choice)", copy: "Nothing is booked.", kind: "flexible" },
+              { time: "3:00 PM", title: "Mori Art Museum", copy: "On the 53rd floor of Roppongi Hills Mori Tower." },
+              { time: "5:00 PM", title: "Tokyo City View", copy: "One floor below the museum. Usually open until 10 PM, with last admission at 9:30 PM." },
+              { time: "7:30 PM", title: "Dinner at Gonpachi (Nishi-Azabu)", copy: "Open every day until late." }
+            ]
+          },
+          {
+            title: "The Imperial Palace gardens and a special dinner",
+            rationale: "A calm garden day that builds to the trip's big dinner.",
+            highlight: "Narisawa",
+            timeShape: "Garden morning, free afternoon, booked dinner",
+            weather: "The East Gardens are closed on Mondays and Fridays, and from December 28 to January 3. Bar High Five is closed on Sundays and national holidays.",
+            itemTitle: "Imperial Palace East Gardens + Narisawa + Bar High Five",
+            itemBody: "Have coffee at Glitch, walk the Imperial Palace East Gardens, keep the afternoon free around Ginza, then have dinner at Narisawa and a cocktail at Bar High Five.",
+            fit: "The daytime stops are close together, and the free afternoon leaves energy for the evening.",
+            timeline: [
+              { time: "9:00 AM", title: "Coffee at Glitch Coffee (Jimbocho)", copy: "Opens at 8 AM on weekdays and 9 AM on weekends." },
+              { time: "10:30 AM", title: "Imperial Palace East Gardens", copy: "Free to enter. Use the Ote-mon, Hirakawa-mon or Kitahanebashi-mon gate.", closedDays: ["mon","fri"] },
+              { time: "1:00 PM", title: "Lunch and a free afternoon around Ginza", copy: "Nothing is booked.", kind: "flexible" },
+              { time: "6:30 PM", title: "Dinner at Narisawa", copy: "In Minami-Aoyama. Book ahead through the link on its website; it does not take phone reservations." },
+              { time: "9:30 PM", title: "Drinks at Bar High Five", copy: "A basement bar in Ginza. It takes no reservations; last entry is at midnight.", closedDays: ["sun"] }
+            ]
+          },
+          {
+            title: "Last day in Shinjuku",
+            rationale: "An easy last day: one garden, one free view, and time to pack.",
+            highlight: "Shinjuku Gyoen National Garden",
+            timeShape: "Garden, free view, then time to pack",
+            weather: "Shinjuku Gyoen is closed on Mondays, or the next weekday when Monday is a holiday, and over New Year. The observation decks close from December 29 to 31 and on January 2 and 3.",
+            itemTitle: "Shinjuku Gyoen + the Metropolitan Government view",
+            itemBody: "Walk in Shinjuku Gyoen, see the city from the free observation decks at the Metropolitan Government Building, and keep the afternoon for packing.",
+            fit: "Both stops are in Shinjuku, so it is easy to stop early.",
+            timeline: [
+              { time: "9:30 AM", title: "Shinjuku Gyoen National Garden", copy: "Check the day's opening time on the garden's site; tickets are sold online too.", closedDays: ["mon"] },
+              { time: "11:30 AM", title: "Tokyo Metropolitan Government Building Observation Decks", copy: "Free. The south deck closes on the first and third Tuesday of the month, and the north deck on the second and fourth Monday." },
+              { time: "1:00 PM", title: "Lunch in Shinjuku (your choice)", copy: "Nothing is booked.", kind: "flexible" },
+              { time: "3:00 PM", title: "Pack and travel", copy: "Keep the rest of the day for checkout and the journey.", kind: "flexible" }
             ]
           }
         ],
+        // Rebuilt 2026-12-31 from places in the reviewed guide. "weather" holds closing days and booking notes.
         NewYork: [
           {
-            title: "First afternoon in the West Village",
-            rationale: "The first afternoon stays compact and neighborhood-led, which is usually the best way to land in New York.",
-            highlight: "West Village + Via Carota",
-            timeShape: "Light and flexible",
-            weather: "Stay local on day one so the city doesn't feel like work right away.",
-            itemTitle: "West Village stroll + Via Carota dinner",
-            itemBody: "Start with one of the easiest Manhattan neighborhoods to enjoy, then settle into a strong first-night dinner.",
-            fit: "It brings in real New York energy without asking you to tackle the whole city on day one.",
-            timeline: [
-              { time: "4:00 PM", title: "Check in and head to the West Village", copy: "Let the first stretch stay neighborhood-based so New York feels inviting right away." },
-              { time: "5:30 PM", title: "Washington Square + side streets", copy: "Make the first walk about the city's feel, not about covering landmarks." },
-              { time: "7:30 PM", title: "Dinner at Via Carota", copy: "One strong first dinner gives the trip a proper New York opening note." }
-            ]
-          },
-          {
-            title: "Midtown icons + Central Park",
-            rationale: "This covers the obvious first-time New York moments, but spaces them out so the day still feels livable.",
+            title: "Midtown views and modern art",
+            rationale: "The skyline first, then modern art close by, and a ride over the river in the afternoon.",
             highlight: "Top of the Rock",
-            timeShape: "Balanced with time for meals",
-            weather: "Keep Midtown efficient so the best parts do not get swallowed by rushing.",
-            itemTitle: "Top of the Rock + Central Park afternoon",
-            itemBody: "Use the skyline moment early, then let Central Park and nearby streets open the day back up.",
-            fit: "It covers the core icons without making the whole day feel like one long Midtown shuffle.",
+            timeShape: "View, museum, tram ride, evening music",
+            weather: "Bemelmans Bar has a cover charge when there is live music.",
+            itemTitle: "Top of the Rock + MoMA + Bemelmans Bar",
+            itemBody: "Go up Top of the Rock first thing, see the Museum of Modern Art, ride the Roosevelt Island Tram in the afternoon, and end with live music at Bemelmans Bar.",
+            fit: "The view and the museum are close together, and the rest of the day moves one way: uptown.",
             timeline: [
-              { time: "9:30 AM", title: "Top of the Rock", copy: "Use the skyline moment early while Midtown still feels manageable." },
-              { time: "12:30 PM", title: "Lunch at The Smith", copy: "Break up the icon-heavy stretch with a real lunch before moving into the park." },
-              { time: "4:00 PM", title: "Central Park walk", copy: "Let the late afternoon open up instead of forcing one more ticketed stop." }
+              { time: "9:00 AM", title: "Top of the Rock", copy: "Opens at 8 AM every day. Book a timed ticket online." },
+              { time: "10:45 AM", title: "Museum of Modern Art (MoMA)", copy: "Opens at 10:30 AM every day, and stays open until 8:30 PM on Fridays." },
+              { time: "1:00 PM", title: "Lunch near the museum (your choice)", copy: "Nothing is booked.", kind: "flexible" },
+              { time: "3:00 PM", title: "Roosevelt Island Tram", copy: "Board at East 60th Street and Second Avenue. It costs a normal subway fare, and you can tap to pay." },
+              { time: "6:00 PM", title: "Dinner on the Upper East Side (your choice)", copy: "Nothing is booked.", kind: "flexible" },
+              { time: "8:00 PM", title: "Evening drinks at Bemelmans Bar", copy: "In The Carlyle on East 76th Street. Pianists play from 5:30 PM and a jazz trio from 9 PM." }
             ]
           },
           {
-            title: "Brooklyn Bridge + DUMBO day",
-            rationale: "This shapes one of the city's clearest memory days without bouncing between boroughs more than necessary.",
-            highlight: "Brooklyn Bridge Park",
-            timeShape: "Planned, with room to wander",
-            weather: "Start the bridge earlier if you want it to feel smoother.",
-            itemTitle: "Brooklyn Bridge walk + DUMBO afternoon",
-            itemBody: "Use the bridge as the anchor, then let DUMBO and the waterfront carry the rest of the day.",
-            fit: "It gives you the bridge moment people hope for, plus enough time to actually enjoy Brooklyn afterward.",
+            title: "Central Park and the Met",
+            rationale: "The park in the morning and two of the great museums on its east side.",
+            highlight: "The Metropolitan Museum of Art",
+            timeShape: "Bakery, park walk, two museums",
+            weather: "The Met is closed on Wednesdays. Some of its galleries are closed for renovation.",
+            itemTitle: "Central Park + The Met + the Guggenheim",
+            itemBody: "Pick up breakfast at Levain Bakery, walk across Central Park, spend the late morning at the Met, and see the Guggenheim in the afternoon.",
+            fit: "The museums are beside the park, so you can walk between all of it.",
             timeline: [
-              { time: "9:00 AM", title: "Walk the Brooklyn Bridge", copy: "Go early enough that the bridge feels memorable instead of only busy." },
-              { time: "12:30 PM", title: "Lunch at Juliana's", copy: "Stay in DUMBO so the middle of the day feels grounded instead of back-and-forth." },
-              { time: "6:00 PM", title: "Sunset at Brooklyn Bridge Park", copy: "Use the evening for one of the city's clearest skyline payoffs." }
+              { time: "9:00 AM", title: "Breakfast at Levain Bakery (West 74th Street)", copy: "Opens at 8 AM every day." },
+              { time: "9:45 AM", title: "Central Park", copy: "Walk across to the east side. The park is open from 6 AM to 1 AM all year." },
+              { time: "11:00 AM", title: "The Metropolitan Museum of Art", copy: "Choose the galleries you want before you go; it is a large museum.", closedDays: ["wed"] },
+              { time: "1:30 PM", title: "Lunch near the Met (your choice)", copy: "Nothing is booked.", kind: "flexible" },
+              { time: "3:00 PM", title: "Solomon R. Guggenheim Museum", copy: "Usually open every day until 5:30 PM." },
+              { time: "7:00 PM", title: "Free evening", copy: "Nothing is booked. Eat near your hotel, or add a restaurant from the map.", kind: "flexible" }
+            ]
+          },
+          {
+            title: "The 9/11 Memorial and the harbor",
+            rationale: "Lower Manhattan on foot, the free harbor ferry, and a classic New York deli.",
+            highlight: "9/11 Memorial & Museum",
+            timeShape: "Museum morning, ferry afternoon, deli dinner",
+            weather: "The 9/11 Museum is closed on most Tuesdays and needs a ticket bought ahead; the memorial outside is free every day. Crown Shy serves lunch on weekdays only.",
+            itemTitle: "9/11 Memorial & Museum + Staten Island Ferry + Katz's",
+            itemBody: "Visit the 9/11 Memorial & Museum, have lunch at Crown Shy, ride the Staten Island Ferry both ways, and finish with dinner at Katz's Delicatessen.",
+            fit: "The daytime stops are all at the bottom of Manhattan.",
+            timeline: [
+              { time: "9:00 AM", title: "9/11 Memorial & Museum", copy: "The museum opens at 9 AM and the memorial at 8 AM. Buy museum tickets ahead.", closedDays: ["tue"], closedNote: "The museum is closed on most Tuesdays; the memorial is open every day." },
+              { time: "12:00 PM", title: "Lunch at Crown Shy", copy: "70 Pine Street. Lunch runs from 11:30 AM to 2 PM, Monday to Friday; at the weekend, eat nearby instead.", closedDays: ["sat","sun"], closedNote: "No lunch on Saturdays or Sundays." },
+              { time: "2:00 PM", title: "Staten Island Ferry", copy: "Free, from Whitehall Terminal, at least every half hour. Allow time to come straight back." },
+              { time: "4:30 PM", title: "Free time, or a walk on the Brooklyn Bridge", copy: "The bridge starts near City Hall. It isn't one of our guide's checked places.", kind: "flexible" },
+              { time: "7:00 PM", title: "Dinner at Katz's Delicatessen", copy: "On the corner of East Houston and Ludlow Streets. Open until at least 11 PM." }
+            ]
+          },
+          {
+            title: "The High Line, the Whitney and the West Village",
+            rationale: "An afternoon and evening on the west side, almost all of it on foot.",
+            highlight: "Via Carota",
+            timeShape: "Elevated walk, market lunch, art, dinner",
+            weather: "The Whitney is closed on Tuesdays and stays open until 10 PM on Fridays.",
+            itemTitle: "The High Line + Whitney Museum + Via Carota",
+            itemBody: "Walk the High Line from north to south, have lunch at Chelsea Market, visit the Whitney at the foot of the park, and spend the evening in the West Village.",
+            fit: "Each stop leads downtown to the next, so the day is one long walk.",
+            timeline: [
+              { time: "10:00 AM", title: "The High Line", copy: "Start at the 30th Street end and walk south. Open from 7 AM." },
+              { time: "12:30 PM", title: "Lunch at Chelsea Market", copy: "75 Ninth Avenue, beside the High Line. The market is open from 7 AM to 10 PM." },
+              { time: "2:00 PM", title: "Whitney Museum of American Art", copy: "99 Gansevoort Street. Open from 10:30 AM to 6 PM on most days.", closedDays: ["tue"] },
+              { time: "4:30 PM", title: "Wander the West Village", copy: "Nothing is scheduled before dinner.", kind: "flexible" },
+              { time: "7:00 PM", title: "Dinner at Via Carota", copy: "51 Grove Street. Walk-ins are welcome." },
+              { time: "9:00 PM", title: "Drinks at Employees Only", copy: "510 Hudson Street. The bar opens at 6 PM; cocktails are walk-in only." }
+            ]
+          },
+          {
+            title: "Last morning on the Lower East Side and in SoHo",
+            rationale: "A good breakfast, a pastry for the road, and time to pack.",
+            highlight: "Russ & Daughters Cafe",
+            timeShape: "Breakfast, a short walk, then time to pack",
+            weather: "Russ & Daughters Cafe doesn't take reservations, so go early.",
+            itemTitle: "Russ & Daughters Cafe + Dominique Ansel Bakery",
+            itemBody: "Have breakfast at Russ & Daughters Cafe, walk through SoHo, stop at Dominique Ansel Bakery, and keep the afternoon for packing.",
+            fit: "It is a short walk from one end to the other, so it is easy to stop early.",
+            timeline: [
+              { time: "9:00 AM", title: "Breakfast at Russ & Daughters Cafe", copy: "127 Orchard Street. Opens at 8:30 AM; walk-in only." },
+              { time: "10:30 AM", title: "Walk through SoHo", copy: "Nothing is scheduled. Look in the shops on the way to the bakery.", kind: "flexible" },
+              { time: "11:30 AM", title: "Pastries at Dominique Ansel Bakery (Spring Street)", copy: "189 Spring Street. Opens at 8 AM every day." },
+              { time: "1:00 PM", title: "Pack and travel", copy: "Keep the rest of the day for checkout and the journey.", kind: "flexible" }
             ]
           }
         ],
@@ -1536,53 +1660,91 @@ window.HB_TRIP_HELPERS.getConcreteTripTemplates = function(city, areas) {
             ]
           }
         ],
+        // Rebuilt 2026-12-31 from places in the reviewed guide. "weather" holds closing days and booking notes.
         Barcelona: [
           {
-            title: "Gothic Quarter opening day",
-            rationale: "The first day gives you a strong Barcelona feel without trying to pull the whole city into one overbuilt route.",
-            highlight: "Gothic Quarter + El Xampanyet",
-            timeShape: "Old-city morning + easy night",
-            weather: "Stay in one old-city pocket so the first day still feels easy.",
-            itemTitle: "Gothic Quarter stroll + El Xampanyet",
-            itemBody: "Open with coffee, let the cathedral streets and old lanes carry the day, and keep dinner nearby so the whole plan feels natural.",
-            fit: "It starts the trip with atmosphere, not logistics, and already feels like a real city day.",
+            title: "The Gothic Quarter and El Born",
+            rationale: "The old city on foot: the cathedral, a concert hall, a market lunch, and Picasso.",
+            highlight: "Barcelona Cathedral",
+            timeShape: "Old-city walk with four short visits",
+            weather: "The cathedral opens to visitors only from 2 PM on Sundays. Museu Picasso is closed on Mondays. El Xampanyet is closed on Saturday evenings and Sundays.",
+            itemTitle: "Barcelona Cathedral + Museu Picasso + El Xampanyet",
+            itemBody: "Start with coffee in El Born, visit the cathedral and Palau de la Música, have lunch at Santa Caterina market, see Museu Picasso, and stay on the same street for dinner at El Xampanyet.",
+            fit: "Every stop is in the old city, so you can walk all day.",
             timeline: [
-              { time: "9:00 AM", title: "Coffee at Satan's Coffee Corner", copy: "A quieter coffee start gives the old city a chance to feel textured before the crowds build." },
-              { time: "10:30 AM", title: "Barcelona Cathedral + side streets", copy: "Keep the first walk compact, textured, and full of old-city character." },
-              { time: "1:00 PM", title: "Lunch at Bormuth", copy: "Stay local at lunch so the Gothic Quarter remains the center of gravity." },
-              { time: "8:00 PM", title: "Dinner at El Xampanyet", copy: "A classic tapas stop makes the first night feel unmistakably Barcelona." }
+              { time: "9:00 AM", title: "Coffee at Hidden Coffee Roasters (El Born)", copy: "Opens at 8 AM on weekdays and 9 AM at weekends." },
+              { time: "10:00 AM", title: "Barcelona Cathedral", copy: "Open from 9:30 AM, Monday to Saturday. Tickets are sold online.", closedDays: ["sun"], closedNote: "On Sundays it opens to visitors at 2 PM." },
+              { time: "11:30 AM", title: "Palau de la Música Catalana", copy: "Guided tours take about 50 minutes and run until 3:30 PM; book online." },
+              { time: "1:00 PM", title: "Lunch at Mercat de Santa Caterina", copy: "Closed on Sundays; it shuts at 3:30 PM on Mondays, Wednesdays and Saturdays.", closedDays: ["sun"] },
+              { time: "3:00 PM", title: "Museu Picasso", copy: "Carrer de Montcada 15-23. Open until 7 PM from late September to late March.", closedDays: ["mon"] },
+              { time: "7:00 PM", title: "Dinner at El Xampanyet", copy: "Carrer de Montcada 22. It doesn't take reservations and opens at 7 PM.", closedDays: ["sat","sun"], closedNote: "Closed on Saturday evenings and Sundays." }
             ]
           },
           {
-            title: "Sagrada Familia + Eixample day",
-            rationale: "The city's most obvious essential gets the time it deserves here, then Eixample carries the rest of the day.",
-            highlight: "Sagrada Familia",
-            timeShape: "Balanced with time for meals",
-            weather: "Do the landmark properly, then keep the rest of the day local.",
-            itemTitle: "Sagrada Familia + Eixample lunch",
-            itemBody: "Use the morning for Sagrada Familia, then slow the pace down across Eixample instead of forcing another major sight.",
-            fit: "It makes the city's most obvious essential feel worthwhile instead of rushed.",
+            title: "Sagrada Família and Gaudí's houses",
+            rationale: "Three Gaudí buildings in one day, with the biggest first.",
+            highlight: "Sagrada Família",
+            timeShape: "Basilica morning, two house visits, free evening",
+            weather: "Book Sagrada Família ahead; it opens at 10:30 AM on Sundays. La Pedrera is closed from 11 to 17 January 2027, and its roof closes in the rain.",
+            itemTitle: "Sagrada Família + Casa Batlló + La Pedrera",
+            itemBody: "Visit Sagrada Família in the morning, then see Casa Batlló and La Pedrera on Passeig de Gràcia, with lunch nearby in between.",
+            fit: "The two houses are a short walk apart; only the basilica needs a longer walk or a metro ride.",
             timeline: [
-              { time: "9:30 AM", title: "Sagrada Familia", copy: "Give the big Barcelona essential the first slot of the day so it feels worth the time." },
-              { time: "12:30 PM", title: "Lunch at El Nacional", copy: "Stay in Eixample and let lunch reset the pace before the afternoon continues." },
-              { time: "3:00 PM", title: "Casa Batllo or facade stroll", copy: "Add one more design-forward stop without overloading the day with admissions." },
-              { time: "5:30 PM", title: "Passeig de Gracia walk", copy: "Use the afternoon for architecture and street life instead of forcing another major admission." }
+              { time: "9:30 AM", title: "Sagrada Família", copy: "Enter on the Nativity side, on Carrer de la Marina." },
+              { time: "12:00 PM", title: "Casa Batlló", copy: "Passeig de Gràcia 43. Open from 9 AM to 10:30 PM every day." },
+              { time: "1:30 PM", title: "Lunch at Brunch & Cake (Enric Granados)", copy: "Carrer d'Enric Granados 19. Serves until 5 PM." },
+              { time: "3:30 PM", title: "La Pedrera-Casa Milà", copy: "Passeig de Gràcia 92. In winter it closes at 6:30 PM, then reopens for night visits." },
+              { time: "7:30 PM", title: "Dinner in Eixample (your choice)", copy: "Nothing is booked.", kind: "flexible" }
             ]
           },
           {
-            title: "Barceloneta + Bunkers evening",
-            rationale: "This day gives you the city's coastal side and one of its strongest view payoffs without overcomplicating things.",
-            highlight: "Bunkers del Carmel",
-            timeShape: "Planned, with room to wander",
-            weather: "The beach side works best when the day keeps a lighter rhythm.",
-            itemTitle: "Barceloneta afternoon + Bunkers del Carmel",
-            itemBody: "Let the afternoon lean beachy and easy, then use the evening for a stronger city view.",
-            fit: "It gives Barcelona that city-meets-coast contrast most people are hoping for.",
+            title: "Montjuïc and the sea",
+            rationale: "Two art museums on the hill, then rice by the beach.",
+            highlight: "Fundació Joan Miró",
+            timeShape: "Two museums, free afternoon, beach dinner",
+            weather: "Both museums are closed on most Mondays. The national art museum closes at 3 PM on Sundays.",
+            itemTitle: "Fundació Joan Miró + MNAC + Can Fisher",
+            itemBody: "See Fundació Joan Miró and the national art museum on Montjuïc, take the afternoon off, and have dinner at Can Fisher beside Bogatell beach.",
+            fit: "The two museums are neighbors on the hill, so you only cross the city once.",
             timeline: [
-              { time: "11:00 AM", title: "Barceloneta walk", copy: "Let the late morning lean coastal and easy before the day climbs toward a stronger view." },
-              { time: "1:30 PM", title: "Lunch at Can Majo", copy: "A long seafood lunch keeps the middle of the day aligned with the beachside mood." },
-              { time: "4:30 PM", title: "Slow beach or Born reset", copy: "Keep the middle-to-late afternoon loose so the evening view still feels earned." },
-              { time: "7:00 PM", title: "Sunset at Bunkers del Carmel", copy: "Finish with one of the clearest panoramic payoffs in the city." }
+              { time: "10:00 AM", title: "Fundació Joan Miró", copy: "Check the season's hours on its site.", closedDays: ["mon"] },
+              { time: "12:00 PM", title: "Museu Nacional d'Art de Catalunya (MNAC)", copy: "In the Palau Nacional. From October to April it is open from 10 AM to 6 PM, Tuesday to Saturday.", closedDays: ["mon"] },
+              { time: "2:00 PM", title: "Lunch on or below Montjuïc (your choice)", copy: "Nothing is booked.", kind: "flexible" },
+              { time: "4:00 PM", title: "Free afternoon", copy: "Rest, or walk along the seafront toward dinner.", kind: "flexible" },
+              { time: "7:30 PM", title: "Dinner at Can Fisher", copy: "Avinguda del Litoral 64. Paella and rice dishes; open every day until midnight. Book online." }
+            ]
+          },
+          {
+            title: "Park Güell and a special dinner",
+            rationale: "Gaudí's park and a hilltop view in the morning, then the trip's big dinner.",
+            highlight: "Disfrutar",
+            timeShape: "Park morning, free afternoon, booked dinner",
+            weather: "Buy Park Güell tickets online before you go. Book Disfrutar well ahead and check which days it is open.",
+            itemTitle: "Park Güell + Bunkers del Carmel + Disfrutar",
+            itemBody: "Visit Park Güell, climb to the viewpoint at Bunkers del Carmel, take the afternoon off, and have dinner at Disfrutar.",
+            fit: "The park and the viewpoint are close together, and the free afternoon leaves energy for dinner.",
+            timeline: [
+              { time: "9:30 AM", title: "Park Güell", copy: "Visits start at 9:30 AM. You can enter up to 30 minutes after the time on your ticket." },
+              { time: "11:30 AM", title: "Bunkers del Carmel (MUHBA Turó de la Rovira)", copy: "Free to enter. Its small museum opens on some days only; check before you go." },
+              { time: "1:30 PM", title: "Lunch in Gràcia (your choice)", copy: "Nothing is booked.", kind: "flexible" },
+              { time: "3:30 PM", title: "Free afternoon", copy: "Rest before dinner.", kind: "flexible" },
+              { time: "7:30 PM", title: "Dinner at Disfrutar", copy: "Carrer de Villarroel 163. Reserve on its website." }
+            ]
+          },
+          {
+            title: "Last morning at the Boqueria",
+            rationale: "Coffee, the famous market, and time to pack.",
+            highlight: "Mercat de la Boqueria",
+            timeShape: "Coffee, market, then time to pack",
+            weather: "The Boqueria is closed on Sundays.",
+            itemTitle: "Petit Nomad + Mercat de la Boqueria",
+            itemBody: "Have coffee at Petit Nomad, walk through the Boqueria, and keep the afternoon for packing.",
+            fit: "It is a short walk in the center, so it is easy to stop early.",
+            timeline: [
+              { time: "9:00 AM", title: "Coffee at Petit Nomad (Nomad Coffee, Bergara)", copy: "Carrer de Bergara 10. Opens at 8 AM on weekdays and 9 AM at weekends." },
+              { time: "10:00 AM", title: "Mercat de la Boqueria", copy: "Open from 8 AM to 8:30 PM, Monday to Saturday.", closedDays: ["sun"] },
+              { time: "11:30 AM", title: "Last walk toward the harbor", copy: "Nothing is scheduled.", kind: "flexible" },
+              { time: "1:00 PM", title: "Pack and travel", copy: "Keep the rest of the day for checkout and the journey.", kind: "flexible" }
             ]
           }
         ],

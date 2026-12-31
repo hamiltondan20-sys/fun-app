@@ -4459,6 +4459,12 @@ function getBlueprintTopPlaces() {
         : `${open}–${close === "24:00" ? "midnight" : close}`)).join(" and ");
     }
 
+    // "Usually closed on Wednesdays." for a stop whose plan carries its weekly closing days.
+    function describeWeeklyClosing(step) {
+      if (!step?.closedDays?.length) return "";
+      return step.closedNote || `Usually closed on ${step.closedDays.map((key) => `${WEEKDAY_NAMES[key]}s`).join(" and ")}.`;
+    }
+
     // Published hours for this stop on its calendar date, phrased as what we know and what we don't.
     function describeStopHours(step, isoDate) {
       const hours = window.HB_PLACES?.places?.[step.place?.id]?.hours;
@@ -4468,6 +4474,8 @@ function getBlueprintTopPlaces() {
       const checkedOn = hours?.checkedOn ? formatDate(hours.checkedOn) : "";
       const sourceLink = hours?.evidence?.url ? `<a href="${escapeHtml(hours.evidence.url)}" target="_blank" rel="noopener noreferrer">official hours</a>` : "official hours";
       const caveat = hours?.caveat ? `<li>${escapeHtml(hours.caveat)}</li>` : "";
+      const weekly = describeWeeklyClosing(step);
+      if (result.weekly) return { state: result.state, html: `<li class="is-warning"><strong>${escapeHtml(weekly)}</strong> Your date is a ${dayName}, so move this stop or swap days.</li>` };
       if (result.state === "closed") {
         return { state: result.state, html: `<li class="is-warning"><strong>Closed ${when}</strong> (${sourceLink}, checked ${checkedOn}). Move this stop or swap days.</li>${caveat}` };
       }
@@ -4478,7 +4486,7 @@ function getBlueprintTopPlaces() {
         return { state: result.state, html: `<li>Open ${formatHoursRanges(result.ranges)} ${when} (${sourceLink}, checked ${checkedOn}). Unlisted holiday closures are not checked.</li>${caveat}` };
       }
       const why = hours?.status === "hours-checked" ? "The published hours don't cover this date or day." : "Opening hours for your dates not confirmed.";
-      return { state: "unknown", html: `<li>${why}</li>${caveat}` };
+      return { state: "unknown", html: `<li>${weekly ? `${escapeHtml(weekly)} ` : ""}${why}</li>${caveat}` };
     }
 
     // How to get here from the previous stop, labelled by where the number came from.
@@ -4501,7 +4509,7 @@ function getBlueprintTopPlaces() {
 
     // What we actually know about a stop: its checked address, hours, and how to get there.
     function renderStepPlaceFacts(step, isoDate) {
-      if (!step?.place) return "";
+      if (!step?.place) return step?.closedDays?.length ? `<ul class="timeline-place-facts">${describeStopHours(step, isoDate).html}</ul>` : "";
       const { snapshot, verification } = step.place;
       const checked = verification?.checkedOn
         ? `Location checked ${formatDate(verification.checkedOn)}${verification.sourceUrl ? ` (<a href="${escapeHtml(verification.sourceUrl)}" target="_blank" rel="noopener noreferrer">source</a>)` : ""}.`
@@ -4520,8 +4528,8 @@ function getBlueprintTopPlaces() {
     // Scheduled stops that fall on a closed day or outside opening hours, for "Before you go".
     function getTripHoursConflicts(trip = hbState.currentTrip) {
       return (trip?.days || []).flatMap((day, index) => (day.item?.timeline || [])
-        .filter((step) => step.place)
-        .map((step) => ({ day, step, check: checkStopHours(step, getTripDayIsoDate(index), window.HB_PLACES?.places?.[step.place.id]?.hours) }))
+        .filter((step) => step.place || step.closedDays)
+        .map((step) => ({ day, step, check: checkStopHours(step, getTripDayIsoDate(index), window.HB_PLACES?.places?.[step.place?.id]?.hours) }))
         .filter(({ check }) => check.state === "closed" || check.state === "outside-hours"));
     }
 
@@ -5594,11 +5602,11 @@ function getBlueprintTopPlaces() {
       };
     }
 
-    // Stops on a day whose registry place publishes the date as closed.
+    // Stops on a date their place is closed: from its registry hours, or the weekly closing days written with the stop.
     function countClosedStops(template, isoDate, registry) {
       return (Array.isArray(template?.timeline) ? template.timeline : []).filter((step) => {
         const place = step?.placeId && registry?.[step.placeId];
-        return place && checkStopHours(step, isoDate, place.hours).state === "closed";
+        return (place || step?.closedDays) && checkStopHours(step, isoDate, place?.hours).state === "closed";
       }).length;
     }
 
@@ -5714,7 +5722,10 @@ function getBlueprintTopPlaces() {
     // A range with no closing time ([open, null]) means only the opening time is published.
     function checkStopHours(step, isoDate, hours) {
       const { day, ranges, exception } = getHoursForDate(hours, isoDate);
-      if (!Array.isArray(ranges)) return { state: "unknown", day };
+      if (!Array.isArray(ranges)) {
+        // Written plans can carry a stop's weekly closing days from its reviewed source, without full hours.
+        return step?.closedDays?.includes(day) ? { state: "closed", day, ranges: [], weekly: true } : { state: "unknown", day };
+      }
       if (!ranges.length) return { state: "closed", day, ranges, exception };
       const minutes = parseTimelineTimeToMinutes(step?.time);
       if (minutes === null) return { state: "open-day", day, ranges, exception };
@@ -8142,7 +8153,13 @@ function getBlueprintTopPlaces() {
           ? `${lead} You can move its free time back to ${move.to}.`
           : `${lead} Try another area to spend its free time around ${move.to}, which no other day of the trip centers on.`;
       }
-      if (!isResearchedDay(day)) return `This day isn't built from checked places yet, so there's no checked alternative to swap in. ${describeLighterOption(day, dayIndex)} You can also reorder stops or focus the day on the map.`;
+      if (!isResearchedDay(day)) {
+        // Stops from the city's guide are checked places; they just have no written swap.
+        const lead = (day.item?.timeline || []).some((step) => window.HB_GUIDE_PLACES?.isGuideStop(step))
+          ? "There's no ready-made swap for this day, but you can add a place from the map."
+          : "This day isn't built from checked places yet, so there's no checked alternative to swap in.";
+        return `${lead} ${describeLighterOption(day, dayIndex)} You can also reorder stops or focus the day on the map.`;
+      }
       return [describeAlternateOption(day, dayIndex), describeLighterOption(day, dayIndex), "You can also reorder stops or use quick feedback."].join(" ");
     }
 

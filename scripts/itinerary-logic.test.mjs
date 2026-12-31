@@ -591,8 +591,8 @@ for (const dayCount of [3, 5, 7]) {
 }
 
 test("cities with only three written days keep them in order and close with the generic last day", () => {
-  const { days } = buildCityTrip("Rome", 7, []);
-  assert.equal(days[2].title, "Trastevere + Vatican contrast day");
+  const { days } = buildCityTrip("Lisbon", 7, []);
+  assert.equal(days[2].title, "Belem + riverfront close");
   assert.equal(days[3].title, "Generic signature day");
   assert.equal(days[6].title, "Generic lighter close");
 });
@@ -876,11 +876,11 @@ test("make lighter on a day not built from checked places: the last main stop be
   const helpers = logic.window.HB_TRIP_HELPERS;
   const day = helpers.getConcreteTripTemplates("Barcelona", helpers.getAreaSet("Barcelona"))[0];
   const none = () => false;
-  // Gothic Quarter day: coffee, cathedral, lunch, dinner. The dinner is the last main stop.
+  // Old-city day: coffee, cathedral, concert hall, market lunch, museum, dinner. The dinner is the last main stop.
   const choice = logic.chooseRegularLighterStop(day.timeline, none);
   assert.equal(choice.title, "Dinner at El Xampanyet");
   // A must-have on the dinner moves the choice to the stop before; if every later stop holds one, nothing drops.
-  assert.equal(logic.chooseRegularLighterStop(day.timeline, (step) => /Xampanyet/.test(step.title)).title, "Lunch at Bormuth");
+  assert.equal(logic.chooseRegularLighterStop(day.timeline, (step) => /Xampanyet/.test(step.title)).title, "Museu Picasso");
   assert.deepEqual({ ...logic.chooseRegularLighterStop(day.timeline, (step) => step.title !== day.timeline[0].title) }, { blocked: "Dinner at El Xampanyet" });
   // Fewer than three main stops, or only arrival/departure steps: already light.
   assert.equal(logic.chooseRegularLighterStop(day.timeline.slice(0, 2), none), null);
@@ -897,4 +897,26 @@ test("make lighter on a day not built from checked places: the last main stop be
   assert.deepEqual([...back.timeline].map((step) => step.title), [...day.timeline].map((step) => step.title));
   assert.equal(back.copy.itemBody, day.itemBody);
   assert.equal(logic.applyRegularLighter({ timeline: lighter.timeline, copy }, choice.index), null, "free time isn't dropped again");
+});
+
+test("days swap around written weekly closing days, and a stop that can't move is flagged closed", () => {
+  const logic = loadLogic();
+  const hasClosedStop = (day, isoDate) => day.item.timeline.some((step) => logic.checkStopHours(step, isoDate).state === "closed");
+  // Monday February 1, 2027: the written order would put Doria Pamphilj on its closed Wednesday.
+  const { days } = buildCityTrip("Rome", 5, [], "2027-02-01");
+  assert.equal(days.some((day, index) => hasClosedStop(day, isoPlus("2027-02-01", index))), false);
+  assert.notEqual(days[2].title, "Doria Pamphilj, the Ara Pacis and the Pincio");
+  assert.match(days[4].title, /Pantheon/, "the closing day stays last");
+  // Whatever weekday a trip starts on, every day but the last avoids closed stops.
+  ["Rome", "Tokyo", "New York", "Barcelona"].forEach((city) => {
+    for (let offset = 0; offset < 7; offset += 1) {
+      const start = isoPlus("2027-02-01", offset);
+      const trip = buildCityTrip(city, 5, [], start);
+      assert.equal(new Set(trip.days.map((day) => day.title)).size, 5);
+      const conflicts = trip.days.slice(0, -1).filter((day, index) => hasClosedStop(day, isoPlus(start, index))).map((day) => day.title);
+      assert.deepEqual([...conflicts], [], `${city} starting ${start}`);
+    }
+  });
+  assert.equal(logic.checkStopHours({ time: "9:00 AM", closedDays: ["wed"] }, "2027-02-03").state, "closed");
+  assert.equal(logic.checkStopHours({ time: "9:00 AM", closedDays: ["wed"] }, "2027-02-04").state, "unknown");
 });
