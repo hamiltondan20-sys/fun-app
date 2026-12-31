@@ -20,7 +20,7 @@ const SERVES = new Set(["restaurant", "cafe", "bar", "pub", "fast_food", "food_c
 const NOT_A_PLACE = new Set(["highway", "railway", "place", "public_transport", "aeroway", "landuse"]);
 // Things named after a sight without being it.
 const NAMED_AFTER = new Set(["ferry_terminal", "bicycle_rental", "board", "map", "guidepost", "parking", "parking_entrance", "bus_station", "taxi", "toilets"]);
-// Matches a person reviewed and turned down (2026-12-28 to 2026-12-30).
+// Matches a person reviewed and turned down (2026-12-28 to 2026-12-31).
 const TURNED_DOWN = {
   "Athens, Greece": { Hytra: "the map result is not at the address the guide checked" },
   "Dublin, Ireland": { "Vintage Cocktail Club": "the map still shows its old home in Crown Alley; it moved to Powerscourt Townhouse" },
@@ -34,7 +34,10 @@ const TURNED_DOWN = {
     "Santorini Sailing": "the map result is an office, not where trips leave",
     "Caldera Yachting": "the map result is an office, not where trips leave"
   },
-  "San Francisco, United States": { "Cable cars (Powell & Market)": "a set of lines, not one place" }
+  "San Francisco, United States": { "Cable cars (Powell & Market)": "a set of lines, not one place" },
+  "Chicago, United States": { "Green City Market (Avondale winter market)": "the map result is another of its markets, not the winter one" },
+  "Cape Town, South Africa": { "Bukhara (Church Street)": "the map result is the same address in another suburb" },
+  "Shanghai, China": { "ROOF (The Shanghai EDITION)": "the map result is a different restaurant on another street" }
 };
 const MAX_KM = 45;
 

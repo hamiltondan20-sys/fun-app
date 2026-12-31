@@ -905,6 +905,563 @@
     "lng": 8.56057,
     "why": "same official website"
    }
+  },
+  "Los Angeles, United States": {
+   "Huckleberry Café": {
+    "osm": "node/9750179101",
+    "lat": 34.02392,
+    "lng": -118.49209,
+    "why": "same street address"
+   },
+   "Bestia": {
+    "osm": "node/6478721824",
+    "lat": 34.03371,
+    "lng": -118.22921,
+    "why": "same street address and website"
+   },
+   "The Getty Center": {
+    "osm": "way/1595697239",
+    "lat": 34.07727,
+    "lng": -118.47414,
+    "why": "same official website",
+    "kind": "museum"
+   }
+  },
+  "Chicago, United States": {
+   "Pequod's Pizza (Clybourn)": {
+    "osm": "node/6300393195",
+    "lat": 41.92195,
+    "lng": -87.66434,
+    "why": "same street address"
+   }
+  },
+  "Dubai, United Arab Emirates": {
+   "Burj Khalifa (At the Top)": {
+    "osm": "way/446646206",
+    "lat": 25.19703,
+    "lng": 55.27413,
+    "why": "same official website",
+    "kind": "landmark"
+   },
+   "CÉ LA VI Dubai": {
+    "osm": "node/8689754617",
+    "lat": 25.20203,
+    "lng": 55.27084,
+    "why": "same name, at Address Sky View"
+   },
+   "Comptoir 102": {
+    "osm": "node/11270770491",
+    "lat": 25.22608,
+    "lng": 55.25853,
+    "why": "same official website and number 102"
+   },
+   "Alserkal Avenue": {
+    "osm": "way/634289883",
+    "lat": 25.14187,
+    "lng": 55.22558,
+    "why": "the lane the galleries stand on, in Al Quoz"
+   },
+   "3 Fils (Jumeirah Fishing Harbour)": {
+    "osm": "node/11806278571",
+    "lat": 25.2103,
+    "lng": 55.24331,
+    "why": "same name, at the fishing harbor"
+   }
+  },
+  "Osaka, Japan": {
+   "Osaka Castle Main Tower": {
+    "osm": "node/13388509601",
+    "lat": 34.68749,
+    "lng": 135.52589,
+    "why": "the museum inside the main tower"
+   },
+   "PABLO (Shinsaibashi Honten)": {
+    "osm": "node/2345154788",
+    "lat": 34.67186,
+    "lng": 135.50128,
+    "why": "same name and street"
+   },
+   "Mizuno (Dotonbori)": {
+    "osm": "node/3050282773",
+    "lat": 34.66837,
+    "lng": 135.50322,
+    "why": "same street address and website"
+   },
+   "Shitennoji": {
+    "osm": "way/579077537",
+    "lat": 34.65472,
+    "lng": 135.5168,
+    "why": "the sight under its local or full name"
+   },
+   "Osaka City Museum of Fine Arts": {
+    "osm": "way/173693696",
+    "lat": 34.6501,
+    "lng": 135.51052,
+    "why": "the sight under its local or full name"
+   },
+   "Dotonbori Imai (Honten)": {
+    "osm": "way/222964052",
+    "lat": 34.66856,
+    "lng": 135.50271,
+    "why": "same official website"
+   },
+   "Nakanoshima Museum of Art, Osaka": {
+    "osm": "way/343837388",
+    "lat": 34.69238,
+    "lng": 135.49137,
+    "why": "same official website"
+   },
+   "National Museum of Art, Osaka": {
+    "osm": "way/231449189",
+    "lat": 34.69169,
+    "lng": 135.49215,
+    "why": "same official website"
+   },
+   "Cupnoodles Museum Osaka Ikeda": {
+    "osm": "way/157838159",
+    "lat": 34.81811,
+    "lng": 135.42668,
+    "why": "same official website"
+   },
+   "Mimiu (Honten megumi)": {
+    "osm": "way/241555439",
+    "lat": 34.68709,
+    "lng": 135.49873,
+    "why": "the main store, same block number"
+   }
+  },
+  "Melbourne, Australia": {
+   "Federation Square": {
+    "osm": "way/1098427843",
+    "lat": -37.81774,
+    "lng": 144.96916,
+    "why": "same official website"
+   },
+   "The Ian Potter Centre: NGV Australia": {
+    "osm": "way/22963243",
+    "lat": -37.81758,
+    "lng": 144.96998,
+    "why": "the sight under its local or full name"
+   },
+   "Royal Botanic Gardens Victoria – Melbourne Gardens": {
+    "osm": "way/45422277",
+    "lat": -37.82946,
+    "lng": 144.98132,
+    "why": "same official website"
+   }
+  },
+  "Miami, United States": {
+   "Phillip and Patricia Frost Museum of Science": {
+    "osm": "way/319426548",
+    "lat": 25.78531,
+    "lng": -80.18785,
+    "why": "same street address"
+   },
+   "Mandolin Aegean Bistro": {
+    "osm": "way/134407857",
+    "lat": 25.81578,
+    "lng": -80.19157,
+    "why": "same street address"
+   },
+   "Ball & Chain": {
+    "osm": "node/3243659272",
+    "lat": 25.76583,
+    "lng": -80.21978,
+    "why": "same name and street"
+   },
+   "COTE Miami": {
+    "osm": "node/6096705189",
+    "lat": 25.81291,
+    "lng": -80.19158,
+    "why": "same street address"
+   },
+   "Zak the Baker": {
+    "osm": "node/6091344202",
+    "lat": 25.80166,
+    "lng": -80.20083,
+    "why": "the street address the guide checked; the map entry still shows its old shop"
+   }
+  },
+  "Las Vegas, United States": {
+   "Red Rock Canyon National Conservation Area": {
+    "osm": "way/144452585",
+    "lat": 36.13557,
+    "lng": -115.42792,
+    "why": "the visitor center, where the Scenic Drive starts"
+   },
+   "Fremont Street Experience": {
+    "osm": "way/206147646",
+    "lat": 36.17048,
+    "lng": -115.14353,
+    "why": "the sight under its local or full name"
+   },
+   "Hoover Dam": {
+    "osm": "way/49938932",
+    "lat": 36.01572,
+    "lng": -114.73749,
+    "why": "same official website"
+   },
+   "Bouchon Bakery (The Venetian)": {
+    "osm": "relation/7770314",
+    "lat": 36.12171,
+    "lng": -115.16934,
+    "why": "the hotel it is in"
+   }
+  },
+  "Toronto, Canada": {
+   "Art Gallery of Ontario": {
+    "osm": "way/141693334",
+    "lat": 43.65361,
+    "lng": -79.39278,
+    "why": "same official website",
+    "kind": "museum"
+   }
+  },
+  "Vancouver, Canada": {
+   "Granville Island Public Market": {
+    "osm": "node/1151341307",
+    "lat": 49.2723,
+    "lng": -123.13481,
+    "why": "a stall inside the market, at the same street address"
+   },
+   "Vij's": {
+    "osm": "node/4844724670",
+    "lat": 49.25756,
+    "lng": -123.11485,
+    "why": "same street address"
+   },
+   "Grouse Mountain": {
+    "osm": "node/4086836890",
+    "lat": 49.37122,
+    "lng": -123.09843,
+    "why": "the base at 6400 Nancy Greene Way, where the gondola leaves"
+   },
+   "Museum of Anthropology at UBC": {
+    "osm": "way/33176178",
+    "lat": 49.26947,
+    "lng": -123.25941,
+    "why": "same official website"
+   }
+  },
+  "Montreal, Canada": {
+   "Beauty's Luncheonette": {
+    "osm": "node/9196406423",
+    "lat": 45.5191,
+    "lng": -73.58749,
+    "why": "same street address"
+   },
+   "L'Express": {
+    "osm": "node/5641656323",
+    "lat": 45.52026,
+    "lng": -73.57441,
+    "why": "same street address"
+   },
+   "Le Mal Nécessaire": {
+    "osm": "node/11973468695",
+    "lat": 45.50317,
+    "lng": -73.5629,
+    "why": "same street address"
+   }
+  },
+  "Mexico City, Mexico": {
+   "Museo del Templo Mayor": {
+    "osm": "node/13086077184",
+    "lat": 19.43432,
+    "lng": -99.13177,
+    "why": "the museum entrance, same street address"
+   },
+   "Bar La Ópera": {
+    "osm": "node/2418219439",
+    "lat": 19.43473,
+    "lng": -99.13933,
+    "why": "the cantina on the corner of 5 de Mayo and Filomeno Mata"
+   },
+   "Museo Tamayo": {
+    "osm": "way/55213083",
+    "lat": 19.4258,
+    "lng": -99.18171,
+    "why": "the sight under its local or full name"
+   },
+   "Gin Gin (Polanco)": {
+    "osm": "node/6635578303",
+    "lat": 19.4308,
+    "lng": -99.19933,
+    "why": "same street address"
+   },
+   "MUAC (Museo Universitario Arte Contemporáneo)": {
+    "osm": "way/264036412",
+    "lat": 19.31478,
+    "lng": -99.18544,
+    "why": "the sight under its local or full name"
+   },
+   "Máximo Bistrot": {
+    "osm": "way/1421204439",
+    "lat": 19.41902,
+    "lng": -99.158,
+    "why": "the street address the guide checked; the map entry still shows its old home"
+   },
+   "Quintonil": {
+    "osm": "node/5431225256",
+    "lat": 19.43082,
+    "lng": -99.19183,
+    "why": "same street address"
+   },
+   "Cafebrería El Péndulo (Condesa)": {
+    "osm": "way/1420910646",
+    "lat": 19.41057,
+    "lng": -99.17299,
+    "why": "same street address"
+   }
+  },
+  "Buenos Aires, Argentina": {
+   "Museo Evita": {
+    "osm": "node/247463216",
+    "lat": -34.58075,
+    "lng": -58.41474,
+    "why": "same street address"
+   },
+   "Cuervo Café (Recoleta)": {
+    "osm": "node/5410973408",
+    "lat": -34.59149,
+    "lng": -58.39798,
+    "why": "same street address"
+   }
+  },
+  "Porto, Portugal": {
+   "Café Santiago (Passos Manuel)": {
+    "osm": "node/4606966389",
+    "lat": 41.14645,
+    "lng": -8.60478,
+    "why": "same street address and website"
+   },
+   "Cantinho do Avillez (Mouzinho da Silveira)": {
+    "osm": "node/4553000619",
+    "lat": 41.14318,
+    "lng": -8.61344,
+    "why": "same street address"
+   },
+   "Fundação de Serralves": {
+    "osm": "node/9560987799",
+    "lat": 41.15904,
+    "lng": -8.65935,
+    "why": "same street address"
+   },
+   "Tapabento": {
+    "osm": "node/3411872393",
+    "lat": 41.14595,
+    "lng": -8.61004,
+    "why": "same name and street"
+   },
+   "Taylor's Port Cellars": {
+    "osm": "way/239742909",
+    "lat": 41.13435,
+    "lng": -8.6144,
+    "why": "same street address"
+   },
+   "Graham's 1890 Lodge": {
+    "osm": "way/349865471",
+    "lat": 41.13743,
+    "lng": -8.62413,
+    "why": "same name and street"
+   },
+   "The Yeatman Gastronomic Restaurant": {
+    "osm": "way/456661946",
+    "lat": 41.13392,
+    "lng": -8.61292,
+    "why": "the hotel it is in"
+   },
+   "Padaria Ribeiro (Baixa)": {
+    "osm": "node/4784188121",
+    "lat": 41.14752,
+    "lng": -8.61498,
+    "why": "same website and number"
+   }
+  },
+  "Marrakech, Morocco": {
+   "Le Grand Café de la Poste": {
+    "osm": "node/1449396081",
+    "lat": 31.63312,
+    "lng": -8.01001,
+    "why": "same name and street"
+   },
+   "Dar Si Saïd (Musée national du tissage et du tapis)": {
+    "osm": "way/42839736",
+    "lat": 31.6234,
+    "lng": -7.98387,
+    "why": "same official website"
+   },
+   "Marrakesh-Timbuktu (Bert Flint collection)": {
+    "osm": "node/660578117",
+    "lat": 31.62227,
+    "lng": -7.98407,
+    "why": "Bert Flint's museum under its former name, Tiskiwin"
+   },
+   "La Famille": {
+    "osm": "node/5214856821",
+    "lat": 31.62288,
+    "lng": -7.98462,
+    "why": "same street address"
+   },
+   "El Fenn Rooftop": {
+    "osm": "node/8571226317",
+    "lat": 31.62698,
+    "lng": -7.99323,
+    "why": "the hotel it is in"
+   }
+  },
+  "Cape Town, South Africa": {
+   "Iziko South African National Gallery": {
+    "osm": "relation/2729449",
+    "lat": -33.92915,
+    "lng": 18.41754,
+    "why": "same official website"
+   },
+   "Zeitz MOCAA": {
+    "osm": "way/36852808",
+    "lat": -33.9084,
+    "lng": 18.423,
+    "why": "same official website"
+   },
+   "Harbour House (V&A Waterfront)": {
+    "osm": "node/6721022623",
+    "lat": -33.90505,
+    "lng": 18.42046,
+    "why": "same name, at the Waterfront"
+   },
+   "Harbour House (Kalk Bay)": {
+    "osm": "node/458918919",
+    "lat": -34.12962,
+    "lng": 18.44938,
+    "why": "same name, at Kalk Bay harbor"
+   },
+   "FYN": {
+    "osm": "node/6398607985",
+    "lat": -33.92465,
+    "lng": 18.42175,
+    "why": "same street address"
+   }
+  },
+  "Cairo, Egypt": {
+   "139 Pavilion (Marriott Mena House)": {
+    "osm": "node/7666925600",
+    "lat": 29.98586,
+    "lng": 31.13275,
+    "why": "the hotel it is in"
+   },
+   "Al-Moez Street": {
+    "osm": "way/1228409817",
+    "lat": 30.05536,
+    "lng": 31.26327,
+    "why": "the northern stretch of the historic street"
+   },
+   "Osmanly (Kempinski Nile Hotel)": {
+    "osm": "node/6856077185",
+    "lat": 30.03862,
+    "lng": 31.23031,
+    "why": "same name, at the hotel"
+   },
+   "Saqqara": {
+    "osm": "way/33909574",
+    "lat": 29.8712,
+    "lng": 31.21657,
+    "why": "the Step Pyramid, at the heart of the site"
+   },
+   "The Rooftop (Kempinski Nile Hotel)": {
+    "osm": "relation/10736855",
+    "lat": 30.03872,
+    "lng": 31.23085,
+    "why": "the hotel it is in"
+   },
+   "Garden Promenade Cafe (Cairo Marriott)": {
+    "osm": "node/7228334556",
+    "lat": 30.05731,
+    "lng": 31.22413,
+    "why": "same name, at the hotel"
+   },
+   "J&G Steakhouse Cairo (St. Regis Cairo)": {
+    "osm": "way/1426448354",
+    "lat": 30.06289,
+    "lng": 31.22785,
+    "why": "the hotel it is in"
+   },
+   "Omar Khayyam Restaurant (Cairo Marriott)": {
+    "osm": "way/213182648",
+    "lat": 30.05682,
+    "lng": 31.22448,
+    "why": "the hotel it is in"
+   }
+  },
+  "Beijing, China": {
+   "Temple of Heaven": {
+    "osm": "way/24824550",
+    "lat": 39.87991,
+    "lng": 116.40287,
+    "why": "the sight under its local or full name"
+   },
+   "Donglaishun (Wangfujing)": {
+    "osm": "node/5785996553",
+    "lat": 39.90979,
+    "lng": 116.40534,
+    "why": "same street address"
+   },
+   "Prince Gong Mansion": {
+    "osm": "way/26514871",
+    "lat": 39.93525,
+    "lng": 116.38011,
+    "why": "same street address"
+   },
+   "Toast (The Orchid)": {
+    "osm": "node/11548255470",
+    "lat": 39.94165,
+    "lng": 116.39329,
+    "why": "same name and street"
+   },
+   "Country Kitchen (Rosewood Beijing)": {
+    "osm": "node/11278456769",
+    "lat": 39.91942,
+    "lng": 116.45441,
+    "why": "same name, at the hotel"
+   },
+   "UCCA Beijing": {
+    "osm": "node/5930548986",
+    "lat": 39.98276,
+    "lng": 116.48919,
+    "why": "same official website"
+   }
+  },
+  "Shanghai, China": {
+   "Mr & Mrs Bund": {
+    "osm": "node/5495677823",
+    "lat": 31.24034,
+    "lng": 121.48528,
+    "why": "same street address"
+   },
+   "Shanghai Museum East": {
+    "osm": "way/1034667864",
+    "lat": 31.22212,
+    "lng": 121.53436,
+    "why": "the sight under its local or full name"
+   }
+  },
+  "Delhi, India": {
+   "Lodhi Garden": {
+    "osm": "way/80442502",
+    "lat": 28.59362,
+    "lng": 77.22014,
+    "why": "the sight under its local or full name"
+   },
+   "Dhilli (The Oberoi, New Delhi)": {
+    "osm": "way/632886917",
+    "lat": 28.59653,
+    "lng": 77.23981,
+    "why": "the hotel it is in"
+   },
+   "Bukhara (ITC Maurya)": {
+    "osm": "way/279038732",
+    "lat": 28.59713,
+    "lng": 77.17364,
+    "why": "the hotel it is in"
+   }
   }
  }
 }

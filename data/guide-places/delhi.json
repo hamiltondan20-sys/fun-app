@@ -1,0 +1,103 @@
+{
+ "city": "Delhi, India",
+ "retrievedOn": "2026-12-31",
+ "attribution": "© OpenStreetMap contributors, ODbL 1.0",
+ "places": [
+  {
+   "id": "plc_guide_delhi_swaminarayan-akshardham",
+   "name": "Swaminarayan Akshardham",
+   "kind": "landmark",
+   "address": "NH 24, Pramukh Swami Maharaj Marg, New Delhi 110092",
+   "url": "https://akshardham.com/visitor-info",
+   "checkedOn": "2026-10-28",
+   "lat": 28.61252,
+   "lng": 77.27732,
+   "osm": "way/400921719",
+   "basis": "name and official website"
+  },
+  {
+   "id": "plc_guide_delhi_kiran-nadar-museum-of-art-saket",
+   "name": "Kiran Nadar Museum of Art (Saket)",
+   "kind": "museum",
+   "address": "Kiran Nadar Museum of Art 145, DLF South Court Mall, Saket New Delhi, Delhi 110017",
+   "url": "https://knma.org/visit/saket/",
+   "checkedOn": "2026-10-28",
+   "lat": 28.52888,
+   "lng": 77.22037,
+   "osm": "node/1580633220",
+   "basis": "name of a one-of-a-kind sight"
+  },
+  {
+   "id": "plc_guide_delhi_rashtrapati-bhavan",
+   "name": "Rashtrapati Bhavan",
+   "kind": "landmark",
+   "address": "President Secretariat, Rashtrapati Bhavan, New Delhi-110004",
+   "url": "https://visit.rashtrapatibhavan.gov.in/contact-us",
+   "checkedOn": "2026-10-28",
+   "lat": 28.61436,
+   "lng": 77.19959,
+   "osm": "relation/5354966",
+   "basis": "name of a one-of-a-kind sight"
+  },
+  {
+   "id": "plc_guide_delhi_sunder-nursery",
+   "name": "Sunder Nursery",
+   "kind": "park",
+   "address": "Nizamuddin, New Delhi, Delhi 110013",
+   "url": "https://sundernursery.org/timing.php",
+   "checkedOn": "2026-10-28",
+   "lat": 28.59691,
+   "lng": 77.24702,
+   "osm": "way/1127484002",
+   "basis": "name and official website"
+  },
+  {
+   "id": "plc_guide_delhi_lodhi-garden",
+   "name": "Lodhi Garden",
+   "kind": "park",
+   "address": "Lodhi Road (NDMC gardens table)",
+   "url": "https://www.ndmc.gov.in/services/ndmc_parks.aspx",
+   "checkedOn": "2026-10-28",
+   "lat": 28.59362,
+   "lng": 77.22014,
+   "osm": "way/80442502",
+   "basis": "confirmed by hand: the sight under its local or full name"
+  },
+  {
+   "id": "plc_guide_delhi_dhilli-the-oberoi-new-delhi",
+   "name": "Dhilli (The Oberoi, New Delhi)",
+   "kind": "meal",
+   "address": "Dr. Zakir Hussain Marg, New Delhi 110003",
+   "url": "https://www.oberoihotels.com/hotels-in-delhi/restaurants/dhilli/",
+   "checkedOn": "2026-10-28",
+   "lat": 28.59653,
+   "lng": 77.23981,
+   "osm": "way/632886917",
+   "basis": "confirmed by hand: the hotel it is in"
+  },
+  {
+   "id": "plc_guide_delhi_bukhara-itc-maurya",
+   "name": "Bukhara (ITC Maurya)",
+   "kind": "meal",
+   "address": "ITC Maurya, Diplomatic Enclave, Sardar Patel Marg, New Delhi - 110021",
+   "url": "https://www.itchotels.com/in/en/itcmaurya-new-delhi",
+   "checkedOn": "2026-10-28",
+   "lat": 28.59713,
+   "lng": 77.17364,
+   "osm": "way/279038732",
+   "basis": "confirmed by hand: the hotel it is in"
+  },
+  {
+   "id": "plc_guide_delhi_indian-accent-the-lodhi",
+   "name": "Indian Accent (The Lodhi)",
+   "kind": "meal",
+   "address": "Indian Accent, The Lodhi, Lodhi Road, New Delhi, 110003",
+   "url": "https://www.indianaccent.com/newdelhi/",
+   "checkedOn": "2026-10-28",
+   "lat": 28.59176,
+   "lng": 77.2379,
+   "osm": "node/5218620423",
+   "basis": "name and street"
+  }
+ ]
+}

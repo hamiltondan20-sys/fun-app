@@ -1,0 +1,163 @@
+{
+ "city": "Dubai, United Arab Emirates",
+ "retrievedOn": "2026-12-31",
+ "attribution": "© OpenStreetMap contributors, ODbL 1.0",
+ "places": [
+  {
+   "id": "plc_guide_dubai_dubai-frame",
+   "name": "Dubai Frame",
+   "kind": "landmark",
+   "address": "Zabeel Park, Gate 4, Dubai (nearest metro: Al Jafiliya)",
+   "url": "https://www.dubaiframe.ae/en/plan-your-visit",
+   "checkedOn": "2026-10-25",
+   "lat": 25.23546,
+   "lng": 55.30037,
+   "osm": "way/386649647",
+   "basis": "name of a one-of-a-kind sight"
+  },
+  {
+   "id": "plc_guide_dubai_jameel-arts-centre",
+   "name": "Jameel Arts Centre",
+   "kind": "museum",
+   "address": "Jameel Arts Centre, Jaddaf Waterfront, Dubai",
+   "url": "https://www.jameelartscentre.org/",
+   "checkedOn": "2026-10-25",
+   "lat": 25.22899,
+   "lng": 55.3405,
+   "osm": "relation/10547409",
+   "basis": "name of a one-of-a-kind sight"
+  },
+  {
+   "id": "plc_guide_dubai_alserkal-avenue",
+   "name": "Alserkal Avenue",
+   "kind": "landmark",
+   "address": "",
+   "url": "https://alserkal.online/opening-hours",
+   "checkedOn": "2026-10-25",
+   "lat": 25.14187,
+   "lng": 55.22558,
+   "osm": "way/634289883",
+   "basis": "confirmed by hand: the lane the galleries stand on, in Al Quoz"
+  },
+  {
+   "id": "plc_guide_dubai_dubai-miracle-garden",
+   "name": "Dubai Miracle Garden",
+   "kind": "park",
+   "address": "Dubai Miracle Garden, Al Barsha South 3, Dubai, UAE",
+   "url": "https://www.dubaimiraclegarden.com/",
+   "checkedOn": "2026-10-25",
+   "lat": 25.05972,
+   "lng": 55.2446,
+   "osm": "way/309488164",
+   "basis": "name and official website"
+  },
+  {
+   "id": "plc_guide_dubai_dubai-safari-park",
+   "name": "Dubai Safari Park",
+   "kind": "park",
+   "address": "Al Warqa 5, Dubai, UAE on the E44 (Hatta Road), opposite Dragon Mart",
+   "url": "https://www.dubaisafari.ae/",
+   "checkedOn": "2026-10-25",
+   "lat": 25.17932,
+   "lng": 55.45157,
+   "osm": "way/551627055",
+   "basis": "name and official website"
+  },
+  {
+   "id": "plc_guide_dubai_the-green-planet",
+   "name": "The Green Planet",
+   "kind": "park",
+   "address": "",
+   "url": "https://www.thegreenplanetdubai.com/en/parks-opening-hours",
+   "checkedOn": "2026-10-25",
+   "lat": 25.20606,
+   "lng": 55.2604,
+   "osm": "way/495448048",
+   "basis": "name and official website"
+  },
+  {
+   "id": "plc_guide_dubai_3-fils-jumeirah-fishing-harbour",
+   "name": "3 Fils (Jumeirah Fishing Harbour)",
+   "kind": "meal",
+   "address": "Shop 02, Jumeirah Fishing Harbor 1, Al Urouba Street, Jumeirah 1",
+   "url": "https://3fils.com/",
+   "checkedOn": "2026-10-25",
+   "lat": 25.2103,
+   "lng": 55.24331,
+   "osm": "node/11806278571",
+   "basis": "confirmed by hand: same name, at the fishing harbor"
+  },
+  {
+   "id": "plc_guide_dubai_al-fanar-seafood-market-al-seef",
+   "name": "Al Fanar Seafood Market (Al Seef)",
+   "kind": "meal",
+   "address": "Al Seef heritage district on Dubai Creek",
+   "url": "https://www.alfanarrestaurant.com/",
+   "checkedOn": "2026-10-25",
+   "lat": 25.26418,
+   "lng": 55.30521,
+   "osm": "node/8689720517",
+   "basis": "name and street"
+  },
+  {
+   "id": "plc_guide_dubai_comptoir-102",
+   "name": "Comptoir 102",
+   "kind": "cafe",
+   "address": "102 Beach Rd, Jumeirah 1, Dubai, United Arab Emirates",
+   "url": "https://comptoir102.com/pages/contact",
+   "checkedOn": "2026-10-25",
+   "lat": 25.22608,
+   "lng": 55.25853,
+   "osm": "node/11270770491",
+   "basis": "confirmed by hand: same official website and number 102"
+  },
+  {
+   "id": "plc_guide_dubai_raw-coffee-company-al-quoz",
+   "name": "RAW Coffee Company (Al Quoz)",
+   "kind": "cafe",
+   "address": "Next to RTA Carpark WH10, Cnr 7A & 4A Street, Al Manara Rd, Al Quoz 1, Dubai",
+   "url": "https://rawcoffeecompany.com/pages/contact",
+   "checkedOn": "2026-10-25",
+   "lat": 25.15087,
+   "lng": 55.22719,
+   "osm": "node/4125737989",
+   "basis": "name and street"
+  },
+  {
+   "id": "plc_guide_dubai_mimi-kakushi",
+   "name": "Mimi Kakushi",
+   "kind": "bar",
+   "address": "Restaurant Village Four Seasons Resort Jumeirah Beach Road Dubai, UAE",
+   "url": "https://mimikakushi.ae/",
+   "checkedOn": "2026-10-25",
+   "lat": 25.20266,
+   "lng": 55.24073,
+   "osm": "node/10971869705",
+   "basis": "name and official website"
+  },
+  {
+   "id": "plc_guide_dubai_ce-la-vi-dubai",
+   "name": "CÉ LA VI Dubai",
+   "kind": "bar",
+   "address": "54 floors above Downtown Dubai at Address Sky View",
+   "url": "https://dxb.celavi.com/",
+   "checkedOn": "2026-10-25",
+   "lat": 25.20203,
+   "lng": 55.27084,
+   "osm": "node/8689754617",
+   "basis": "confirmed by hand: same name, at Address Sky View"
+  },
+  {
+   "id": "plc_guide_dubai_burj-khalifa-at-the-top",
+   "name": "Burj Khalifa (At the Top)",
+   "kind": "landmark",
+   "address": "",
+   "url": "https://www.burjkhalifa.ae/experiences/observation-decks/",
+   "checkedOn": "2026-11-01",
+   "lat": 25.19703,
+   "lng": 55.27413,
+   "osm": "way/446646206",
+   "basis": "confirmed by hand: same official website"
+  }
+ ]
+}

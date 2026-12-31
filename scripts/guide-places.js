@@ -54,13 +54,16 @@
 
   // The guide place a planned stop names: "Breakfast at Café Imperial" is Café Imperial. "Coffee near the
   // Pantheon" is not the Pantheon, and a branch ("Eska (Letná)") must be named in full. The first place
-  // named wins, then the longer name ("Armando al Pantheon", not the Pantheon).
+  // named wins, then the longer name ("Armando al Pantheon", not the Pantheon). A very short name ("Alo")
+  // counts only where the title says you go there: "Dinner at Alo".
   function placeNamedIn(title, places) {
     const text = ` ${plain(title)} `;
     return (places || []).map((place) => {
       const name = plain(place.name);
       const oneWord = !name.includes(" ");
-      const at = name.length < 4 ? -1 : (oneWord ? text : text.toLowerCase()).indexOf(` ${oneWord ? name : name.toLowerCase()} `);
+      const isShort = name.length < 4;
+      if (isShort && (!name || !text.endsWith(` at ${name} `))) return null;
+      const at = isShort ? text.lastIndexOf(` ${name} `) : (oneWord ? text : text.toLowerCase()).indexOf(` ${oneWord ? name : name.toLowerCase()} `);
       if (at < 0 || /\b(near|around|beside|behind|towards?|by|outside|past|over|before|after)( the)?$/i.test(text.slice(0, at + 1).trim())) return null;
       return { place, at, length: name.length };
     }).filter(Boolean).sort((a, b) => a.at - b.at || b.length - a.length)[0]?.place || null;

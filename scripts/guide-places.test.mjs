@@ -205,6 +205,14 @@ test("guide-built days stay in one part of town and never use a place twice", ()
   assert.ok(grouped >= 6, `${grouped} cities grouped`);
 });
 
+test("a very short place name counts only where the title ends by going there", () => {
+  const short = [{ name: "Alo" }, { name: "+61" }];
+  assert.equal(guide.placeNamedIn("Dinner at Alo", short)?.name, "Alo");
+  assert.equal(guide.placeNamedIn("Lunch at +61", short)?.name, "+61");
+  assert.equal(guide.placeNamedIn("Alo Yoga class", short), null);
+  assert.equal(guide.placeNamedIn("Dinner at Alonso", short), null);
+});
+
 test("a guide with too few mapped sights keeps its own order", () => {
   assert.equal(guide.planDays({ bestFirstTimers: ["City Museum"], bestLunch: ["Cafe"] }, [place]), null);
   assert.equal(guide.loadedFor("Nowhere").length, 0);
@@ -235,10 +243,20 @@ test("the rebuilt city plans use only reviewed places, once each, on compact day
   vm.runInContext(read("data/trip-content.js"), planner);
   const helpers = planner.window.HB_TRIP_HELPERS;
   // Their official sites couldn't be read, so the plan names them and says so instead of describing them.
-  const unchecked = ["Colosseum and Roman Forum", "Acropolis", "Wat Pho", "Hagia Sophia", "Museo del Prado"];
+  const unchecked = ["Colosseum and Roman Forum", "Acropolis", "Wat Pho", "Hagia Sophia", "Museo del Prado", "Art Institute of Chicago",
+    "Museo Nacional de Antropología", "Recoleta Cemetery", "Jardin Majorelle", "Grand Egyptian Museum", "Egyptian Museum",
+    "Great Wall at Mutianyu", "Humayun's Tomb", "Red Fort", "Qutub Minar"];
+  // Days that leave town, or cross a very large one, on purpose.
+  const outings = ["The Getty and Griffith Observatory", "Instant noodles and Expo Park", "Heide and a special dinner", "Coral Gables and a special dinner",
+    "Red Rock Canyon", "Hoover Dam and a special dinner", "The Aga Khan Museum and a special dinner", "The Museum of Anthropology and a special dinner",
+    "Coyoacán and the south", "Anima Garden and a special dinner", "The peninsula and a special dinner", "Saqqara", "The Summer Palace and the hutongs"];
   const fewestPins = { "New York, United States": 19, "Rome, Italy": 16, "Tokyo, Japan": 11, "Barcelona, Spain": 16,
     "Amsterdam, Netherlands": 18, "Athens, Greece": 13, "Bangkok, Thailand": 14, "Istanbul, Turkey": 13, "Kyoto, Japan": 15,
-    "Lisbon, Portugal": 13, "Madrid, Spain": 17, "San Francisco, United States": 15, "Seoul, South Korea": 12, "Sydney, Australia": 15 };
+    "Lisbon, Portugal": 13, "Madrid, Spain": 17, "San Francisco, United States": 15, "Seoul, South Korea": 12, "Sydney, Australia": 15,
+    "Los Angeles, United States": 16, "Chicago, United States": 14, "Dubai, United Arab Emirates": 11, "Osaka, Japan": 14, "Melbourne, Australia": 17,
+    "Miami, United States": 17, "Las Vegas, United States": 13, "Toronto, Canada": 13, "Vancouver, Canada": 14, "Montreal, Canada": 16,
+    "Mexico City, Mexico": 13, "Rio de Janeiro, Brazil": 12, "Buenos Aires, Argentina": 12, "Porto, Portugal": 16, "Marrakech, Morocco": 13,
+    "Cape Town, South Africa": 16, "Cairo, Egypt": 11, "Beijing, China": 10, "Shanghai, China": 10, "Delhi, India": 7 };
   Object.entries(fewestPins).forEach(([city, fewest]) => {
     const { data } = cities.find((item) => item.city === city);
     const reviewed = Object.keys(ledger[city].placeSources).map((name) => ({ name }));
@@ -261,7 +279,7 @@ test("the rebuilt city plans use only reviewed places, once each, on compact day
         return guide.placeNamedIn(step.title, data.places);
       }).filter(Boolean);
       pins += spots.length;
-      spots.forEach((a) => spots.forEach((b) => assert.ok(distanceKm(a, b) < 10, `${city}: ${a.name} and ${b.name}`)));
+      spots.forEach((a) => spots.forEach((b) => assert.ok(distanceKm(a, b) < (outings.includes(day.title) ? 45 : 10), `${city}: ${a.name} and ${b.name}`)));
     });
     assert.equal(new Set(used).size, used.length, `${city} repeats a place`);
     assert.ok(pins >= fewest, `${city}: ${pins} pins`);

@@ -1,0 +1,139 @@
+{
+ "city": "Cairo, Egypt",
+ "retrievedOn": "2026-12-31",
+ "attribution": "© OpenStreetMap contributors, ODbL 1.0",
+ "places": [
+  {
+   "id": "plc_guide_cairo_pyramids-of-giza",
+   "name": "Pyramids of Giza",
+   "kind": "landmark",
+   "address": "Giza plateau",
+   "url": "https://www.egymonuments.com/details/Pyramids",
+   "checkedOn": "2026-10-27",
+   "lat": 29.97567,
+   "lng": 31.13436,
+   "osm": "node/8421606791",
+   "basis": "name of a one-of-a-kind sight"
+  },
+  {
+   "id": "plc_guide_cairo_national-museum-of-egyptian-civilization",
+   "name": "National Museum of Egyptian Civilization",
+   "kind": "museum",
+   "address": "Al-Fustat Road, Ain El-Sira, Cairo 17611",
+   "url": "https://www.nmec.gov.eg/",
+   "checkedOn": "2026-10-27",
+   "lat": 30.00761,
+   "lng": 31.24836,
+   "osm": "way/400424568",
+   "basis": "name and official website"
+  },
+  {
+   "id": "plc_guide_cairo_al-moez-street",
+   "name": "Al-Moez Street",
+   "kind": "landmark",
+   "address": "Elmoez street",
+   "url": "https://www.egymonuments.com/details/Elmoezstreet",
+   "checkedOn": "2026-10-27",
+   "lat": 30.05536,
+   "lng": 31.26327,
+   "osm": "way/1228409817",
+   "basis": "confirmed by hand: the northern stretch of the historic street"
+  },
+  {
+   "id": "plc_guide_cairo_saqqara",
+   "name": "Saqqara",
+   "kind": "landmark",
+   "address": "Saqqara Monuments",
+   "url": "https://www.egymonuments.com/details/SaqqaraMonuments",
+   "checkedOn": "2026-10-27",
+   "lat": 29.8712,
+   "lng": 31.21657,
+   "osm": "way/33909574",
+   "basis": "confirmed by hand: the Step Pyramid, at the heart of the site"
+  },
+  {
+   "id": "plc_guide_cairo_139-pavilion-marriott-mena-house",
+   "name": "139 Pavilion (Marriott Mena House)",
+   "kind": "meal",
+   "address": "6 Pyramids Road, Giza, Cairo, Egypt, 12556",
+   "url": "https://www.marriott.com/en-us/hotels/caimn-marriott-mena-house-cairo/dining/",
+   "checkedOn": "2026-10-27",
+   "lat": 29.98586,
+   "lng": 31.13275,
+   "osm": "node/7666925600",
+   "basis": "confirmed by hand: the hotel it is in"
+  },
+  {
+   "id": "plc_guide_cairo_khufus",
+   "name": "Khufu's",
+   "kind": "meal",
+   "address": "By the Great Pyramids of Giza, Inside the Archaeological Grounds",
+   "url": "https://www.khufus.com/",
+   "checkedOn": "2026-10-27",
+   "lat": 29.97826,
+   "lng": 31.12427,
+   "osm": "node/14189639348",
+   "basis": "name and official website"
+  },
+  {
+   "id": "plc_guide_cairo_the-rooftop-kempinski-nile-hotel",
+   "name": "The Rooftop (Kempinski Nile Hotel)",
+   "kind": "bar",
+   "address": "",
+   "url": "https://www.kempinski.com/en/nile-hotel/restaurants-bars/the-rooftop",
+   "checkedOn": "2026-10-27",
+   "lat": 30.03872,
+   "lng": 31.23085,
+   "osm": "relation/10736855",
+   "basis": "confirmed by hand: the hotel it is in"
+  },
+  {
+   "id": "plc_guide_cairo_osmanly-kempinski-nile-hotel",
+   "name": "Osmanly (Kempinski Nile Hotel)",
+   "kind": "meal",
+   "address": "Kempinski Nile Hotel Garden City Cairo",
+   "url": "https://www.kempinski.com/en/nile-hotel/restaurants-bars/osmanly-restaurant",
+   "checkedOn": "2026-10-27",
+   "lat": 30.03862,
+   "lng": 31.23031,
+   "osm": "node/6856077185",
+   "basis": "confirmed by hand: same name, at the hotel"
+  },
+  {
+   "id": "plc_guide_cairo_j-and-g-steakhouse-cairo-saint-regis-cai",
+   "name": "J&G Steakhouse Cairo (St. Regis Cairo)",
+   "kind": "meal",
+   "address": "1189 Nile Corniche, Downtown, Cairo, Egypt",
+   "url": "https://www.marriott.com/en-us/hotels/caixr-the-st-regis-cairo/dining/",
+   "checkedOn": "2026-10-27",
+   "lat": 30.06289,
+   "lng": 31.22785,
+   "osm": "way/1426448354",
+   "basis": "confirmed by hand: the hotel it is in"
+  },
+  {
+   "id": "plc_guide_cairo_garden-promenade-cafe-cairo-marriott",
+   "name": "Garden Promenade Cafe (Cairo Marriott)",
+   "kind": "cafe",
+   "address": "16 Saray El Gezira Street, Zamalek, Cairo, Egypt, 11211",
+   "url": "https://www.marriott.com/en-us/hotels/caieg-cairo-marriott-hotel-and-omar-khayyam-casino/dining/",
+   "checkedOn": "2026-10-27",
+   "lat": 30.05731,
+   "lng": 31.22413,
+   "osm": "node/7228334556",
+   "basis": "confirmed by hand: same name, at the hotel"
+  },
+  {
+   "id": "plc_guide_cairo_omar-khayyam-restaurant-cairo-marriott",
+   "name": "Omar Khayyam Restaurant (Cairo Marriott)",
+   "kind": "meal",
+   "address": "16 Saray El Gezira Street, Zamalek, Cairo, Egypt, 11211",
+   "url": "https://www.marriott.com/en-us/hotels/caieg-cairo-marriott-hotel-and-omar-khayyam-casino/dining/",
+   "checkedOn": "2026-10-27",
+   "lat": 30.05682,
+   "lng": 31.22448,
+   "osm": "way/213182648",
+   "basis": "confirmed by hand: the hotel it is in"
+  }
+ ]
+}
