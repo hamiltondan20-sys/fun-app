@@ -4,6 +4,18 @@
  "attribution": "© OpenStreetMap contributors, ODbL 1.0",
  "places": [
   {
+   "id": "plc_guide_chiang_mai_maiiam-contemporary-art-museum",
+   "name": "MAIIAM Contemporary Art Museum",
+   "kind": "museum",
+   "address": "122, Moo 7 Tonpao, San Kamphaeng District, Chiang Mai, 50130, Thailand",
+   "url": "https://www.maiiam.com",
+   "checkedOn": "2026-12-12",
+   "lat": 18.75705,
+   "lng": 99.09364,
+   "osm": "way/98600701",
+   "basis": "confirmed by hand: the sight under its local or full name, in San Kamphaeng"
+  },
+  {
    "id": "plc_guide_chiang_mai_lanna-folklife-museum",
    "name": "Lanna Folklife Museum",
    "kind": "museum",
@@ -38,6 +50,18 @@
    "lng": 98.98646,
    "osm": "way/1537949051",
    "basis": "name and official website"
+  },
+  {
+   "id": "plc_guide_chiang_mai_royal-park-rajapruek",
+   "name": "Royal Park Rajapruek",
+   "kind": "park",
+   "address": "อุทยานหลวงราชพฤกษ์ 334 หมู่ 3 ต.แม่เหียะ อ.เมือง จ.เชียงใหม่ 50100 (334 Moo 3, Mae Hia)",
+   "url": "https://www.royalparkrajapruek.org/contact",
+   "checkedOn": "2026-12-12",
+   "lat": 18.75103,
+   "lng": 98.92291,
+   "osm": "way/186782433",
+   "basis": "confirmed by hand: the sight under its local or full name, in Mae Hia"
   },
   {
    "id": "plc_guide_chiang_mai_monk-chat-wat-suan-dok",

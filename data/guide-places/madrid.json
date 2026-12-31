@@ -76,6 +76,30 @@
    "basis": "name and street address"
   },
   {
+   "id": "plc_guide_madrid_jardines-de-el-buen-retiro",
+   "name": "Jardines de El Buen Retiro",
+   "kind": "park",
+   "address": "Plaza de la Independencia, 7, 28001 Madrid",
+   "url": "https://www.madrid.es/portales/munimadrid/es/Jardines-de-El-Buen-Retiro/?vgnextfmt=default&vgnextoid=499561945d9ec210VgnVCM2000000c205a0aRCRD&vgnextchannel=38bb1914e7d4e210VgnVCM1000000b205a0aRCRD",
+   "checkedOn": "2026-10-25",
+   "lat": 40.41495,
+   "lng": -3.68328,
+   "osm": "relation/13616929",
+   "basis": "confirmed by hand: the sight under its local or full name"
+  },
+  {
+   "id": "plc_guide_madrid_real-jardin-botanico",
+   "name": "Real Jardín Botánico",
+   "kind": "park",
+   "address": "Plaza de Murillo, 2. 28014. Madrid",
+   "url": "https://www.rjb.csic.es/",
+   "checkedOn": "2026-10-25",
+   "lat": 40.41149,
+   "lng": -3.69069,
+   "osm": "way/15244804",
+   "basis": "confirmed by hand: same street address and website"
+  },
+  {
    "id": "plc_guide_madrid_azotea-del-circulo-de-bellas-artes",
    "name": "Azotea del Círculo de Bellas Artes",
    "kind": "scenic",

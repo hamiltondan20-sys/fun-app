@@ -28,6 +28,18 @@
    "basis": "street address"
   },
   {
+   "id": "plc_guide_prague_jewish-museum-in-prague",
+   "name": "Jewish Museum in Prague",
+   "kind": "museum",
+   "address": "Information and Reservation Centre, Maiselova 15, Prague 1",
+   "url": "https://www.jewishmuseum.cz/en/info/visit/opening-hours/",
+   "checkedOn": "2026-10-21",
+   "lat": 50.0895,
+   "lng": 14.41819,
+   "osm": "node/296651277",
+   "basis": "confirmed by hand: its Information and Reservation Centre, Maiselova 15"
+  },
+  {
    "id": "plc_guide_prague_vysehrad",
    "name": "Vyšehrad",
    "kind": "landmark",

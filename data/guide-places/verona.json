@@ -40,6 +40,66 @@
    "basis": "name and street"
   },
   {
+   "id": "plc_guide_verona_complesso-della-cattedrale-duomo",
+   "name": "Complesso della Cattedrale (Duomo)",
+   "kind": "landmark",
+   "address": "Corte S. Elena, Piazza Duomo 35, 37121 Verona",
+   "url": "https://www.chieseverona.it/it/info-visita",
+   "checkedOn": "2026-10-27",
+   "lat": 45.44723,
+   "lng": 10.99707,
+   "osm": "way/1193534140",
+   "basis": "confirmed by hand: the cathedral itself"
+  },
+  {
+   "id": "plc_guide_verona_basilica-di-santa-anastasia",
+   "name": "Basilica di Santa Anastasia",
+   "kind": "landmark",
+   "address": "Piazza Santa Anastasia, Verona",
+   "url": "https://www.chieseverona.it/it/le-chiese/la-basilica-di-santa-anastasia",
+   "checkedOn": "2026-10-27",
+   "lat": 45.44536,
+   "lng": 11.00025,
+   "osm": "way/1193522172",
+   "basis": "confirmed by hand: same official website"
+  },
+  {
+   "id": "plc_guide_verona_chiesa-di-san-fermo",
+   "name": "Chiesa di San Fermo",
+   "kind": "landmark",
+   "address": "Stradone San Fermo, Verona (37121)",
+   "url": "https://www.chieseverona.it/it/le-chiese/la-chiesa-di-san-fermo",
+   "checkedOn": "2026-10-27",
+   "lat": 45.43919,
+   "lng": 11.00001,
+   "osm": "way/358970376",
+   "basis": "confirmed by hand: the sight under its local or full name, in the centre"
+  },
+  {
+   "id": "plc_guide_verona_palazzo-maffei-casa-museo",
+   "name": "Palazzo Maffei Casa Museo",
+   "kind": "museum",
+   "address": "Piazza Erbe 38-38A, Verona",
+   "url": "https://www.palazzomaffeiverona.com/",
+   "checkedOn": "2026-10-27",
+   "lat": 45.44378,
+   "lng": 10.99663,
+   "osm": "relation/1868935",
+   "basis": "confirmed by hand: same official website"
+  },
+  {
+   "id": "plc_guide_verona_museo-miniscalchi-erizzo",
+   "name": "Museo Miniscalchi-Erizzo",
+   "kind": "museum",
+   "address": "Via San Mammaso 2/a, 37121 Verona",
+   "url": "https://www.museominiscalchi.it/",
+   "checkedOn": "2026-10-27",
+   "lat": 45.44519,
+   "lng": 10.99572,
+   "osm": "way/138832186",
+   "basis": "confirmed by hand: same name and street"
+  },
+  {
    "id": "plc_guide_verona_giardino-giusti",
    "name": "Giardino Giusti",
    "kind": "park",

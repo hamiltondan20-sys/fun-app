@@ -40,6 +40,18 @@
    "basis": "name and street address"
   },
   {
+   "id": "plc_guide_salzburg_mozart-residence",
+   "name": "Mozart Residence",
+   "kind": "museum",
+   "address": "A-5020 Salzburg, Makartplatz 8",
+   "url": "https://mozarteum.at/en/museums/mozarts-residence",
+   "checkedOn": "2026-12-03",
+   "lat": 47.80265,
+   "lng": 13.04377,
+   "osm": "node/268243633",
+   "basis": "confirmed by hand: same official website"
+  },
+  {
    "id": "plc_guide_salzburg_domquartier",
    "name": "DomQuartier",
    "kind": "museum",
@@ -88,6 +100,42 @@
    "basis": "name and street address"
   },
   {
+   "id": "plc_guide_salzburg_salzburg-zoo",
+   "name": "Salzburg Zoo",
+   "kind": "park",
+   "address": "Zoo Salzburg, Hellbrunner Straße 60, 5081 Anif, Austria",
+   "url": "https://www.salzburg-zoo.at/en/visit/opening-hours/",
+   "checkedOn": "2026-12-03",
+   "lat": 47.75609,
+   "lng": 13.06588,
+   "osm": "way/95800897",
+   "basis": "confirmed by hand: same street address and website"
+  },
+  {
+   "id": "plc_guide_salzburg_mirabell-gardens",
+   "name": "Mirabell Gardens",
+   "kind": "park",
+   "address": "Mirabellgarten at Schloss Mirabell",
+   "url": "https://www.stadt-salzburg.at/mirabellgarten/",
+   "checkedOn": "2026-12-03",
+   "lat": 47.80466,
+   "lng": 13.04164,
+   "osm": "way/23045464",
+   "basis": "confirmed by hand: the sight under its local or full name"
+  },
+  {
+   "id": "plc_guide_salzburg_salzburg-marionette-theatre",
+   "name": "Salzburg Marionette Theatre",
+   "kind": "landmark",
+   "address": "Salzburger Marionettentheater, Schwarzstraße 24, 5020 Salzburg",
+   "url": "https://www.marionetten.at/en/",
+   "checkedOn": "2026-12-03",
+   "lat": 47.80317,
+   "lng": 13.0424,
+   "osm": "node/4126184589",
+   "basis": "confirmed by hand: same street address and website"
+  },
+  {
    "id": "plc_guide_salzburg_hangar-7",
    "name": "Hangar-7",
    "kind": "museum",
@@ -110,6 +158,18 @@
    "lng": 13.00789,
    "osm": "node/1793672362",
    "basis": "name and street"
+  },
+  {
+   "id": "plc_guide_salzburg_monchsberg-lift",
+   "name": "Mönchsberg Lift",
+   "kind": "scenic",
+   "address": "Valley station Gstättengasse 13, Salzburg",
+   "url": "https://www.5schaetze.at/en/moenchsbergaufzug.html",
+   "checkedOn": "2026-12-03",
+   "lat": 47.80087,
+   "lng": 13.03876,
+   "osm": "node/1120169855",
+   "basis": "confirmed by hand: same official website"
   },
   {
    "id": "plc_guide_salzburg_cafe-tomaselli",

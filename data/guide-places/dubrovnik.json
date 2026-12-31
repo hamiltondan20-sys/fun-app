@@ -4,6 +4,54 @@
  "attribution": "© OpenStreetMap contributors, ODbL 1.0",
  "places": [
   {
+   "id": "plc_guide_dubrovnik_dubrovnik-city-walls",
+   "name": "Dubrovnik City Walls",
+   "kind": "landmark",
+   "address": "The City Walls around the Old Town",
+   "url": "https://citywallsdubrovnik.hr/faq/?lang=en",
+   "checkedOn": "2026-12-03",
+   "lat": 42.64172,
+   "lng": 18.10729,
+   "osm": "node/4783075460",
+   "basis": "confirmed by hand: the walls' ticket entrance on Stradun, by the Pile Gate"
+  },
+  {
+   "id": "plc_guide_dubrovnik_lovrjenac-fortress",
+   "name": "Lovrjenac Fortress",
+   "kind": "landmark",
+   "address": "Detached powerful fortress in the suburb of Pile, on a rock about 37 m high",
+   "url": "https://citywallsdubrovnik.hr/lovrjenac-fortress/",
+   "checkedOn": "2026-12-03",
+   "lat": 42.6408,
+   "lng": 18.10423,
+   "osm": "way/165354386",
+   "basis": "confirmed by hand: the sight under its local or full name"
+  },
+  {
+   "id": "plc_guide_dubrovnik_lokrum-reserve",
+   "name": "Lokrum Reserve",
+   "kind": "park",
+   "address": "",
+   "url": "https://www.lokrum.hr/",
+   "checkedOn": "2026-12-03",
+   "lat": 42.62757,
+   "lng": 18.12066,
+   "osm": "way/6193666",
+   "basis": "confirmed by hand: centre of the island; boats leave from the Old Port"
+  },
+  {
+   "id": "plc_guide_dubrovnik_rectors-palace-cultural-history-museum",
+   "name": "Rector's Palace (Cultural History Museum)",
+   "kind": "museum",
+   "address": "Rector's Palace",
+   "url": "https://www.dumus.hr/en/opening-hours/",
+   "checkedOn": "2026-12-03",
+   "lat": 42.64032,
+   "lng": 18.11073,
+   "osm": "relation/5861269",
+   "basis": "confirmed by hand: the sight under its local or full name"
+  },
+  {
    "id": "plc_guide_dubrovnik_maritime-museum-fort-saint-john",
    "name": "Maritime Museum (Fort St John)",
    "kind": "museum",
@@ -14,6 +62,30 @@
    "lng": 18.11238,
    "osm": "node/3040735714",
    "basis": "name of a one-of-a-kind sight"
+  },
+  {
+   "id": "plc_guide_dubrovnik_ethnographic-museum-rupe-granary",
+   "name": "Ethnographic Museum (Rupe Granary)",
+   "kind": "museum",
+   "address": "Ethnographic Museum",
+   "url": "https://www.dumus.hr/en/opening-hours/",
+   "checkedOn": "2026-12-03",
+   "lat": 42.64034,
+   "lng": 18.10735,
+   "osm": "node/2344407831",
+   "basis": "confirmed by hand: the sight under its local or full name"
+  },
+  {
+   "id": "plc_guide_dubrovnik_archaeological-museum-revelin-fort",
+   "name": "Archaeological Museum (Revelin Fort)",
+   "kind": "museum",
+   "address": "Archaeological Museum, exhibitions at Revelin Fort",
+   "url": "https://www.dumus.hr/en/opening-hours/",
+   "checkedOn": "2026-12-03",
+   "lat": 42.64232,
+   "lng": 18.11258,
+   "osm": "way/172461166",
+   "basis": "confirmed by hand: Revelin Fort, where its exhibitions are shown"
   },
   {
    "id": "plc_guide_dubrovnik_museum-of-modern-art-dubrovnik",
@@ -38,6 +110,18 @@
    "lng": 18.11086,
    "osm": "node/6355976985",
    "basis": "name of a one-of-a-kind sight"
+  },
+  {
+   "id": "plc_guide_dubrovnik_natural-history-museum-dubrovnik",
+   "name": "Natural History Museum Dubrovnik",
+   "kind": "museum",
+   "address": "Androvićeva 1, 20000 Dubrovnik",
+   "url": "https://www.pmd.hr/",
+   "checkedOn": "2026-12-03",
+   "lat": 42.63966,
+   "lng": 18.10954,
+   "osm": "node/3040735718",
+   "basis": "confirmed by hand: the sight under its local or full name"
   },
   {
    "id": "plc_guide_dubrovnik_pantarul",

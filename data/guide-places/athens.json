@@ -52,6 +52,18 @@
    "basis": "name and official website"
   },
   {
+   "id": "plc_guide_athens_emst-national-museum-of-contemporary-art",
+   "name": "EMST National Museum of Contemporary Art",
+   "kind": "museum",
+   "address": "Kallirrois Ave. & Amvr. Frantzi Str. (former FIX Factory), Athens 11743",
+   "url": "https://www.emst.gr/en",
+   "checkedOn": "2026-10-25",
+   "lat": 37.96302,
+   "lng": 23.72526,
+   "osm": "way/241550163",
+   "basis": "confirmed by hand: same official website"
+  },
+  {
    "id": "plc_guide_athens_jewish-museum-of-greece",
    "name": "Jewish Museum of Greece",
    "kind": "museum",
@@ -170,6 +182,18 @@
    "lng": 23.72978,
    "osm": "node/9923940817",
    "basis": "name and official website"
+  },
+  {
+   "id": "plc_guide_athens_brettos",
+   "name": "Brettos",
+   "kind": "bar",
+   "address": "Kydathinaion 41, Athens 105 58",
+   "url": "https://www.brettosplaka.com/",
+   "checkedOn": "2026-10-25",
+   "lat": 37.97171,
+   "lng": 23.73052,
+   "osm": "node/9101420017",
+   "basis": "confirmed by hand: same name and street"
   },
   {
    "id": "plc_guide_athens_a-for-athens",

@@ -198,7 +198,8 @@ test("guide-built days stay in one part of town and never use a place twice", ()
     templates.flatMap((day) => day.timeline).forEach((step) => {
       assert.doesNotMatch(step.title, /undefined|null| at (breakfast|lunch|coffee|dinner|evening drinks) near /);
       assert.equal(/^(Time around|(Breakfast|Lunch|Coffee|Dinner|Evening drinks) near) /.test(step.title), step.kind === "flexible", step.title);
-      assert.doesNotMatch(step.title, /^\p{Ll}/u);
+      // Our own phrases start with a capital; a place may spell its name without one ("taku").
+      if (!located.has(step.title)) assert.doesNotMatch(step.title, /^\p{Ll}/u);
     });
   });
   assert.ok(grouped >= 6, `${grouped} cities grouped`);
@@ -214,4 +215,17 @@ test("the day's spread covers every pair, and says nothing when a stop has no lo
   assert.equal(guide.spreadKm([at(50.08), at(50.085), at(50.1)]), 2.2);
   assert.equal(guide.spreadKm([at(50.08), { title: "Somewhere" }]), null);
   assert.equal(guide.spreadKm([at(50.08)]), null);
+});
+
+test("every location confirmed by hand is on the map as recorded, with a reason", () => {
+  const confirmed = JSON.parse(read("scripts/confirmed-places.json")).places;
+  Object.entries(confirmed).forEach(([city, entries]) => {
+    const mapped = new Map(cities.find((item) => item.city === city).data.places.map((item) => [item.name, item]));
+    Object.entries(entries).forEach(([name, { osm, lat, lng, why }]) => {
+      const pin = mapped.get(name);
+      assert.ok(pin, `${city}: ${name} has no pin`);
+      assert.deepEqual([pin.osm, pin.lat, pin.lng], [osm, lat, lng], name);
+      assert.ok(why.length > 5, name);
+    });
+  });
 });

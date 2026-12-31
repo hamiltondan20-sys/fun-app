@@ -40,6 +40,18 @@
    "basis": "street address"
   },
   {
+   "id": "plc_guide_seattle_the-museum-of-flight",
+   "name": "The Museum of Flight",
+   "kind": "museum",
+   "address": "9404 East Marginal Way S. Seattle, WA 98108",
+   "url": "https://www.museumofflight.org/visit",
+   "checkedOn": "2026-12-10",
+   "lat": 47.51823,
+   "lng": -122.29611,
+   "osm": "relation/6445053",
+   "basis": "confirmed by hand: same official website"
+  },
+  {
    "id": "plc_guide_seattle_seattle-aquarium",
    "name": "Seattle Aquarium",
    "kind": "landmark",
@@ -74,6 +86,18 @@
    "lng": -122.35096,
    "osm": "way/8097127",
    "basis": "name and official website"
+  },
+  {
+   "id": "plc_guide_seattle_bill-speidels-underground-tour",
+   "name": "Bill Speidel's Underground Tour",
+   "kind": "landmark",
+   "address": "614 1st Avenue, in Pioneer Square between Cherry and James Street",
+   "url": "https://www.undergroundtour.com/",
+   "checkedOn": "2026-12-10",
+   "lat": 47.60235,
+   "lng": -122.33372,
+   "osm": "node/825301150",
+   "basis": "confirmed by hand: same street address and website"
   },
   {
    "id": "plc_guide_seattle_canlis",

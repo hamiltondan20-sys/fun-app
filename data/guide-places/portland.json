@@ -88,6 +88,18 @@
    "basis": "name and official website"
   },
   {
+   "id": "plc_guide_portland_portland-farmers-market-psu",
+   "name": "Portland Farmers Market (PSU)",
+   "kind": "market",
+   "address": "SW Park & Montgomery, Portland State University, Portland, OR 97201",
+   "url": "https://www.portlandfarmersmarket.org/",
+   "checkedOn": "2026-12-21",
+   "lat": 45.51227,
+   "lng": -122.68485,
+   "osm": "node/13358119193",
+   "basis": "confirmed by hand: same official website"
+  },
+  {
    "id": "plc_guide_portland_international-rose-test-garden",
    "name": "International Rose Test Garden",
    "kind": "park",
@@ -110,6 +122,18 @@
    "lng": -122.71645,
    "osm": "relation/11988110",
    "basis": "name and official website"
+  },
+  {
+   "id": "plc_guide_portland_world-forestry-center-discovery-museum",
+   "name": "World Forestry Center Discovery Museum",
+   "kind": "museum",
+   "address": "4033 SW Canyon Rd., Portland, OR 97221",
+   "url": "https://www.worldforestry.org/",
+   "checkedOn": "2026-12-21",
+   "lat": 45.51083,
+   "lng": -122.71831,
+   "osm": "way/99054932",
+   "basis": "confirmed by hand: same street address"
   },
   {
    "id": "plc_guide_portland_portland-chinatown-museum",

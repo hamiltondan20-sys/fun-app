@@ -76,6 +76,18 @@
    "basis": "name and street address"
   },
   {
+   "id": "plc_guide_budapest_museum-of-ethnography",
+   "name": "Museum of Ethnography",
+   "kind": "museum",
+   "address": "H-1146 Budapest, Dózsa György út 35",
+   "url": "https://www.neprajz.hu/en/",
+   "checkedOn": "2026-10-25",
+   "lat": 47.51225,
+   "lng": 19.08057,
+   "osm": "relation/13957874",
+   "basis": "confirmed by hand: same street address"
+  },
+  {
    "id": "plc_guide_budapest_ludwig-museum",
    "name": "Ludwig Museum",
    "kind": "museum",
@@ -98,6 +110,18 @@
    "lng": 19.08373,
    "osm": "way/759007872",
    "basis": "name and street address"
+  },
+  {
+   "id": "plc_guide_budapest_budapest-history-museum-castle-museum",
+   "name": "Budapest History Museum – Castle Museum",
+   "kind": "museum",
+   "address": "1014 Budapest, Szent György tér 2., Building E, Buda Castle",
+   "url": "https://varmuzeum.hu/en/",
+   "checkedOn": "2026-10-25",
+   "lat": 47.49546,
+   "lng": 19.0405,
+   "osm": "node/735191228",
+   "basis": "confirmed by hand: same street address and website"
   },
   {
    "id": "plc_guide_budapest_hospital-in-the-rock",

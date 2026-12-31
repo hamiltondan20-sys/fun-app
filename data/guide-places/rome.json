@@ -76,6 +76,30 @@
    "basis": "name and official website"
   },
   {
+   "id": "plc_guide_rome_galleria-doria-pamphilj",
+   "name": "Galleria Doria Pamphilj",
+   "kind": "museum",
+   "address": "L'ingresso in Via del Corso 305, 00186 – Roma",
+   "url": "https://www.doriapamphilj.it/roma/la-visita/",
+   "checkedOn": "2026-10-21",
+   "lat": 41.89782,
+   "lng": 12.48156,
+   "osm": "node/706793341",
+   "basis": "confirmed by hand: same street address"
+  },
+  {
+   "id": "plc_guide_rome_passeggiata-del-pincio",
+   "name": "Passeggiata del Pincio",
+   "kind": "scenic",
+   "address": "tra piazza del Popolo, Villa Medici e il Muro Torto",
+   "url": "https://www.sovraintendenzaroma.it/i_luoghi/ville_e_parchi_storici/passeggiate_parchi_e_giardini/passeggiata_del_pincio",
+   "checkedOn": "2026-10-21",
+   "lat": 41.91113,
+   "lng": 12.47955,
+   "osm": "relation/14026944",
+   "basis": "confirmed by hand: the Pincio gardens"
+  },
+  {
    "id": "plc_guide_rome_parco-regionale-dellappia-antica",
    "name": "Parco Regionale dell'Appia Antica",
    "kind": "park",

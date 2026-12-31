@@ -76,6 +76,18 @@
    "basis": "street address"
   },
   {
+   "id": "plc_guide_reykjavik_reykjavik-art-museum-asmundarsafn",
+   "name": "Reykjavík Art Museum - Ásmundarsafn",
+   "kind": "museum",
+   "address": "Sigtún 105",
+   "url": "https://listasafnreykjavikur.is/en",
+   "checkedOn": "2026-10-25",
+   "lat": 64.14156,
+   "lng": -21.88536,
+   "osm": "way/109660543",
+   "basis": "confirmed by hand: same official website"
+  },
+  {
    "id": "plc_guide_reykjavik_national-gallery-of-iceland",
    "name": "National Gallery of Iceland",
    "kind": "museum",
@@ -112,6 +124,18 @@
    "basis": "name and street address"
   },
   {
+   "id": "plc_guide_reykjavik_reykjavik-family-park-and-zoo",
+   "name": "Reykjavík Family Park and Zoo",
+   "kind": "park",
+   "address": "Múlavegur 2, 104 Reykjavík",
+   "url": "https://www.mu.is/",
+   "checkedOn": "2026-10-25",
+   "lat": 64.13864,
+   "lng": -21.8715,
+   "osm": "relation/10326148",
+   "basis": "confirmed by hand: same official website"
+  },
+  {
    "id": "plc_guide_reykjavik_sundholl-reykjavikur",
    "name": "Sundhöll Reykjavíkur",
    "kind": "landmark",
@@ -134,6 +158,18 @@
    "lng": -21.94884,
    "osm": "way/289048109",
    "basis": "name and street address"
+  },
+  {
+   "id": "plc_guide_reykjavik_flyover-iceland",
+   "name": "FlyOver Iceland",
+   "kind": "museum",
+   "address": "Fiskislóð 43, 101 Reykjavík",
+   "url": "https://www.flyovericeland.com/",
+   "checkedOn": "2026-10-25",
+   "lat": 64.15646,
+   "lng": -21.94832,
+   "osm": "node/6996837085",
+   "basis": "confirmed by hand: same official website"
   },
   {
    "id": "plc_guide_reykjavik_sandholt",
@@ -242,6 +278,18 @@
    "lng": -21.95132,
    "osm": "node/6942846386",
    "basis": "name and official website"
+  },
+  {
+   "id": "plc_guide_reykjavik_kol",
+   "name": "Kol",
+   "kind": "meal",
+   "address": "Skólavörðustígur 40 · 101 Reykjavík",
+   "url": "https://www.kolrestaurant.is/",
+   "checkedOn": "2026-10-25",
+   "lat": 64.143,
+   "lng": -21.92863,
+   "osm": "node/5009883057",
+   "basis": "confirmed by hand: the sight under its local or full name, same street"
   },
   {
    "id": "plc_guide_reykjavik_snaps",

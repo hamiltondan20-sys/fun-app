@@ -16,6 +16,18 @@
    "basis": "name and official website"
   },
   {
+   "id": "plc_guide_marseille_cosquer-mediterranee",
+   "name": "Cosquer Méditerranée",
+   "kind": "museum",
+   "address": "The J4 Esplanade 13002 Marseille",
+   "url": "https://www.grotte-cosquer.com/en/practical-information/",
+   "checkedOn": "2026-10-27",
+   "lat": 43.29726,
+   "lng": 5.36199,
+   "osm": "node/9800972121",
+   "basis": "confirmed by hand: same official website"
+  },
+  {
    "id": "plc_guide_marseille_chateau-dif",
    "name": "Château d'If",
    "kind": "landmark",

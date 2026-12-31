@@ -28,6 +28,18 @@
    "basis": "name and street"
   },
   {
+   "id": "plc_guide_san_diego_cabrillo-national-monument",
+   "name": "Cabrillo National Monument",
+   "kind": "landmark",
+   "address": "1800 Cabrillo Memorial Drive, San Diego, CA 92106-3601",
+   "url": "https://www.nps.gov/cabr/planyourvisit/hours.htm",
+   "checkedOn": "2026-12-10",
+   "lat": 32.67223,
+   "lng": -117.24094,
+   "osm": "relation/6173923",
+   "basis": "confirmed by hand: the sight under its local or full name"
+  },
+  {
    "id": "plc_guide_san_diego_the-san-diego-museum-of-art",
    "name": "The San Diego Museum of Art",
    "kind": "museum",
@@ -50,6 +62,30 @@
    "lng": -117.17364,
    "osm": "way/1352466939",
    "basis": "name and official website"
+  },
+  {
+   "id": "plc_guide_san_diego_birch-aquarium-at-scripps",
+   "name": "Birch Aquarium at Scripps",
+   "kind": "museum",
+   "address": "2300 Expedition Way, La Jolla, CA 92037",
+   "url": "https://aquarium.ucsd.edu/visit",
+   "checkedOn": "2026-12-10",
+   "lat": 32.8659,
+   "lng": -117.25063,
+   "osm": "way/39315120",
+   "basis": "confirmed by hand: same street address"
+  },
+  {
+   "id": "plc_guide_san_diego_fleet-science-center",
+   "name": "Fleet Science Center",
+   "kind": "museum",
+   "address": "1875 El Prado, San Diego, CA 92101",
+   "url": "https://www.fleetscience.org/hours-admission",
+   "checkedOn": "2026-12-10",
+   "lat": 32.73071,
+   "lng": -117.14699,
+   "osm": "way/28824905",
+   "basis": "confirmed by hand: the sight under its local or full name"
   },
   {
    "id": "plc_guide_san_diego_san-diego-natural-history-museum",

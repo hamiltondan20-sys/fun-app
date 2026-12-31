@@ -52,6 +52,18 @@
    "basis": "name and street address"
   },
   {
+   "id": "plc_guide_tallinn_fat-margaret",
+   "name": "Fat Margaret",
+   "kind": "museum",
+   "address": "Fat Margaret (Pikk 70)",
+   "url": "https://meremuuseum.ee/en/contact/",
+   "checkedOn": "2026-12-06",
+   "lat": 59.44255,
+   "lng": 24.74956,
+   "osm": "relation/3502080",
+   "basis": "confirmed by hand: same street address"
+  },
+  {
    "id": "plc_guide_tallinn_estonian-open-air-museum",
    "name": "Estonian Open Air Museum",
    "kind": "museum",

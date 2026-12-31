@@ -76,6 +76,18 @@
    "basis": "name and street address"
   },
   {
+   "id": "plc_guide_bath_american-museum-and-gardens",
+   "name": "American Museum & Gardens",
+   "kind": "museum",
+   "address": "Claverton Manor, Bath BA2 7BD",
+   "url": "https://www.americanmuseum.org/visit/opening-times-admission/",
+   "checkedOn": "2026-10-27",
+   "lat": 51.37525,
+   "lng": -2.31125,
+   "osm": "way/80290576",
+   "basis": "confirmed by hand: same official website"
+  },
+  {
    "id": "plc_guide_bath_jane-austen-centre",
    "name": "Jane Austen Centre",
    "kind": "museum",

@@ -302,6 +302,18 @@
    "lng": -3.59173,
    "osm": "node/4382849989",
    "basis": "name and street"
+  },
+  {
+   "id": "plc_guide_granada_cueva-de-la-rocio",
+   "name": "Cueva de la Rocío",
+   "kind": "meal",
+   "address": "Camino Sacromonte nº 70, C.P. 18010, Granada",
+   "url": "https://www.cuevalarocio.es/",
+   "checkedOn": "2026-10-27",
+   "lat": 37.18152,
+   "lng": -3.5853,
+   "osm": "node/2734356002",
+   "basis": "confirmed by hand: same street address"
   }
  ]
 }

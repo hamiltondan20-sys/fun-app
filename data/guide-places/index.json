@@ -1,35 +1,35 @@
 {
  "Amsterdam, Netherlands": {
   "slug": "amsterdam",
-  "places": 22
+  "places": 23
  },
  "Athens, Greece": {
   "slug": "athens",
-  "places": 15
+  "places": 17
  },
  "Bangkok, Thailand": {
   "slug": "bangkok",
-  "places": 16
+  "places": 19
  },
  "Barcelona, Spain": {
   "slug": "barcelona",
-  "places": 18
+  "places": 19
  },
  "Bath, United Kingdom": {
   "slug": "bath",
-  "places": 22
+  "places": 23
  },
  "Bergen, Norway": {
   "slug": "bergen",
-  "places": 27
+  "places": 29
  },
  "Bologna, Italy": {
   "slug": "bologna",
-  "places": 25
+  "places": 27
  },
  "Bordeaux, France": {
   "slug": "bordeaux",
-  "places": 22
+  "places": 26
  },
  "Bruges, Belgium": {
   "slug": "bruges",
@@ -37,31 +37,31 @@
  },
  "Brussels, Belgium": {
   "slug": "brussels",
-  "places": 17
+  "places": 18
  },
  "Budapest, Hungary": {
   "slug": "budapest",
-  "places": 23
+  "places": 25
  },
  "Chiang Mai, Thailand": {
   "slug": "chiang-mai",
-  "places": 9
+  "places": 11
  },
  "Cologne, Germany": {
   "slug": "cologne",
-  "places": 23
+  "places": 24
  },
  "Copenhagen, Denmark": {
   "slug": "copenhagen",
-  "places": 25
+  "places": 27
  },
  "Dublin, Ireland": {
   "slug": "dublin",
-  "places": 15
+  "places": 16
  },
  "Dubrovnik, Croatia": {
   "slug": "dubrovnik",
-  "places": 9
+  "places": 16
  },
  "Edinburgh, United Kingdom": {
   "slug": "edinburgh",
@@ -69,43 +69,43 @@
  },
  "Florence, Italy": {
   "slug": "florence",
-  "places": 23
+  "places": 24
  },
  "Geneva, Switzerland": {
   "slug": "geneva",
-  "places": 20
+  "places": 22
  },
  "Glasgow, United Kingdom": {
   "slug": "glasgow",
-  "places": 22
+  "places": 24
  },
  "Granada, Spain": {
   "slug": "granada",
-  "places": 25
+  "places": 26
  },
  "Hamburg, Germany": {
   "slug": "hamburg",
-  "places": 28
+  "places": 29
  },
  "Hiroshima, Japan": {
   "slug": "hiroshima",
-  "places": 10
+  "places": 12
  },
  "Istanbul, Turkey": {
   "slug": "istanbul",
-  "places": 15
+  "places": 18
  },
  "Krakow, Poland": {
   "slug": "krakow",
-  "places": 21
+  "places": 23
  },
  "Kuala Lumpur, Malaysia": {
   "slug": "kuala-lumpur",
-  "places": 17
+  "places": 18
  },
  "Kyoto, Japan": {
   "slug": "kyoto",
-  "places": 11
+  "places": 17
  },
  "Lisbon, Portugal": {
   "slug": "lisbon",
@@ -117,19 +117,19 @@
  },
  "Madrid, Spain": {
   "slug": "madrid",
-  "places": 20
+  "places": 22
  },
  "Malaga, Spain": {
   "slug": "malaga",
-  "places": 20
+  "places": 21
  },
  "Marseille, France": {
   "slug": "marseille",
-  "places": 21
+  "places": 22
  },
  "Milan, Italy": {
   "slug": "milan",
-  "places": 24
+  "places": 25
  },
  "Munich, Germany": {
   "slug": "munich",
@@ -137,19 +137,19 @@
  },
  "Naples, Italy": {
   "slug": "naples",
-  "places": 16
+  "places": 17
  },
  "New Orleans, United States": {
   "slug": "new-orleans",
-  "places": 30
+  "places": 32
  },
  "New York, United States": {
   "slug": "new-york",
-  "places": 23
+  "places": 30
  },
  "Nice, France": {
   "slug": "nice",
-  "places": 23
+  "places": 26
  },
  "Oslo, Norway": {
   "slug": "oslo",
@@ -161,51 +161,51 @@
  },
  "Portland, United States": {
   "slug": "portland",
-  "places": 13
+  "places": 15
  },
  "Prague, Czechia": {
   "slug": "prague",
-  "places": 26
+  "places": 27
  },
  "Reykjavik, Iceland": {
   "slug": "reykjavik",
-  "places": 24
+  "places": 28
  },
  "Rome, Italy": {
   "slug": "rome",
-  "places": 16
+  "places": 18
  },
  "Salzburg, Austria": {
   "slug": "salzburg",
-  "places": 23
+  "places": 28
  },
  "San Diego, United States": {
   "slug": "san-diego",
-  "places": 19
+  "places": 22
  },
  "San Francisco, United States": {
   "slug": "san-francisco",
-  "places": 22
+  "places": 24
  },
  "Santorini, Greece": {
   "slug": "santorini",
-  "places": 10
+  "places": 14
  },
  "Savannah, United States": {
   "slug": "savannah",
-  "places": 33
+  "places": 35
  },
  "Seattle, United States": {
   "slug": "seattle",
-  "places": 23
+  "places": 25
  },
  "Seoul, South Korea": {
   "slug": "seoul",
-  "places": 14
+  "places": 18
  },
  "Seville, Spain": {
   "slug": "seville",
-  "places": 23
+  "places": 25
  },
  "Stockholm, Sweden": {
   "slug": "stockholm",
@@ -217,27 +217,27 @@
  },
  "Taipei, Taiwan": {
   "slug": "taipei",
-  "places": 8
+  "places": 13
  },
  "Tallinn, Estonia": {
   "slug": "tallinn",
-  "places": 28
+  "places": 29
  },
  "Tokyo, Japan": {
   "slug": "tokyo",
-  "places": 9
+  "places": 12
  },
  "Valencia, Spain": {
   "slug": "valencia",
-  "places": 14
+  "places": 16
  },
  "Venice, Italy": {
   "slug": "venice",
-  "places": 17
+  "places": 18
  },
  "Verona, Italy": {
   "slug": "verona",
-  "places": 18
+  "places": 23
  },
  "Vienna, Austria": {
   "slug": "vienna",
@@ -245,14 +245,14 @@
  },
  "Warsaw, Poland": {
   "slug": "warsaw",
-  "places": 18
+  "places": 22
  },
  "Washington, D.C., United States": {
   "slug": "washington",
-  "places": 17
+  "places": 20
  },
  "Zurich, Switzerland": {
   "slug": "zurich",
-  "places": 25
+  "places": 28
  }
 }

@@ -16,6 +16,18 @@
    "basis": "name of a one-of-a-kind sight"
   },
   {
+   "id": "plc_guide_seoul_changdeokgung",
+   "name": "Changdeokgung",
+   "kind": "landmark",
+   "address": "[03072] 서울 종로구 율곡로 99번지",
+   "url": "https://royal.khs.go.kr/ROYAL/contents/menuInfo-cdg.do?grpCode=cdg",
+   "checkedOn": "2026-10-25",
+   "lat": 37.58239,
+   "lng": 126.9917,
+   "osm": "way/789965985",
+   "basis": "confirmed by hand: same street address"
+  },
+  {
    "id": "plc_guide_seoul_deoksugung",
    "name": "Deoksugung",
    "kind": "landmark",
@@ -50,6 +62,18 @@
    "lng": 126.98068,
    "osm": "way/421742876",
    "basis": "name and street address"
+  },
+  {
+   "id": "plc_guide_seoul_leeum-museum-of-art",
+   "name": "Leeum Museum of Art",
+   "kind": "museum",
+   "address": "04348 서울특별시 용산구 이태원로55길 60-16",
+   "url": "https://www.leeumhoam.org/leeum",
+   "checkedOn": "2026-10-25",
+   "lat": 37.53835,
+   "lng": 126.99899,
+   "osm": "way/350284406",
+   "basis": "confirmed by hand: same name, street and postcode"
   },
   {
    "id": "plc_guide_seoul_seoul-museum-of-art-seosomun",
@@ -122,6 +146,30 @@
    "lng": 127.08048,
    "osm": "way/202365904",
    "basis": "name and official website"
+  },
+  {
+   "id": "plc_guide_seoul_seoul-botanic-park",
+   "name": "Seoul Botanic Park",
+   "kind": "park",
+   "address": "(우) 07789 서울 강서구 마곡동로 161 서울식물원",
+   "url": "https://botanicpark.seoul.go.kr/",
+   "checkedOn": "2026-10-25",
+   "lat": 37.57107,
+   "lng": 126.83466,
+   "osm": "way/465318366",
+   "basis": "confirmed by hand: the sight under its local or full name, same postcode"
+  },
+  {
+   "id": "plc_guide_seoul_sea-life-coex-aquarium",
+   "name": "SEA LIFE COEX Aquarium",
+   "kind": "scenic",
+   "address": "서울특별시 강남구 영동대로 513 씨라이프 코엑스 아쿠아리움",
+   "url": "https://www.visitsealife.com/coex-seoul/",
+   "checkedOn": "2026-10-25",
+   "lat": 37.51318,
+   "lng": 127.05861,
+   "osm": "node/2676488130",
+   "basis": "confirmed by hand: the aquarium in COEX"
   },
   {
    "id": "plc_guide_seoul_starfield-library-starfield-coex-mall",

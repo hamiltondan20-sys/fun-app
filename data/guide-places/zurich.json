@@ -112,6 +112,42 @@
    "basis": "name and street address"
   },
   {
+   "id": "plc_guide_zurich_botanical-garden-university-of-zurich",
+   "name": "Botanical Garden University of Zurich",
+   "kind": "park",
+   "address": "Zollikerstr. 107, 8008 Zurich",
+   "url": "https://www.bg.uzh.ch/en.html",
+   "checkedOn": "2026-10-25",
+   "lat": 47.3585,
+   "lng": 8.56057,
+   "osm": "way/89060423",
+   "basis": "confirmed by hand: same official website"
+  },
+  {
+   "id": "plc_guide_zurich_zurichsee-schifffahrtsgesellschaft-zsg-l",
+   "name": "Zürichsee-Schifffahrtsgesellschaft (ZSG) lake boats",
+   "kind": "scenic",
+   "address": "Departure stop Zürich Bürkliplatz",
+   "url": "https://www.zsg.ch/en",
+   "checkedOn": "2026-10-25",
+   "lat": 47.36647,
+   "lng": 8.54135,
+   "osm": "way/1469764193",
+   "basis": "confirmed by hand: Bürkliplatz, the departure stop"
+  },
+  {
+   "id": "plc_guide_zurich_polybahn",
+   "name": "Polybahn",
+   "kind": "scenic",
+   "address": "",
+   "url": "https://www.polybahn.ch/",
+   "checkedOn": "2026-10-25",
+   "lat": 47.37652,
+   "lng": 8.54431,
+   "osm": "way/4643680",
+   "basis": "confirmed by hand: the lower end, by Central"
+  },
+  {
    "id": "plc_guide_zurich_markthalle-im-viadukt",
    "name": "Markthalle Im Viadukt",
    "kind": "market",

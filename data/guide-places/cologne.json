@@ -172,6 +172,18 @@
    "basis": "street address"
   },
   {
+   "id": "plc_guide_cologne_farina-fragrance-museum",
+   "name": "Farina Fragrance Museum",
+   "kind": "museum",
+   "address": "Farina House, Obenmarspforten 21, Cologne old town",
+   "url": "https://www.farina.org/",
+   "checkedOn": "2026-10-27",
+   "lat": 50.93774,
+   "lng": 6.95793,
+   "osm": "way/48359832",
+   "basis": "confirmed by hand: same street address and website"
+  },
+  {
    "id": "plc_guide_cologne_fruh-am-dom",
    "name": "Früh am Dom",
    "kind": "meal",

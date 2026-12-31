@@ -100,6 +100,18 @@
    "basis": "name and official website"
   },
   {
+   "id": "plc_guide_brussels_coudenberg-palace",
+   "name": "Coudenberg Palace",
+   "kind": "landmark",
+   "address": "Place des Palais 7, 1000 Brussels",
+   "url": "https://www.coudenberg.brussels/en",
+   "checkedOn": "2026-12-11",
+   "lat": 50.84289,
+   "lng": 4.35976,
+   "osm": "node/9026522738",
+   "basis": "confirmed by hand: the sight under its local or full name"
+  },
+  {
    "id": "plc_guide_brussels_house-of-european-history",
    "name": "House of European History",
    "kind": "museum",

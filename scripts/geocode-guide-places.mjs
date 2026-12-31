@@ -143,6 +143,8 @@ function addressQuery(address, city) {
   return fold(clean).includes(fold(city.split(",")[0])) ? clean : `${clean}, ${city}`;
 }
 
+const confirmed = JSON.parse(fs.readFileSync(path.join(root, "scripts/confirmed-places.json"), "utf8")).places;
+
 async function main() {
   const args = process.argv.slice(2);
   const cacheDir = args.find((arg) => arg.startsWith("--cache="))?.slice(8);
@@ -186,7 +188,16 @@ async function main() {
     const center = { lat: Number(cityHit.lat), lng: Number(cityHit.lon) };
     const places = [];
     const missed = [];
-    for (const item of research.confirmed.filter((entry) => sources[entry.name])) {
+    const listed = new Set(research.confirmed.map((entry) => entry.name));
+    // Some places were reviewed outside the research record; a confirmed location is enough to show them.
+    const extra = Object.entries(confirmed[city] || {}).filter(([name]) => !listed.has(name)).map(([name, { kind }]) => ({ name, kind }));
+    const placeId = (name, osm) => `plc_guide_${record.replace(/-\d{4}-\d{2}-\d{2}$/, "").replace(/-/g, "_")}_${slugOf(name) || osm}`;
+    for (const item of [...research.confirmed, ...extra].filter((entry) => sources[entry.name])) {
+      const known = confirmed[city]?.[item.name];
+      if (known) {
+        places.push({ id: placeId(item.name, known.osm.replace("/", "-")), name: item.name, kind: String(item.kind || known.kind).toLowerCase(), address: displayAddress(item.address || ""), url: sources[item.name].url, checkedOn: sources[item.name].checkedOn, lat: known.lat, lng: known.lng, osm: known.osm, basis: `confirmed by hand: ${known.why}` });
+        continue;
+      }
       if (TURNED_DOWN[city]?.[item.name]) { missed.push(item.name); continue; }
       const place = { ...item, kind: String(item.kind || "").toLowerCase(), address: item.address || "", url: sources[item.name].url };
       let basis = "";
@@ -208,7 +219,7 @@ async function main() {
       if (!hit) pick(await search(knownAs(place)[0], center));
       if (!hit) { missed.push(place.name); continue; }
       places.push({
-        id: `plc_guide_${record.replace(/-\d{4}-\d{2}-\d{2}$/, "").replace(/-/g, "_")}_${slugOf(place.name) || `${hit.osm_type}-${hit.osm_id}`}`,
+        id: placeId(place.name, `${hit.osm_type}-${hit.osm_id}`),
         name: place.name, kind: place.kind, address: displayAddress(place.address), url: place.url, checkedOn: sources[item.name].checkedOn,
         lat: Number(Number(hit.lat).toFixed(5)), lng: Number(Number(hit.lon).toFixed(5)), osm: `${hit.osm_type}/${hit.osm_id}`, basis
       });

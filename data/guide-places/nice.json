@@ -16,6 +16,18 @@
    "basis": "name and street address"
   },
   {
+   "id": "plc_guide_nice_musee-national-marc-chagall",
+   "name": "Musée national Marc Chagall",
+   "kind": "museum",
+   "address": "Avenue du Docteur Ménard, 06000 Nice",
+   "url": "https://musees-nationaux-alpesmaritimes.fr/chagall/informations-pratiques",
+   "checkedOn": "2026-10-27",
+   "lat": 43.70914,
+   "lng": 7.26953,
+   "osm": "way/140067117",
+   "basis": "confirmed by hand: same official website"
+  },
+  {
    "id": "plc_guide_nice_musee-massena",
    "name": "Musée Masséna",
    "kind": "museum",
@@ -98,6 +110,30 @@
    "lng": 7.27958,
    "osm": "node/1398474011",
    "basis": "name and street"
+  },
+  {
+   "id": "plc_guide_nice_parc-de-la-colline-du-chateau",
+   "name": "Parc de la Colline du Château",
+   "kind": "park",
+   "address": "Montée Monfort, 06300 Nice",
+   "url": "https://www.nice.fr/lieux/parc-de-la-colline-du-chateau/",
+   "checkedOn": "2026-10-27",
+   "lat": 43.69634,
+   "lng": 7.28063,
+   "osm": "way/19668745",
+   "basis": "confirmed by hand: the sight under its local or full name"
+  },
+  {
+   "id": "plc_guide_nice_promenade-du-paillon",
+   "name": "Promenade du Paillon",
+   "kind": "park",
+   "address": "avenue Félix Faure, 06000 Nice",
+   "url": "https://www.nice.fr/lieux/promenade-du-paillon/",
+   "checkedOn": "2026-10-27",
+   "lat": 43.69741,
+   "lng": 7.27179,
+   "osm": "way/19597958",
+   "basis": "confirmed by hand: the section by avenue Félix Faure"
   },
   {
    "id": "plc_guide_nice_jardin-du-monastere-de-cimiez",

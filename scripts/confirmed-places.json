@@ -1,0 +1,910 @@
+{
+ "about": "Map locations a person confirmed one by one, where the automatic lookup was too strict. Used by geocode-guide-places.mjs.",
+ "confirmedOn": "2026-12-31",
+ "places": {
+  "Amsterdam, Netherlands": {
+   "Van Gogh Museum": {
+    "osm": "relation/6577680",
+    "lat": 52.35837,
+    "lng": 4.88109,
+    "why": "same official website",
+    "kind": "museum"
+   }
+  },
+  "Athens, Greece": {
+   "EMST National Museum of Contemporary Art": {
+    "osm": "way/241550163",
+    "lat": 37.96302,
+    "lng": 23.72526,
+    "why": "same official website"
+   },
+   "Brettos": {
+    "osm": "node/9101420017",
+    "lat": 37.97171,
+    "lng": 23.73052,
+    "why": "same name and street"
+   }
+  },
+  "Bangkok, Thailand": {
+   "Mahanakhon SkyWalk": {
+    "osm": "node/6259620985",
+    "lat": 13.72315,
+    "lng": 100.52808,
+    "why": "the sight under its local or full name, at number 114"
+   },
+   "One Bangkok": {
+    "osm": "way/608350816",
+    "lat": 13.7271,
+    "lng": 100.54677,
+    "why": "same official website"
+   },
+   "MOCA Bangkok": {
+    "osm": "way/248978431",
+    "lat": 13.85192,
+    "lng": 100.56259,
+    "why": "same name and street"
+   }
+  },
+  "Barcelona, Spain": {
+   "Fundació Joan Miró": {
+    "osm": "relation/3347844",
+    "lat": 41.36864,
+    "lng": 2.16008,
+    "why": "same official website",
+    "kind": "museum"
+   }
+  },
+  "Bath, United Kingdom": {
+   "American Museum & Gardens": {
+    "osm": "way/80290576",
+    "lat": 51.37525,
+    "lng": -2.31125,
+    "why": "same official website"
+   }
+  },
+  "Bergen, Norway": {
+   "Fløibanen": {
+    "osm": "way/165297871",
+    "lat": 60.39641,
+    "lng": 5.32856,
+    "why": "the lower station, where trips start"
+   },
+   "Håkon's Hall": {
+    "osm": "way/26249100",
+    "lat": 60.39968,
+    "lng": 5.31743,
+    "why": "same official website"
+   }
+  },
+  "Bologna, Italy": {
+   "Palazzo Fava": {
+    "osm": "way/149031766",
+    "lat": 44.49633,
+    "lng": 11.34239,
+    "why": "same name and street"
+   },
+   "Galleria Modernissimo": {
+    "osm": "node/11295402984",
+    "lat": 44.49452,
+    "lng": 11.34395,
+    "why": "the Modernissimo under Piazza Re Enzo, same operator"
+   }
+  },
+  "Bordeaux, France": {
+   "Miroir d'eau": {
+    "osm": "way/53246398",
+    "lat": 44.84169,
+    "lng": -0.56908,
+    "why": "the sight under its local or full name, on Place de la Bourse"
+   },
+   "Bassins des Lumières": {
+    "osm": "node/13671347134",
+    "lat": 44.8708,
+    "lng": -0.56175,
+    "why": "same official website"
+   },
+   "Frac Nouvelle-Aquitaine MÉCA": {
+    "osm": "way/734415054",
+    "lat": 44.82852,
+    "lng": -0.55219,
+    "why": "the MÉCA building that houses the Frac"
+   },
+   "Jardin Public": {
+    "osm": "way/21025479",
+    "lat": 44.84885,
+    "lng": -0.57797,
+    "why": "the sight under its local or full name"
+   }
+  },
+  "Brussels, Belgium": {
+   "Coudenberg Palace": {
+    "osm": "node/9026522738",
+    "lat": 50.84289,
+    "lng": 4.35976,
+    "why": "the sight under its local or full name"
+   }
+  },
+  "Budapest, Hungary": {
+   "Budapest History Museum – Castle Museum": {
+    "osm": "node/735191228",
+    "lat": 47.49546,
+    "lng": 19.0405,
+    "why": "same street address and website"
+   },
+   "Museum of Ethnography": {
+    "osm": "relation/13957874",
+    "lat": 47.51225,
+    "lng": 19.08057,
+    "why": "same street address"
+   }
+  },
+  "Chiang Mai, Thailand": {
+   "MAIIAM Contemporary Art Museum": {
+    "osm": "way/98600701",
+    "lat": 18.75705,
+    "lng": 99.09364,
+    "why": "the sight under its local or full name, in San Kamphaeng"
+   },
+   "Royal Park Rajapruek": {
+    "osm": "way/186782433",
+    "lat": 18.75103,
+    "lng": 98.92291,
+    "why": "the sight under its local or full name, in Mae Hia"
+   }
+  },
+  "Cologne, Germany": {
+   "Farina Fragrance Museum": {
+    "osm": "way/48359832",
+    "lat": 50.93774,
+    "lng": 6.95793,
+    "why": "same street address and website"
+   }
+  },
+  "Copenhagen, Denmark": {
+   "Louisiana Museum of Modern Art": {
+    "osm": "way/436227052",
+    "lat": 55.96935,
+    "lng": 12.54316,
+    "why": "same official website"
+   },
+   "Copenhagen Zoo": {
+    "osm": "relation/6388844",
+    "lat": 55.67294,
+    "lng": 12.52097,
+    "why": "same official website"
+   }
+  },
+  "Dublin, Ireland": {
+   "Book of Kells Experience": {
+    "osm": "node/429638456",
+    "lat": 53.3439,
+    "lng": -6.25649,
+    "why": "same official website"
+   }
+  },
+  "Dubrovnik, Croatia": {
+   "Dubrovnik City Walls": {
+    "osm": "node/4783075460",
+    "lat": 42.64172,
+    "lng": 18.10729,
+    "why": "the walls' ticket entrance on Stradun, by the Pile Gate"
+   },
+   "Rector's Palace (Cultural History Museum)": {
+    "osm": "relation/5861269",
+    "lat": 42.64032,
+    "lng": 18.11073,
+    "why": "the sight under its local or full name"
+   },
+   "Lovrjenac Fortress": {
+    "osm": "way/165354386",
+    "lat": 42.6408,
+    "lng": 18.10423,
+    "why": "the sight under its local or full name"
+   },
+   "Lokrum Reserve": {
+    "osm": "way/6193666",
+    "lat": 42.62757,
+    "lng": 18.12066,
+    "why": "centre of the island; boats leave from the Old Port"
+   },
+   "Ethnographic Museum (Rupe Granary)": {
+    "osm": "node/2344407831",
+    "lat": 42.64034,
+    "lng": 18.10735,
+    "why": "the sight under its local or full name"
+   },
+   "Natural History Museum Dubrovnik": {
+    "osm": "node/3040735718",
+    "lat": 42.63966,
+    "lng": 18.10954,
+    "why": "the sight under its local or full name"
+   },
+   "Archaeological Museum (Revelin Fort)": {
+    "osm": "way/172461166",
+    "lat": 42.64232,
+    "lng": 18.11258,
+    "why": "Revelin Fort, where its exhibitions are shown"
+   }
+  },
+  "Florence, Italy": {
+   "Uffizi Gallery": {
+    "osm": "way/477279033",
+    "lat": 43.76831,
+    "lng": 11.2558,
+    "why": "same official website"
+   }
+  },
+  "Geneva, Switzerland": {
+   "CERN Science Gateway": {
+    "osm": "node/11745555850",
+    "lat": 46.23367,
+    "lng": 6.05664,
+    "why": "same street address"
+   },
+   "Plainpalais flea market": {
+    "osm": "way/792850727",
+    "lat": 46.19788,
+    "lng": 6.14062,
+    "why": "the square where the market is held"
+   }
+  },
+  "Glasgow, United Kingdom": {
+   "The Tall Ship Glenlee": {
+    "osm": "way/170350466",
+    "lat": 55.8646,
+    "lng": -4.30755,
+    "why": "same official website"
+   },
+   "St Mungo Museum of Religious Life and Art": {
+    "osm": "way/82117067",
+    "lat": 55.86245,
+    "lng": -4.23638,
+    "why": "same official website"
+   }
+  },
+  "Granada, Spain": {
+   "Cueva de la Rocío": {
+    "osm": "node/2734356002",
+    "lat": 37.18152,
+    "lng": -3.5853,
+    "why": "same street address"
+   }
+  },
+  "Hamburg, Germany": {
+   "Elbphilharmonie Plaza": {
+    "osm": "way/24981342",
+    "lat": 53.54129,
+    "lng": 9.98421,
+    "why": "the Elbphilharmonie building, which the Plaza is part of"
+   }
+  },
+  "Hiroshima, Japan": {
+   "Miyajima Ropeway": {
+    "osm": "way/1321585931",
+    "lat": 34.28856,
+    "lng": 132.3275,
+    "why": "the lower gondola section from Momijidani"
+   },
+   "Shukkeien": {
+    "osm": "way/69827593",
+    "lat": 34.40034,
+    "lng": 132.46745,
+    "why": "the sight under its local or full name, number 11"
+   }
+  },
+  "Istanbul, Turkey": {
+   "Galata Tower Museum": {
+    "osm": "way/23236783",
+    "lat": 41.02564,
+    "lng": 28.97421,
+    "why": "same official website"
+   },
+   "Galata Mevlevi Lodge Museum": {
+    "osm": "way/165718178",
+    "lat": 41.02801,
+    "lng": 28.97512,
+    "why": "same street and local name"
+   },
+   "Rahmi M. Koç Museum": {
+    "osm": "relation/4297527",
+    "lat": 41.04197,
+    "lng": 28.94857,
+    "why": "same official website"
+   }
+  },
+  "Krakow, Poland": {
+   "Wawel Royal Castle": {
+    "osm": "relation/2270819",
+    "lat": 50.05441,
+    "lng": 19.93602,
+    "why": "same official website"
+   },
+   "Manggha Museum": {
+    "osm": "way/233371578",
+    "lat": 50.05083,
+    "lng": 19.93165,
+    "why": "same street address"
+   }
+  },
+  "Kuala Lumpur, Malaysia": {
+   "KL Bird Park": {
+    "osm": "relation/21406759",
+    "lat": 3.14365,
+    "lng": 101.68893,
+    "why": "same street address"
+   }
+  },
+  "Kyoto, Japan": {
+   "Fushimi Inari Taisha": {
+    "osm": "way/96291583",
+    "lat": 34.96752,
+    "lng": 135.77971,
+    "why": "the sight under its local or full name, same postcode"
+   },
+   "Toji": {
+    "osm": "way/359896810",
+    "lat": 34.98063,
+    "lng": 135.74772,
+    "why": "the sight under its local or full name"
+   },
+   "Kitano Tenmangu": {
+    "osm": "way/432120699",
+    "lat": 35.03048,
+    "lng": 135.73492,
+    "why": "the sight under its local or full name"
+   },
+   "Kyoto Botanical Gardens": {
+    "osm": "way/98106475",
+    "lat": 35.04829,
+    "lng": 135.76298,
+    "why": "the sight under its local or full name"
+   },
+   "Kyoto City KYOCERA Museum of Art": {
+    "osm": "way/302283151",
+    "lat": 35.01288,
+    "lng": 135.78355,
+    "why": "the municipal art museum building under its earlier name"
+   },
+   "Ippodo Tea Kyoto Main Store": {
+    "osm": "node/2274779753",
+    "lat": 35.01446,
+    "lng": 135.76736,
+    "why": "same street address and website"
+   }
+  },
+  "Madrid, Spain": {
+   "Jardines de El Buen Retiro": {
+    "osm": "relation/13616929",
+    "lat": 40.41495,
+    "lng": -3.68328,
+    "why": "the sight under its local or full name"
+   },
+   "Real Jardín Botánico": {
+    "osm": "way/15244804",
+    "lat": 40.41149,
+    "lng": -3.69069,
+    "why": "same street address and website"
+   }
+  },
+  "Malaga, Spain": {
+   "Alcazaba": {
+    "osm": "way/436786724",
+    "lat": 36.72101,
+    "lng": -4.41592,
+    "why": "the sight under its local or full name"
+   }
+  },
+  "Marseille, France": {
+   "Cosquer Méditerranée": {
+    "osm": "node/9800972121",
+    "lat": 43.29726,
+    "lng": 5.36199,
+    "why": "same official website"
+   }
+  },
+  "Milan, Italy": {
+   "Castello Sforzesco": {
+    "osm": "relation/1918",
+    "lat": 45.4703,
+    "lng": 9.17809,
+    "why": "same official website",
+    "kind": "landmark"
+   }
+  },
+  "Naples, Italy": {
+   "Pompeii Archaeological Park": {
+    "osm": "node/2482979591",
+    "lat": 40.74848,
+    "lng": 14.48193,
+    "why": "the Porta Marina entrance and ticket office"
+   }
+  },
+  "New Orleans, United States": {
+   "The National WWII Museum": {
+    "osm": "relation/12598945",
+    "lat": 29.94214,
+    "lng": -90.07077,
+    "why": "same official website"
+   },
+   "The Historic New Orleans Collection": {
+    "osm": "relation/4610715",
+    "lat": 29.95669,
+    "lng": -90.06571,
+    "why": "same street address and website"
+   }
+  },
+  "New York, United States": {
+   "Top of the Rock": {
+    "osm": "node/5844051585",
+    "lat": 40.75903,
+    "lng": -73.9794,
+    "why": "the sight under its local or full name, at 30 Rockefeller Plaza",
+    "kind": "scenic"
+   },
+   "American Museum of Natural History": {
+    "osm": "way/388436810",
+    "lat": 40.7811,
+    "lng": -73.97424,
+    "why": "same official website",
+    "kind": "museum"
+   },
+   "The Metropolitan Museum of Art": {
+    "osm": "relation/3698894",
+    "lat": 40.77944,
+    "lng": -73.96338,
+    "why": "same official website",
+    "kind": "museum"
+   },
+   "Museum of Modern Art (MoMA)": {
+    "osm": "way/278346578",
+    "lat": 40.76161,
+    "lng": -73.9775,
+    "why": "same official website",
+    "kind": "museum"
+   },
+   "Solomon R. Guggenheim Museum": {
+    "osm": "way/170149134",
+    "lat": 40.78299,
+    "lng": -73.95892,
+    "why": "same official website",
+    "kind": "museum"
+   },
+   "Roosevelt Island Tram": {
+    "osm": "way/32946753",
+    "lat": 40.76121,
+    "lng": -73.96422,
+    "why": "the Manhattan station on East 60th Street"
+   },
+   "Staten Island Ferry": {
+    "osm": "way/38868195",
+    "lat": 40.70096,
+    "lng": -74.01306,
+    "why": "Whitehall Terminal, same address"
+   }
+  },
+  "Nice, France": {
+   "Parc de la Colline du Château": {
+    "osm": "way/19668745",
+    "lat": 43.69634,
+    "lng": 7.28063,
+    "why": "the sight under its local or full name"
+   },
+   "Promenade du Paillon": {
+    "osm": "way/19597958",
+    "lat": 43.69741,
+    "lng": 7.27179,
+    "why": "the section by avenue Félix Faure"
+   },
+   "Musée national Marc Chagall": {
+    "osm": "way/140067117",
+    "lat": 43.70914,
+    "lng": 7.26953,
+    "why": "same official website"
+   }
+  },
+  "Portland, United States": {
+   "World Forestry Center Discovery Museum": {
+    "osm": "way/99054932",
+    "lat": 45.51083,
+    "lng": -122.71831,
+    "why": "same street address"
+   },
+   "Portland Farmers Market (PSU)": {
+    "osm": "node/13358119193",
+    "lat": 45.51227,
+    "lng": -122.68485,
+    "why": "same official website"
+   }
+  },
+  "Prague, Czechia": {
+   "Jewish Museum in Prague": {
+    "osm": "node/296651277",
+    "lat": 50.0895,
+    "lng": 14.41819,
+    "why": "its Information and Reservation Centre, Maiselova 15"
+   }
+  },
+  "Reykjavik, Iceland": {
+   "Reykjavík Art Museum - Ásmundarsafn": {
+    "osm": "way/109660543",
+    "lat": 64.14156,
+    "lng": -21.88536,
+    "why": "same official website"
+   },
+   "FlyOver Iceland": {
+    "osm": "node/6996837085",
+    "lat": 64.15646,
+    "lng": -21.94832,
+    "why": "same official website"
+   },
+   "Kol": {
+    "osm": "node/5009883057",
+    "lat": 64.143,
+    "lng": -21.92863,
+    "why": "the sight under its local or full name, same street"
+   },
+   "Reykjavík Family Park and Zoo": {
+    "osm": "relation/10326148",
+    "lat": 64.13864,
+    "lng": -21.8715,
+    "why": "same official website"
+   }
+  },
+  "Rome, Italy": {
+   "Passeggiata del Pincio": {
+    "osm": "relation/14026944",
+    "lat": 41.91113,
+    "lng": 12.47955,
+    "why": "the Pincio gardens"
+   },
+   "Galleria Doria Pamphilj": {
+    "osm": "node/706793341",
+    "lat": 41.89782,
+    "lng": 12.48156,
+    "why": "same street address"
+   }
+  },
+  "Salzburg, Austria": {
+   "Mirabell Gardens": {
+    "osm": "way/23045464",
+    "lat": 47.80466,
+    "lng": 13.04164,
+    "why": "the sight under its local or full name"
+   },
+   "Mönchsberg Lift": {
+    "osm": "node/1120169855",
+    "lat": 47.80087,
+    "lng": 13.03876,
+    "why": "same official website"
+   },
+   "Salzburg Marionette Theatre": {
+    "osm": "node/4126184589",
+    "lat": 47.80317,
+    "lng": 13.0424,
+    "why": "same street address and website"
+   },
+   "Mozart Residence": {
+    "osm": "node/268243633",
+    "lat": 47.80265,
+    "lng": 13.04377,
+    "why": "same official website"
+   },
+   "Salzburg Zoo": {
+    "osm": "way/95800897",
+    "lat": 47.75609,
+    "lng": 13.06588,
+    "why": "same street address and website"
+   }
+  },
+  "San Diego, United States": {
+   "Cabrillo National Monument": {
+    "osm": "relation/6173923",
+    "lat": 32.67223,
+    "lng": -117.24094,
+    "why": "the sight under its local or full name"
+   },
+   "Birch Aquarium at Scripps": {
+    "osm": "way/39315120",
+    "lat": 32.8659,
+    "lng": -117.25063,
+    "why": "same street address"
+   },
+   "Fleet Science Center": {
+    "osm": "way/28824905",
+    "lat": 32.73071,
+    "lng": -117.14699,
+    "why": "the sight under its local or full name"
+   }
+  },
+  "San Francisco, United States": {
+   "Golden Gate Bridge": {
+    "osm": "relation/21407754",
+    "lat": 37.81829,
+    "lng": -122.47838,
+    "why": "the sight under its local or full name"
+   },
+   "Ferry Building Marketplace": {
+    "osm": "way/558731934",
+    "lat": 37.79555,
+    "lng": -122.39347,
+    "why": "same official website"
+   }
+  },
+  "Santorini, Greece": {
+   "Archaeological Site of Akrotiri": {
+    "osm": "way/299988161",
+    "lat": 36.35179,
+    "lng": 25.40349,
+    "why": "the sight under its local or full name"
+   },
+   "Santo Wines": {
+    "osm": "node/3065054972",
+    "lat": 36.38757,
+    "lng": 25.43651,
+    "why": "the sight under its local or full name, near Pyrgos"
+   },
+   "Koutsoyannopoulos Wine Museum": {
+    "osm": "node/4002146536",
+    "lat": 36.397,
+    "lng": 25.45986,
+    "why": "the sight under its local or full name"
+   },
+   "Estate Argyros": {
+    "osm": "node/4970330621",
+    "lat": 36.38361,
+    "lng": 25.46473,
+    "why": "the sight under its local or full name"
+   }
+  },
+  "Savannah, United States": {
+   "Bonaventure Cemetery": {
+    "osm": "way/491501116",
+    "lat": 32.04428,
+    "lng": -81.04682,
+    "why": "the sight under its local or full name"
+   },
+   "Ships of the Sea Maritime Museum": {
+    "osm": "way/130207477",
+    "lat": 32.08119,
+    "lng": -81.0973,
+    "why": "same street address and website"
+   }
+  },
+  "Seattle, United States": {
+   "Bill Speidel's Underground Tour": {
+    "osm": "node/825301150",
+    "lat": 47.60235,
+    "lng": -122.33372,
+    "why": "same street address and website"
+   },
+   "The Museum of Flight": {
+    "osm": "relation/6445053",
+    "lat": 47.51823,
+    "lng": -122.29611,
+    "why": "same official website"
+   }
+  },
+  "Seoul, South Korea": {
+   "Changdeokgung": {
+    "osm": "way/789965985",
+    "lat": 37.58239,
+    "lng": 126.9917,
+    "why": "same street address"
+   },
+   "Leeum Museum of Art": {
+    "osm": "way/350284406",
+    "lat": 37.53835,
+    "lng": 126.99899,
+    "why": "same name, street and postcode"
+   },
+   "SEA LIFE COEX Aquarium": {
+    "osm": "node/2676488130",
+    "lat": 37.51318,
+    "lng": 127.05861,
+    "why": "the aquarium in COEX"
+   },
+   "Seoul Botanic Park": {
+    "osm": "way/465318366",
+    "lat": 37.57107,
+    "lng": 126.83466,
+    "why": "the sight under its local or full name, same postcode"
+   }
+  },
+  "Seville, Spain": {
+   "Basílica de la Macarena": {
+    "osm": "way/40660624",
+    "lat": 37.40245,
+    "lng": -5.98943,
+    "why": "the sight under its local or full name"
+   },
+   "Palacio de la Condesa de Lebrija": {
+    "osm": "node/7265892390",
+    "lat": 37.38995,
+    "lng": -5.99327,
+    "why": "same street address and website"
+   }
+  },
+  "Taipei, Taiwan": {
+   "Maokong Gondola": {
+    "osm": "node/281229842",
+    "lat": 24.99596,
+    "lng": 121.57629,
+    "why": "the Taipei Zoo station, No. 8"
+   },
+   "MoCA Taipei": {
+    "osm": "way/217690234",
+    "lat": 25.05078,
+    "lng": 121.51896,
+    "why": "same street address and website"
+   },
+   "Songshan Cultural and Creative Park": {
+    "osm": "way/229061328",
+    "lat": 25.0437,
+    "lng": 121.5608,
+    "why": "same street address and website"
+   },
+   "Taipei Zoo": {
+    "osm": "way/135913533",
+    "lat": 24.99535,
+    "lng": 121.58615,
+    "why": "same street address"
+   },
+   "Taipei Children's Amusement Park": {
+    "osm": "way/296123001",
+    "lat": 25.09742,
+    "lng": 121.51497,
+    "why": "same street address and website"
+   }
+  },
+  "Tallinn, Estonia": {
+   "Fat Margaret": {
+    "osm": "relation/3502080",
+    "lat": 59.44255,
+    "lng": 24.74956,
+    "why": "same street address"
+   }
+  },
+  "Tokyo, Japan": {
+   "SHIBUYA SKY": {
+    "osm": "node/6952876785",
+    "lat": 35.65829,
+    "lng": 139.70226,
+    "why": "same official website",
+    "kind": "scenic"
+   },
+   "teamLab Planets TOKYO": {
+    "osm": "node/6291685287",
+    "lat": 35.64938,
+    "lng": 139.78973,
+    "why": "the sight under its local or full name",
+    "kind": "museum"
+   },
+   "Shinjuku Gyoen National Garden": {
+    "osm": "way/15772074",
+    "lat": 35.68507,
+    "lng": 139.70955,
+    "why": "the sight under its local or full name, same postcode"
+   }
+  },
+  "Valencia, Spain": {
+   "La Lonja de la Seda": {
+    "osm": "way/23377876",
+    "lat": 39.47443,
+    "lng": -0.37826,
+    "why": "the sight under its local or full name"
+   },
+   "Museo Nacional de Cerámica González Martí": {
+    "osm": "node/5126811958",
+    "lat": 39.47252,
+    "lng": -0.37467,
+    "why": "same street address"
+   }
+  },
+  "Venice, Italy": {
+   "Torre dell'Orologio": {
+    "osm": "way/410344943",
+    "lat": 45.43474,
+    "lng": 12.33895,
+    "why": "the clock tower by St Mark's"
+   }
+  },
+  "Verona, Italy": {
+   "Complesso della Cattedrale (Duomo)": {
+    "osm": "way/1193534140",
+    "lat": 45.44723,
+    "lng": 10.99707,
+    "why": "the cathedral itself"
+   },
+   "Basilica di Santa Anastasia": {
+    "osm": "way/1193522172",
+    "lat": 45.44536,
+    "lng": 11.00025,
+    "why": "same official website"
+   },
+   "Palazzo Maffei Casa Museo": {
+    "osm": "relation/1868935",
+    "lat": 45.44378,
+    "lng": 10.99663,
+    "why": "same official website"
+   },
+   "Museo Miniscalchi-Erizzo": {
+    "osm": "way/138832186",
+    "lat": 45.44519,
+    "lng": 10.99572,
+    "why": "same name and street"
+   },
+   "Chiesa di San Fermo": {
+    "osm": "way/358970376",
+    "lat": 45.43919,
+    "lng": 11.00001,
+    "why": "the sight under its local or full name, in the centre"
+   }
+  },
+  "Warsaw, Poland": {
+   "Royal Castle in Warsaw": {
+    "osm": "relation/64436",
+    "lat": 52.2479,
+    "lng": 21.01528,
+    "why": "same street address"
+   },
+   "Museum of Warsaw": {
+    "osm": "node/338509179",
+    "lat": 52.24997,
+    "lng": 21.01139,
+    "why": "same street address and website"
+   },
+   "Palace of Culture and Science Viewing Terrace": {
+    "osm": "node/2403816317",
+    "lat": 52.23182,
+    "lng": 21.00626,
+    "why": "same official website"
+   },
+   "Royal Łazienki Museum": {
+    "osm": "relation/19860651",
+    "lat": 52.21262,
+    "lng": 21.03395,
+    "why": "same official website; the museum's buildings stand in this park"
+   }
+  },
+  "Washington, D.C., United States": {
+   "Library of Congress (Thomas Jefferson Building)": {
+    "osm": "relation/1029374",
+    "lat": 38.88867,
+    "lng": -77.00464,
+    "why": "same street address and website"
+   },
+   "The Wharf": {
+    "osm": "way/938212250",
+    "lat": 38.87869,
+    "lng": -77.02376,
+    "why": "same official website"
+   },
+   "Smithsonian's National Zoo": {
+    "osm": "relation/10511120",
+    "lat": 38.92859,
+    "lng": -77.04854,
+    "why": "same street address and website"
+   }
+  },
+  "Zurich, Switzerland": {
+   "Zürichsee-Schifffahrtsgesellschaft (ZSG) lake boats": {
+    "osm": "way/1469764193",
+    "lat": 47.36647,
+    "lng": 8.54135,
+    "why": "Bürkliplatz, the departure stop"
+   },
+   "Polybahn": {
+    "osm": "way/4643680",
+    "lat": 47.37652,
+    "lng": 8.54431,
+    "why": "the lower end, by Central"
+   },
+   "Botanical Garden University of Zurich": {
+    "osm": "way/89060423",
+    "lat": 47.3585,
+    "lng": 8.56057,
+    "why": "same official website"
+   }
+  }
+ }
+}

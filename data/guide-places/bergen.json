@@ -16,6 +16,18 @@
    "basis": "name and official website"
   },
   {
+   "id": "plc_guide_bergen_hakons-hall",
+   "name": "Håkon's Hall",
+   "kind": "landmark",
+   "address": "",
+   "url": "https://bymuseet.no/en/museum/hakonshallen/",
+   "checkedOn": "2026-12-05",
+   "lat": 60.39968,
+   "lng": 5.31743,
+   "osm": "way/26249100",
+   "basis": "confirmed by hand: same official website"
+  },
+  {
    "id": "plc_guide_bergen_hanseatic-museum-and-schotstuene",
    "name": "Hanseatic Museum and Schøtstuene",
    "kind": "museum",
@@ -26,6 +38,18 @@
    "lng": 5.32364,
    "osm": "node/6137059825",
    "basis": "street address"
+  },
+  {
+   "id": "plc_guide_bergen_floibanen",
+   "name": "Fløibanen",
+   "kind": "scenic",
+   "address": "",
+   "url": "https://www.floyen.no/en/about-us/how-to-find-us",
+   "checkedOn": "2026-12-05",
+   "lat": 60.39641,
+   "lng": 5.32856,
+   "osm": "way/165297871",
+   "basis": "confirmed by hand: the lower station, where trips start"
   },
   {
    "id": "plc_guide_bergen_floirestauranten",

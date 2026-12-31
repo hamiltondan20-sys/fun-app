@@ -40,6 +40,18 @@
    "basis": "name and official website"
   },
   {
+   "id": "plc_guide_istanbul_galata-tower-museum",
+   "name": "Galata Tower Museum",
+   "kind": "landmark",
+   "address": "Bereketzade, Galata Kulesi, 34421 Beyoğlu/İstanbul",
+   "url": "https://muze.gov.tr/muze-detay?SectionId=GLT04&DistId=MRK",
+   "checkedOn": "2026-10-21",
+   "lat": 41.02564,
+   "lng": 28.97421,
+   "osm": "way/23236783",
+   "basis": "confirmed by hand: same official website"
+  },
+  {
    "id": "plc_guide_istanbul_hagia-sophia-history-and-experience-muse",
    "name": "Hagia Sophia History and Experience Museum",
    "kind": "museum",
@@ -148,6 +160,18 @@
    "basis": "name and official website"
   },
   {
+   "id": "plc_guide_istanbul_rahmi-m-koc-museum",
+   "name": "Rahmi M. Koç Museum",
+   "kind": "museum",
+   "address": "Rahmi M. Koç Cad. No: 3 Hasköy 34445 İstanbul, Türkiye",
+   "url": "https://www.rmk-museum.org.tr/istanbul",
+   "checkedOn": "2026-10-21",
+   "lat": 41.04197,
+   "lng": 28.94857,
+   "osm": "relation/4297527",
+   "basis": "confirmed by hand: same official website"
+  },
+  {
    "id": "plc_guide_istanbul_beylerbeyi-palace",
    "name": "Beylerbeyi Palace",
    "kind": "museum",
@@ -158,6 +182,18 @@
    "lng": 29.04004,
    "osm": "way/61736367",
    "basis": "name and official website"
+  },
+  {
+   "id": "plc_guide_istanbul_galata-mevlevi-lodge-museum",
+   "name": "Galata Mevlevi Lodge Museum",
+   "kind": "museum",
+   "address": "Galip Dede Cad. No:15, Tünel, 34220",
+   "url": "https://muze.gov.tr/muze-detay?SectionId=GLT01&DistId=MRK",
+   "checkedOn": "2026-10-21",
+   "lat": 41.02801,
+   "lng": 28.97512,
+   "osm": "way/165718178",
+   "basis": "confirmed by hand: same street and local name"
   },
   {
    "id": "plc_guide_istanbul_museum-of-innocence",

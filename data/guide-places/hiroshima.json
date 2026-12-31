@@ -52,6 +52,18 @@
    "basis": "name and official website"
   },
   {
+   "id": "plc_guide_hiroshima_miyajima-ropeway",
+   "name": "Miyajima Ropeway",
+   "kind": "scenic",
+   "address": "Miyajima Ropeway Momijidani Park, Miyajima-cho, Hatsukaichi-shi, Hiroshima-ken 739-0522",
+   "url": "https://miyajima-ropeway.info/en/",
+   "checkedOn": "2026-10-28",
+   "lat": 34.28856,
+   "lng": 132.3275,
+   "osm": "way/1321585931",
+   "basis": "confirmed by hand: the lower gondola section from Momijidani"
+  },
+  {
    "id": "plc_guide_hiroshima_orizuru-tower",
    "name": "Orizuru Tower",
    "kind": "scenic",
@@ -62,6 +74,18 @@
    "lng": 132.45469,
    "osm": "way/105823445",
    "basis": "name and official website"
+  },
+  {
+   "id": "plc_guide_hiroshima_shukkeien",
+   "name": "Shukkeien",
+   "kind": "park",
+   "address": "〒730-0014 広島市中区上幟町2-11",
+   "url": "https://shukkeien.jp/",
+   "checkedOn": "2026-10-28",
+   "lat": 34.40034,
+   "lng": 132.46745,
+   "osm": "way/69827593",
+   "basis": "confirmed by hand: the sight under its local or full name, number 11"
   },
   {
    "id": "plc_guide_hiroshima_hiroshima-museum-of-art",

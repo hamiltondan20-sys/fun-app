@@ -4,6 +4,18 @@
  "attribution": "© OpenStreetMap contributors, ODbL 1.0",
  "places": [
   {
+   "id": "plc_guide_santorini_archaeological-site-of-akrotiri",
+   "name": "Archaeological Site of Akrotiri",
+   "kind": "landmark",
+   "address": "",
+   "url": "https://cyclades.culture.gov.gr/en/location/the-archaeological-site-of-akrotiri-of-thera/",
+   "checkedOn": "2026-12-10",
+   "lat": 36.35179,
+   "lng": 25.40349,
+   "osm": "way/299988161",
+   "basis": "confirmed by hand: the sight under its local or full name"
+  },
+  {
    "id": "plc_guide_santorini_museum-of-prehistoric-thera",
    "name": "Museum of Prehistoric Thera",
    "kind": "museum",
@@ -38,6 +50,42 @@
    "lng": 25.42898,
    "osm": "way/627462333",
    "basis": "name and official website"
+  },
+  {
+   "id": "plc_guide_santorini_santo-wines",
+   "name": "Santo Wines",
+   "kind": "bar",
+   "address": "Pyrgos Santorini, ZIP 84701",
+   "url": "https://www.santowines.gr/",
+   "checkedOn": "2026-12-10",
+   "lat": 36.38757,
+   "lng": 25.43651,
+   "osm": "node/3065054972",
+   "basis": "confirmed by hand: the sight under its local or full name, near Pyrgos"
+  },
+  {
+   "id": "plc_guide_santorini_estate-argyros",
+   "name": "Estate Argyros",
+   "kind": "bar",
+   "address": "Episkopi Gonia, Thira 847 00 Santorini",
+   "url": "https://estateargyros.com/faq/",
+   "checkedOn": "2026-12-10",
+   "lat": 36.38361,
+   "lng": 25.46473,
+   "osm": "node/4970330621",
+   "basis": "confirmed by hand: the sight under its local or full name"
+  },
+  {
+   "id": "plc_guide_santorini_koutsoyannopoulos-wine-museum",
+   "name": "Koutsoyannopoulos Wine Museum",
+   "kind": "museum",
+   "address": "Vothonas Santorini, Greece, 84700",
+   "url": "https://kwm.gr/book-your-wine-experience/wine-museum",
+   "checkedOn": "2026-12-10",
+   "lat": 36.397,
+   "lng": 25.45986,
+   "osm": "node/4002146536",
+   "basis": "confirmed by hand: the sight under its local or full name"
   },
   {
    "id": "plc_guide_santorini_hatzidakis-winery",

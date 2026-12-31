@@ -40,6 +40,30 @@
    "basis": "name and official website"
   },
   {
+   "id": "plc_guide_valencia_museo-nacional-de-ceramica-gonzalez-mart",
+   "name": "Museo Nacional de Cerámica González Martí",
+   "kind": "museum",
+   "address": "c/ Poeta Querol, 2, 46002 Valencia",
+   "url": "https://www.cultura.gob.es/mnceramica/home.html",
+   "checkedOn": "2026-12-11",
+   "lat": 39.47252,
+   "lng": -0.37467,
+   "osm": "node/5126811958",
+   "basis": "confirmed by hand: same street address"
+  },
+  {
+   "id": "plc_guide_valencia_la-lonja-de-la-seda",
+   "name": "La Lonja de la Seda",
+   "kind": "landmark",
+   "address": "Pza del Mercado s/n, Valencia",
+   "url": "https://www.valencia.es/cas/cultura/museos-y-monumentos/-/content/lonja",
+   "checkedOn": "2026-12-11",
+   "lat": 39.47443,
+   "lng": -0.37826,
+   "osm": "way/23377876",
+   "basis": "confirmed by hand: the sight under its local or full name"
+  },
+  {
    "id": "plc_guide_valencia_torres-de-serranos",
    "name": "Torres de Serranos",
    "kind": "landmark",

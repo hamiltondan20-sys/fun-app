@@ -40,6 +40,18 @@
    "basis": "name and official website"
   },
   {
+   "id": "plc_guide_taipei_moca-taipei",
+   "name": "MoCA Taipei",
+   "kind": "museum",
+   "address": "NO.39 Chang-An West Road Taipei, Taiwan 103",
+   "url": "https://www.mocataipei.org.tw/en",
+   "checkedOn": "2026-12-06",
+   "lat": 25.05078,
+   "lng": 121.51896,
+   "osm": "way/217690234",
+   "basis": "confirmed by hand: same street address and website"
+  },
+  {
    "id": "plc_guide_taipei_huashan-1914-creative-park",
    "name": "Huashan 1914 Creative Park",
    "kind": "landmark",
@@ -64,6 +76,30 @@
    "basis": "name and official website"
   },
   {
+   "id": "plc_guide_taipei_taipei-zoo",
+   "name": "Taipei Zoo",
+   "kind": "park",
+   "address": "No. 30, Sec.2, Xinguang Rd., Wenshan Dist., Taipei City 116016, Taiwan, R.O.C",
+   "url": "https://english.zoo.gov.taipei/cp.aspx?n=4AC205302039EC51",
+   "checkedOn": "2026-12-06",
+   "lat": 24.99535,
+   "lng": 121.58615,
+   "osm": "way/135913533",
+   "basis": "confirmed by hand: same street address"
+  },
+  {
+   "id": "plc_guide_taipei_maokong-gondola",
+   "name": "Maokong Gondola",
+   "kind": "scenic",
+   "address": "Taipei Zoo Station: No.8, Sec. 2, Xinguang Rd., Wenshan Dist., Taipei City 116, Taiwan (R.O.C.)",
+   "url": "https://english.gondola.taipei/cp.aspx?n=0FC5FEA256DB1B77",
+   "checkedOn": "2026-12-06",
+   "lat": 24.99596,
+   "lng": 121.57629,
+   "osm": "node/281229842",
+   "basis": "confirmed by hand: the Taipei Zoo station, No. 8"
+  },
+  {
    "id": "plc_guide_taipei_taipei-astronomical-museum",
    "name": "Taipei Astronomical Museum",
    "kind": "museum",
@@ -74,6 +110,30 @@
    "lng": 121.51852,
    "osm": "way/315852781",
    "basis": "name of a one-of-a-kind sight"
+  },
+  {
+   "id": "plc_guide_taipei_songshan-cultural-and-creative-park",
+   "name": "Songshan Cultural and Creative Park",
+   "kind": "landmark",
+   "address": "110055 台北市信義區光復南路133號",
+   "url": "https://www.songshanculturalpark.org/en",
+   "checkedOn": "2026-12-06",
+   "lat": 25.0437,
+   "lng": 121.5608,
+   "osm": "way/229061328",
+   "basis": "confirmed by hand: same street address and website"
+  },
+  {
+   "id": "plc_guide_taipei_taipei-childrens-amusement-park",
+   "name": "Taipei Children's Amusement Park",
+   "kind": "park",
+   "address": "111063 臺北市士林區承德路5段55號",
+   "url": "https://www.tcap.taipei/",
+   "checkedOn": "2026-12-06",
+   "lat": 25.09742,
+   "lng": 121.51497,
+   "osm": "way/296123001",
+   "basis": "confirmed by hand: same street address and website"
   },
   {
    "id": "plc_guide_taipei_tairroir",

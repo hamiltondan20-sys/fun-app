@@ -52,6 +52,18 @@
    "basis": "name and street"
   },
   {
+   "id": "plc_guide_seville_palacio-de-la-condesa-de-lebrija",
+   "name": "Palacio de la Condesa de Lebrija",
+   "kind": "museum",
+   "address": "Calle Cuna nº8 - 41004 Sevilla (España)",
+   "url": "https://www.palaciodelebrija.com/",
+   "checkedOn": "2026-10-25",
+   "lat": 37.38995,
+   "lng": -5.99327,
+   "osm": "node/7265892390",
+   "basis": "confirmed by hand: same street address and website"
+  },
+  {
    "id": "plc_guide_seville_acuario-de-sevilla",
    "name": "Acuario de Sevilla",
    "kind": "museum",
@@ -98,6 +110,18 @@
    "lng": -5.99113,
    "osm": "node/2478249154",
    "basis": "name and street"
+  },
+  {
+   "id": "plc_guide_seville_basilica-de-la-macarena",
+   "name": "Basílica de la Macarena",
+   "kind": "landmark",
+   "address": "Plaza de la Esperanza Macarena, 2 - 41002 Sevilla",
+   "url": "https://www.hermandaddelamacarena.es/",
+   "checkedOn": "2026-10-25",
+   "lat": 37.40245,
+   "lng": -5.98943,
+   "osm": "way/40660624",
+   "basis": "confirmed by hand: the sight under its local or full name"
   },
   {
    "id": "plc_guide_seville_mercado-de-triana",

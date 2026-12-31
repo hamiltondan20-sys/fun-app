@@ -4,6 +4,18 @@
  "attribution": "© OpenStreetMap contributors, ODbL 1.0",
  "places": [
   {
+   "id": "plc_guide_florence_uffizi-gallery",
+   "name": "Uffizi Gallery",
+   "kind": "museum",
+   "address": "Piazzale degli Uffizi 6, 50122 Florence, Italy",
+   "url": "https://www.uffizi.it/en/the-uffizi",
+   "checkedOn": "2026-10-21",
+   "lat": 43.76831,
+   "lng": 11.2558,
+   "osm": "way/477279033",
+   "basis": "confirmed by hand: same official website"
+  },
+  {
    "id": "plc_guide_florence_palazzo-pitti",
    "name": "Palazzo Pitti",
    "kind": "museum",

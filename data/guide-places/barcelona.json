@@ -218,6 +218,18 @@
    "lng": 2.18321,
    "osm": "node/12729552674",
    "basis": "name and street address"
+  },
+  {
+   "id": "plc_guide_barcelona_fundacio-joan-miro",
+   "name": "Fundació Joan Miró",
+   "kind": "museum",
+   "address": "",
+   "url": "https://www.fmirobcn.org/en/visit-us/plan-your-visit/",
+   "checkedOn": "2026-10-21",
+   "lat": 41.36864,
+   "lng": 2.16008,
+   "osm": "relation/3347844",
+   "basis": "confirmed by hand: same official website"
   }
  ]
 }

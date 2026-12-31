@@ -266,6 +266,18 @@
    "lng": 4.89317,
    "osm": "node/1923769063",
    "basis": "name and street address"
+  },
+  {
+   "id": "plc_guide_amsterdam_van-gogh-museum",
+   "name": "Van Gogh Museum",
+   "kind": "museum",
+   "address": "",
+   "url": "https://www.vangoghmuseum.nl/en/visit/address-and-opening-hours",
+   "checkedOn": "2026-10-21",
+   "lat": 52.35837,
+   "lng": 4.88109,
+   "osm": "relation/6577680",
+   "basis": "confirmed by hand: same official website"
   }
  ]
 }

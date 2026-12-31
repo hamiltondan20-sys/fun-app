@@ -4,6 +4,18 @@
  "attribution": "© OpenStreetMap contributors, ODbL 1.0",
  "places": [
   {
+   "id": "plc_guide_kyoto_fushimi-inari-taisha",
+   "name": "Fushimi Inari Taisha",
+   "kind": "landmark",
+   "address": "68 Fukakusa Yabunouchi-cho, Fushimi-ku, Kyoto City 612-0882",
+   "url": "https://inari.jp/",
+   "checkedOn": "2026-10-25",
+   "lat": 34.96752,
+   "lng": 135.77971,
+   "osm": "way/96291583",
+   "basis": "confirmed by hand: the sight under its local or full name, same postcode"
+  },
+  {
    "id": "plc_guide_kyoto_kiyomizu-dera",
    "name": "Kiyomizu-dera",
    "kind": "landmark",
@@ -64,6 +76,18 @@
    "basis": "name and official website"
   },
   {
+   "id": "plc_guide_kyoto_ippodo-tea-kyoto-main-store",
+   "name": "Ippodo Tea Kyoto Main Store",
+   "kind": "cafe",
+   "address": "52 Tokiwagi-cho, Nakagyo-ku, Kyoto-shi, Kyoto 604-0915",
+   "url": "https://global.ippodo-tea.co.jp/pages/store-kyoto?view=store-detail",
+   "checkedOn": "2026-10-25",
+   "lat": 35.01446,
+   "lng": 135.76736,
+   "osm": "node/2274779753",
+   "basis": "confirmed by hand: same street address and website"
+  },
+  {
    "id": "plc_guide_kyoto_ginkaku-ji",
    "name": "Ginkaku-ji",
    "kind": "landmark",
@@ -88,6 +112,18 @@
    "basis": "name and official website"
   },
   {
+   "id": "plc_guide_kyoto_toji",
+   "name": "Toji",
+   "kind": "landmark",
+   "address": "〒601-8473 京都市南区九条町1番地",
+   "url": "https://toji.or.jp/",
+   "checkedOn": "2026-10-25",
+   "lat": 34.98063,
+   "lng": 135.74772,
+   "osm": "way/359896810",
+   "basis": "confirmed by hand: the sight under its local or full name"
+  },
+  {
    "id": "plc_guide_kyoto_yasaka-shrine",
    "name": "Yasaka Shrine",
    "kind": "landmark",
@@ -98,6 +134,30 @@
    "lng": 135.77826,
    "osm": "way/328903218",
    "basis": "name and official website"
+  },
+  {
+   "id": "plc_guide_kyoto_kitano-tenmangu",
+   "name": "Kitano Tenmangu",
+   "kind": "landmark",
+   "address": "〒602-8386 京都市上京区馬喰町 北野天満宮社務所",
+   "url": "https://www.kitanotenmangu.or.jp/",
+   "checkedOn": "2026-10-25",
+   "lat": 35.03048,
+   "lng": 135.73492,
+   "osm": "way/432120699",
+   "basis": "confirmed by hand: the sight under its local or full name"
+  },
+  {
+   "id": "plc_guide_kyoto_kyoto-city-kyocera-museum-of-art",
+   "name": "Kyoto City KYOCERA Museum of Art",
+   "kind": "museum",
+   "address": "124 Okazaki Enshoji-cho, Sakyo-ku, Kyoto, 606-8344, Japan",
+   "url": "https://kyotocity-kyocera.museum/en/exhibition",
+   "checkedOn": "2026-10-25",
+   "lat": 35.01288,
+   "lng": 135.78355,
+   "osm": "way/302283151",
+   "basis": "confirmed by hand: the municipal art museum building under its earlier name"
   },
   {
    "id": "plc_guide_kyoto_national-museum-of-modern-art-kyoto",
@@ -122,6 +182,18 @@
    "lng": 135.75933,
    "osm": "node/1494857741",
    "basis": "name of a one-of-a-kind sight"
+  },
+  {
+   "id": "plc_guide_kyoto_kyoto-botanical-gardens",
+   "name": "Kyoto Botanical Gardens",
+   "kind": "park",
+   "address": "京都市左京区下鴨半木町",
+   "url": "https://www.pref.kyoto.jp/plant/",
+   "checkedOn": "2026-10-25",
+   "lat": 35.04829,
+   "lng": 135.76298,
+   "osm": "way/98106475",
+   "basis": "confirmed by hand: the sight under its local or full name"
   },
   {
    "id": "plc_guide_kyoto_nanzenji-junsei",

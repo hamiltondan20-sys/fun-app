@@ -16,6 +16,18 @@
    "basis": "name and official website"
   },
   {
+   "id": "plc_guide_san_francisco_ferry-building-marketplace",
+   "name": "Ferry Building Marketplace",
+   "kind": "market",
+   "address": "One Ferry Building",
+   "url": "https://www.ferrybuildingmarketplace.com/visit",
+   "checkedOn": "2026-10-25",
+   "lat": 37.79555,
+   "lng": -122.39347,
+   "osm": "way/558731934",
+   "basis": "confirmed by hand: same official website"
+  },
+  {
    "id": "plc_guide_san_francisco_california-academy-of-sciences",
    "name": "California Academy of Sciences",
    "kind": "museum",
@@ -38,6 +50,18 @@
    "lng": -122.40074,
    "osm": "way/41692824",
    "basis": "name and official website"
+  },
+  {
+   "id": "plc_guide_san_francisco_golden-gate-bridge",
+   "name": "Golden Gate Bridge",
+   "kind": "landmark",
+   "address": "",
+   "url": "https://www.goldengate.org/bridge/visiting-the-bridge/bikes-pedestrians/",
+   "checkedOn": "2026-10-25",
+   "lat": 37.81829,
+   "lng": -122.47838,
+   "osm": "relation/21407754",
+   "basis": "confirmed by hand: the sight under its local or full name"
   },
   {
    "id": "plc_guide_san_francisco_golden-gate-park",

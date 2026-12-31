@@ -4,6 +4,18 @@
  "attribution": "© OpenStreetMap contributors, ODbL 1.0",
  "places": [
   {
+   "id": "plc_guide_naples_pompeii-archaeological-park",
+   "name": "Pompeii Archaeological Park",
+   "kind": "landmark",
+   "address": "Entrances and ticket points: Piazza Esedra, Piazza Anfiteatro, Porta Marina (Pompei)",
+   "url": "https://pompeiisites.org/en/visiting-info/timetables-and-tickets/",
+   "checkedOn": "2026-10-25",
+   "lat": 40.74848,
+   "lng": 14.48193,
+   "osm": "node/2482979591",
+   "basis": "confirmed by hand: the Porta Marina entrance and ticket office"
+  },
+  {
    "id": "plc_guide_naples_napoli-sotterranea",
    "name": "Napoli Sotterranea",
    "kind": "landmark",

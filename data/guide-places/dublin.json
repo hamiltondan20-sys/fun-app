@@ -4,6 +4,18 @@
  "attribution": "© OpenStreetMap contributors, ODbL 1.0",
  "places": [
   {
+   "id": "plc_guide_dublin_book-of-kells-experience",
+   "name": "Book of Kells Experience",
+   "kind": "museum",
+   "address": "",
+   "url": "https://www.visittrinity.ie/book-of-kells-experience/",
+   "checkedOn": "2026-10-04",
+   "lat": 53.3439,
+   "lng": -6.25649,
+   "osm": "node/429638456",
+   "basis": "confirmed by hand: same official website"
+  },
+  {
    "id": "plc_guide_dublin_guinness-storehouse",
    "name": "Guinness Storehouse",
    "kind": "museum",

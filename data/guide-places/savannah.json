@@ -64,6 +64,18 @@
    "basis": "name and official website"
   },
   {
+   "id": "plc_guide_savannah_ships-of-the-sea-maritime-museum",
+   "name": "Ships of the Sea Maritime Museum",
+   "kind": "museum",
+   "address": "41 Martin Luther King Jr. Blvd, Savannah, GA 31401",
+   "url": "https://www.shipsofthesea.org/",
+   "checkedOn": "2026-12-05",
+   "lat": 32.08119,
+   "lng": -81.0973,
+   "osm": "way/130207477",
+   "basis": "confirmed by hand: same street address and website"
+  },
+  {
    "id": "plc_guide_savannah_juliette-gordon-low-birthplace",
    "name": "Juliette Gordon Low Birthplace",
    "kind": "museum",
@@ -182,6 +194,18 @@
    "lng": -80.89075,
    "osm": "relation/3172249",
    "basis": "name of a one-of-a-kind sight"
+  },
+  {
+   "id": "plc_guide_savannah_bonaventure-cemetery",
+   "name": "Bonaventure Cemetery",
+   "kind": "park",
+   "address": "330 Bonaventure Rd., Savannah, GA 31404",
+   "url": "https://www.savannahga.gov/864/Bonaventure-Cemetery",
+   "checkedOn": "2026-12-05",
+   "lat": 32.04428,
+   "lng": -81.04682,
+   "osm": "way/491501116",
+   "basis": "confirmed by hand: the sight under its local or full name"
   },
   {
    "id": "plc_guide_savannah_mrs-wilkes-dining-room",

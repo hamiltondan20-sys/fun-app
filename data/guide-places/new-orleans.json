@@ -4,6 +4,18 @@
  "attribution": "© OpenStreetMap contributors, ODbL 1.0",
  "places": [
   {
+   "id": "plc_guide_new_orleans_the-national-wwii-museum",
+   "name": "The National WWII Museum",
+   "kind": "museum",
+   "address": "Louisiana Memorial Pavilion, 525 Andrew Higgins Boulevard (parking garage at 1024 Magazine Street)",
+   "url": "https://www.nationalww2museum.org/visit",
+   "checkedOn": "2026-12-10",
+   "lat": 29.94214,
+   "lng": -90.07077,
+   "osm": "relation/12598945",
+   "basis": "confirmed by hand: same official website"
+  },
+  {
    "id": "plc_guide_new_orleans_new-orleans-museum-of-art-noma",
    "name": "New Orleans Museum of Art (NOMA)",
    "kind": "museum",
@@ -38,6 +50,18 @@
    "lng": -90.06333,
    "osm": "relation/4610716",
    "basis": "name and street address"
+  },
+  {
+   "id": "plc_guide_new_orleans_the-historic-new-orleans-collection",
+   "name": "The Historic New Orleans Collection",
+   "kind": "museum",
+   "address": "Museum at 520 Royal Street, New Orleans, LA",
+   "url": "https://www.hnoc.org/visit",
+   "checkedOn": "2026-12-10",
+   "lat": 29.95669,
+   "lng": -90.06571,
+   "osm": "relation/4610715",
+   "basis": "confirmed by hand: same street address and website"
   },
   {
    "id": "plc_guide_new_orleans_ogden-museum-of-southern-art",

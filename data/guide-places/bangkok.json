@@ -64,6 +64,30 @@
    "basis": "name and official website"
   },
   {
+   "id": "plc_guide_bangkok_moca-bangkok",
+   "name": "MOCA Bangkok",
+   "kind": "museum",
+   "address": "499 Kamphaengphet 6 Road, Load, Ladyao, Chatuchak, Bangkok 10900 Thailand",
+   "url": "https://www.mocabangkok.com/",
+   "checkedOn": "2026-10-25",
+   "lat": 13.85192,
+   "lng": 100.56259,
+   "osm": "way/248978431",
+   "basis": "confirmed by hand: same name and street"
+  },
+  {
+   "id": "plc_guide_bangkok_mahanakhon-skywalk",
+   "name": "Mahanakhon SkyWalk",
+   "kind": "scenic",
+   "address": "114 Narathiwas Ratchanakarin Rd., Silom, Bangrak, Bangkok",
+   "url": "https://www.kingpowermahanakhon.co.th/",
+   "checkedOn": "2026-10-25",
+   "lat": 13.72315,
+   "lng": 100.52808,
+   "osm": "node/6259620985",
+   "basis": "confirmed by hand: the sight under its local or full name, at number 114"
+  },
+  {
    "id": "plc_guide_bangkok_sea-life-bangkok-siam-paragon",
    "name": "SEA LIFE Bangkok (Siam Paragon)",
    "kind": "landmark",
@@ -98,6 +122,18 @@
    "lng": 100.50271,
    "osm": "way/196107455",
    "basis": "name of a one-of-a-kind sight"
+  },
+  {
+   "id": "plc_guide_bangkok_one-bangkok",
+   "name": "One Bangkok",
+   "kind": "landmark",
+   "address": "Wireless Road, Lumphini, Patumwan, Bangkok 10330 Thailand",
+   "url": "https://www.onebangkok.com/en",
+   "checkedOn": "2026-10-25",
+   "lat": 13.7271,
+   "lng": 100.54677,
+   "osm": "way/608350816",
+   "basis": "confirmed by hand: same official website"
   },
   {
    "id": "plc_guide_bangkok_warehouse-30",

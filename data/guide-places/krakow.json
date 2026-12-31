@@ -4,6 +4,18 @@
  "attribution": "© OpenStreetMap contributors, ODbL 1.0",
  "places": [
   {
+   "id": "plc_guide_krakow_wawel-royal-castle",
+   "name": "Wawel Royal Castle",
+   "kind": "landmark",
+   "address": "31-001 Kraków, Wawel 5",
+   "url": "https://wawel.krakow.pl/en/free-november-2026",
+   "checkedOn": "2026-10-25",
+   "lat": 50.05441,
+   "lng": 19.93602,
+   "osm": "relation/2270819",
+   "basis": "confirmed by hand: same official website"
+  },
+  {
    "id": "plc_guide_krakow_wieliczka-salt-mine",
    "name": "Wieliczka Salt Mine",
    "kind": "landmark",
@@ -98,6 +110,18 @@
    "lng": 19.96137,
    "osm": "way/153173384",
    "basis": "name and street address"
+  },
+  {
+   "id": "plc_guide_krakow_manggha-museum",
+   "name": "Manggha Museum",
+   "kind": "museum",
+   "address": "ul. M. Konopnickiej 26, 30-302 Kraków",
+   "url": "https://manggha.pl/en/access-admission",
+   "checkedOn": "2026-10-25",
+   "lat": 50.05083,
+   "lng": 19.93165,
+   "osm": "way/233371578",
+   "basis": "confirmed by hand: same street address"
   },
   {
    "id": "plc_guide_krakow_galicia-jewish-museum",

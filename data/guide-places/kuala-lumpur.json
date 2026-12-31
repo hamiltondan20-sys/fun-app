@@ -64,6 +64,18 @@
    "basis": "name and street"
   },
   {
+   "id": "plc_guide_kuala_lumpur_kl-bird-park",
+   "name": "KL Bird Park",
+   "kind": "park",
+   "address": "920 Jalan Cenderawasih Taman Tasik Perdana 50480 Kuala Lumpur Malaysia",
+   "url": "https://www.klbirdpark.com/plan-your-visit",
+   "checkedOn": "2026-12-06",
+   "lat": 3.14365,
+   "lng": 101.68893,
+   "osm": "relation/21406759",
+   "basis": "confirmed by hand: same street address"
+  },
+  {
    "id": "plc_guide_kuala_lumpur_aquaria-klcc",
    "name": "Aquaria KLCC",
    "kind": "scenic",

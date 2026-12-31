@@ -40,6 +40,18 @@
    "basis": "name and street"
   },
   {
+   "id": "plc_guide_washington_library-of-congress-thomas-jefferson-bui",
+   "name": "Library of Congress (Thomas Jefferson Building)",
+   "kind": "museum",
+   "address": "10 First Street SE, Washington, DC 20540",
+   "url": "https://www.loc.gov/visit/",
+   "checkedOn": "2026-12-10",
+   "lat": 38.88867,
+   "lng": -77.00464,
+   "osm": "relation/1029374",
+   "basis": "confirmed by hand: same street address and website"
+  },
+  {
    "id": "plc_guide_washington_u-s-botanic-garden",
    "name": "U.S. Botanic Garden",
    "kind": "park",
@@ -112,6 +124,18 @@
    "basis": "name and official website"
   },
   {
+   "id": "plc_guide_washington_smithsonians-national-zoo",
+   "name": "Smithsonian's National Zoo",
+   "kind": "park",
+   "address": "3001 Connecticut Ave., NW",
+   "url": "https://nationalzoo.si.edu/visit",
+   "checkedOn": "2026-12-10",
+   "lat": 38.92859,
+   "lng": -77.04854,
+   "osm": "relation/10511120",
+   "basis": "confirmed by hand: same street address and website"
+  },
+  {
    "id": "plc_guide_washington_eastern-market",
    "name": "Eastern Market",
    "kind": "market",
@@ -134,6 +158,18 @@
    "lng": -76.9974,
    "osm": "way/187087932",
    "basis": "name and official website"
+  },
+  {
+   "id": "plc_guide_washington_the-wharf",
+   "name": "The Wharf",
+   "kind": "scenic",
+   "address": "760 Maine Ave SW, Washington, DC 20024",
+   "url": "https://www.wharfdc.com/",
+   "checkedOn": "2026-12-10",
+   "lat": 38.87869,
+   "lng": -77.02376,
+   "osm": "way/938212250",
+   "basis": "confirmed by hand: same official website"
   },
   {
    "id": "plc_guide_washington_le-diplomate",

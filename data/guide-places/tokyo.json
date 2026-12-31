@@ -100,6 +100,18 @@
    "basis": "name and official website"
   },
   {
+   "id": "plc_guide_tokyo_shinjuku-gyoen-national-garden",
+   "name": "Shinjuku Gyoen National Garden",
+   "kind": "park",
+   "address": "〒160-0014 東京都新宿区内藤町11",
+   "url": "https://policies.env.go.jp/national-garden/shinjukugyoen/index.html",
+   "checkedOn": "2026-10-21",
+   "lat": 35.68507,
+   "lng": 139.70955,
+   "osm": "way/15772074",
+   "basis": "confirmed by hand: the sight under its local or full name, same postcode"
+  },
+  {
    "id": "plc_guide_tokyo_bar-high-five",
    "name": "Bar High Five",
    "kind": "bar",
@@ -110,6 +122,30 @@
    "lng": 139.76294,
    "osm": "node/4551289990",
    "basis": "name and official website"
+  },
+  {
+   "id": "plc_guide_tokyo_shibuya-sky",
+   "name": "SHIBUYA SKY",
+   "kind": "scenic",
+   "address": "",
+   "url": "https://www.shibuya-scramble-square.com/sky/",
+   "checkedOn": "2026-10-21",
+   "lat": 35.65829,
+   "lng": 139.70226,
+   "osm": "node/6952876785",
+   "basis": "confirmed by hand: same official website"
+  },
+  {
+   "id": "plc_guide_tokyo_teamlab-planets-tokyo",
+   "name": "teamLab Planets TOKYO",
+   "kind": "museum",
+   "address": "",
+   "url": "https://www.teamlab.art/e/planets/",
+   "checkedOn": "2026-10-21",
+   "lat": 35.64938,
+   "lng": 139.78973,
+   "osm": "node/6291685287",
+   "basis": "confirmed by hand: the sight under its local or full name"
   }
  ]
 }

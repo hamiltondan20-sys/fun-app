@@ -290,6 +290,18 @@
    "lng": 9.16612,
    "osm": "node/5300438280",
    "basis": "name and street address"
+  },
+  {
+   "id": "plc_guide_milan_castello-sforzesco",
+   "name": "Castello Sforzesco",
+   "kind": "landmark",
+   "address": "",
+   "url": "https://www.milanocastello.it/it/home",
+   "checkedOn": "2026-11-01",
+   "lat": 45.4703,
+   "lng": 9.17809,
+   "osm": "relation/1918",
+   "basis": "confirmed by hand: same official website"
   }
  ]
 }

@@ -112,6 +112,18 @@
    "basis": "name and street"
   },
   {
+   "id": "plc_guide_copenhagen_louisiana-museum-of-modern-art",
+   "name": "Louisiana Museum of Modern Art",
+   "kind": "museum",
+   "address": "Louisiana Museum of Modern Art Gl. Strandvej 13 3050 Humlebæk Denmark",
+   "url": "https://louisiana.dk/en/plan-your-visit/opening-hours/",
+   "checkedOn": "2026-10-25",
+   "lat": 55.96935,
+   "lng": 12.54316,
+   "osm": "way/436227052",
+   "basis": "confirmed by hand: same official website"
+  },
+  {
    "id": "plc_guide_copenhagen_botanical-garden-natural-history-museum-",
    "name": "Botanical Garden (Natural History Museum of Denmark)",
    "kind": "park",
@@ -122,6 +134,18 @@
    "lng": 12.57398,
    "osm": "way/3098803",
    "basis": "name of a one-of-a-kind sight"
+  },
+  {
+   "id": "plc_guide_copenhagen_copenhagen-zoo",
+   "name": "Copenhagen Zoo",
+   "kind": "park",
+   "address": "Roskildevej 32, 2000 Frederiksberg",
+   "url": "https://www.zoo.dk/en/opening-hours",
+   "checkedOn": "2026-10-25",
+   "lat": 55.67294,
+   "lng": 12.52097,
+   "osm": "relation/6388844",
+   "basis": "confirmed by hand: same official website"
   },
   {
    "id": "plc_guide_copenhagen_experimentarium",

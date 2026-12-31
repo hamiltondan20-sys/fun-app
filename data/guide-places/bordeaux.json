@@ -52,6 +52,18 @@
    "basis": "street address"
   },
   {
+   "id": "plc_guide_bordeaux_bassins-des-lumieres",
+   "name": "Bassins des Lumières",
+   "kind": "museum",
+   "address": "Impasse Brown de Colstoun, 33300 Bordeaux",
+   "url": "https://www.bassins-lumieres.com/fr/horaires",
+   "checkedOn": "2026-10-27",
+   "lat": 44.8708,
+   "lng": -0.56175,
+   "osm": "node/13671347134",
+   "basis": "confirmed by hand: same official website"
+  },
+  {
    "id": "plc_guide_bordeaux_musee-mer-marine",
    "name": "Musée Mer Marine",
    "kind": "museum",
@@ -76,6 +88,18 @@
    "basis": "name and street address"
   },
   {
+   "id": "plc_guide_bordeaux_frac-nouvelle-aquitaine-meca",
+   "name": "Frac Nouvelle-Aquitaine MÉCA",
+   "kind": "museum",
+   "address": "5, Parvis Corto Maltese, 33 000 Bordeaux",
+   "url": "https://fracnouvelleaquitaine-meca.fr/preparer-votre-visite/acces-horaires-tarifs/",
+   "checkedOn": "2026-10-27",
+   "lat": 44.82852,
+   "lng": -0.55219,
+   "osm": "way/734415054",
+   "basis": "confirmed by hand: the MÉCA building that houses the Frac"
+  },
+  {
    "id": "plc_guide_bordeaux_museum-de-bordeaux-sciences-et-nature",
    "name": "Muséum de Bordeaux - sciences et nature",
    "kind": "museum",
@@ -98,6 +122,30 @@
    "lng": -0.57368,
    "osm": "way/79734107",
    "basis": "name of a one-of-a-kind sight"
+  },
+  {
+   "id": "plc_guide_bordeaux_miroir-deau",
+   "name": "Miroir d'eau",
+   "kind": "landmark",
+   "address": "Miroir d'Eau, 33000 Bordeaux",
+   "url": "https://www.bordeaux.fr/agenda/visite-guidee-explorez-les-dessous-du-miroir-deau",
+   "checkedOn": "2026-10-27",
+   "lat": 44.84169,
+   "lng": -0.56908,
+   "osm": "way/53246398",
+   "basis": "confirmed by hand: the sight under its local or full name, on Place de la Bourse"
+  },
+  {
+   "id": "plc_guide_bordeaux_jardin-public",
+   "name": "Jardin Public",
+   "kind": "park",
+   "address": "Cours de Verdun - 33300 Bordeaux",
+   "url": "https://www.bordeaux.fr/parc-jardin/jardin-public",
+   "checkedOn": "2026-10-27",
+   "lat": 44.84885,
+   "lng": -0.57797,
+   "osm": "way/21025479",
+   "basis": "confirmed by hand: the sight under its local or full name"
   },
   {
    "id": "plc_guide_bordeaux_jardin-botanique-de-la-bastide",

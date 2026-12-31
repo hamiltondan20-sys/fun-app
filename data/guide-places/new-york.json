@@ -40,6 +40,30 @@
    "basis": "name and official website"
   },
   {
+   "id": "plc_guide_new_york_staten-island-ferry",
+   "name": "Staten Island Ferry",
+   "kind": "scenic",
+   "address": "Whitehall Ferry Terminal, 4 South Street, Manhattan",
+   "url": "https://www.siferry.com/",
+   "checkedOn": "2026-10-21",
+   "lat": 40.70096,
+   "lng": -74.01306,
+   "osm": "way/38868195",
+   "basis": "confirmed by hand: Whitehall Terminal, same address"
+  },
+  {
+   "id": "plc_guide_new_york_roosevelt-island-tram",
+   "name": "Roosevelt Island Tram",
+   "kind": "scenic",
+   "address": "Stations at Tramway Plaza on Roosevelt Island and East 60th Street and Second Avenue in Manhattan",
+   "url": "https://www.rioc.ny.gov/community/transportation/tram",
+   "checkedOn": "2026-10-21",
+   "lat": 40.76121,
+   "lng": -73.96422,
+   "osm": "way/32946753",
+   "basis": "confirmed by hand: the Manhattan station on East 60th Street"
+  },
+  {
    "id": "plc_guide_new_york_9-11-memorial-and-museum",
    "name": "9/11 Memorial & Museum",
    "kind": "museum",
@@ -278,6 +302,66 @@
    "lng": -73.96223,
    "osm": "node/4334482651",
    "basis": "name and street address"
+  },
+  {
+   "id": "plc_guide_new_york_top-of-the-rock",
+   "name": "Top of the Rock",
+   "kind": "scenic",
+   "address": "",
+   "url": "https://www.rockefellercenter.com/tickets/top-of-the-rock-observation-deck",
+   "checkedOn": "2026-10-21",
+   "lat": 40.75903,
+   "lng": -73.9794,
+   "osm": "node/5844051585",
+   "basis": "confirmed by hand: the sight under its local or full name, at 30 Rockefeller Plaza"
+  },
+  {
+   "id": "plc_guide_new_york_american-museum-of-natural-history",
+   "name": "American Museum of Natural History",
+   "kind": "museum",
+   "address": "",
+   "url": "https://www.amnh.org/plan-your-visit",
+   "checkedOn": "2026-10-21",
+   "lat": 40.7811,
+   "lng": -73.97424,
+   "osm": "way/388436810",
+   "basis": "confirmed by hand: same official website"
+  },
+  {
+   "id": "plc_guide_new_york_the-metropolitan-museum-of-art",
+   "name": "The Metropolitan Museum of Art",
+   "kind": "museum",
+   "address": "",
+   "url": "https://www.metmuseum.org/plan-your-visit",
+   "checkedOn": "2026-10-21",
+   "lat": 40.77944,
+   "lng": -73.96338,
+   "osm": "relation/3698894",
+   "basis": "confirmed by hand: same official website"
+  },
+  {
+   "id": "plc_guide_new_york_museum-of-modern-art-moma",
+   "name": "Museum of Modern Art (MoMA)",
+   "kind": "museum",
+   "address": "",
+   "url": "https://www.moma.org/visit",
+   "checkedOn": "2026-10-21",
+   "lat": 40.76161,
+   "lng": -73.9775,
+   "osm": "way/278346578",
+   "basis": "confirmed by hand: same official website"
+  },
+  {
+   "id": "plc_guide_new_york_solomon-r-guggenheim-museum",
+   "name": "Solomon R. Guggenheim Museum",
+   "kind": "museum",
+   "address": "",
+   "url": "https://www.guggenheim.org/plan-your-visit",
+   "checkedOn": "2026-10-21",
+   "lat": 40.78299,
+   "lng": -73.95892,
+   "osm": "way/170149134",
+   "basis": "confirmed by hand: same official website"
   }
  ]
 }

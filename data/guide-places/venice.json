@@ -40,6 +40,18 @@
    "basis": "name of a one-of-a-kind sight"
   },
   {
+   "id": "plc_guide_venice_torre-dellorologio",
+   "name": "Torre dell'Orologio",
+   "kind": "landmark",
+   "address": "Piazza San Marco, 30124 Venezia",
+   "url": "https://torreorologio.visitmuve.it/en/pianifica-la-tua-visita",
+   "checkedOn": "2026-10-25",
+   "lat": 45.43474,
+   "lng": 12.33895,
+   "osm": "way/410344943",
+   "basis": "confirmed by hand: the clock tower by St Mark's"
+  },
+  {
    "id": "plc_guide_venice_gallerie-dellaccademia",
    "name": "Gallerie dell'Accademia",
    "kind": "museum",

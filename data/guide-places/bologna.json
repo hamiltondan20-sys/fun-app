@@ -76,6 +76,18 @@
    "basis": "name of a one-of-a-kind sight"
   },
   {
+   "id": "plc_guide_bologna_palazzo-fava",
+   "name": "Palazzo Fava",
+   "kind": "museum",
+   "address": "Via Manzoni 2, Bologna",
+   "url": "https://www.genusbononiae.it/palazzi/palazzo-fava/",
+   "checkedOn": "2026-10-27",
+   "lat": 44.49633,
+   "lng": 11.34239,
+   "osm": "way/149031766",
+   "basis": "confirmed by hand: same name and street"
+  },
+  {
    "id": "plc_guide_bologna_museo-di-palazzo-poggi",
    "name": "Museo di Palazzo Poggi",
    "kind": "museum",
@@ -110,6 +122,18 @@
    "lng": 11.35299,
    "osm": "relation/2006913",
    "basis": "name and street"
+  },
+  {
+   "id": "plc_guide_bologna_galleria-modernissimo",
+   "name": "Galleria Modernissimo",
+   "kind": "museum",
+   "address": "ex Sottopasso di Piazza Re Enzo, Bologna",
+   "url": "https://cinetecadibologna.it/programmazione/mostra/viva-varda-il-cinema-e-donna/",
+   "checkedOn": "2026-10-27",
+   "lat": 44.49452,
+   "lng": 11.34395,
+   "osm": "node/11295402984",
+   "basis": "confirmed by hand: the Modernissimo under Piazza Re Enzo, same operator"
   },
   {
    "id": "plc_guide_bologna_teatro-comunale-di-bologna",

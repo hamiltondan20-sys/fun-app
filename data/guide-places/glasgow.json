@@ -64,6 +64,18 @@
    "basis": "name of a one-of-a-kind sight"
   },
   {
+   "id": "plc_guide_glasgow_saint-mungo-museum-of-religious-life-and",
+   "name": "St Mungo Museum of Religious Life and Art",
+   "kind": "museum",
+   "address": "Castle Street, Glasgow, G4 0RH",
+   "url": "https://www.glasgowlife.org.uk/museums/venues/st-mungo-museum-of-religious-life-and-art",
+   "checkedOn": "2026-12-14",
+   "lat": 55.86245,
+   "lng": -4.23638,
+   "osm": "way/82117067",
+   "basis": "confirmed by hand: same official website"
+  },
+  {
    "id": "plc_guide_glasgow_hunterian-art-gallery",
    "name": "Hunterian Art Gallery",
    "kind": "museum",
@@ -98,6 +110,18 @@
    "lng": -4.2944,
    "osm": "relation/21153720",
    "basis": "name and street address"
+  },
+  {
+   "id": "plc_guide_glasgow_the-tall-ship-glenlee",
+   "name": "The Tall Ship Glenlee",
+   "kind": "landmark",
+   "address": "150 Pointhouse Place, Glasgow G3 8RS",
+   "url": "https://www.thetallship.com/",
+   "checkedOn": "2026-12-14",
+   "lat": 55.8646,
+   "lng": -4.30755,
+   "osm": "way/170350466",
+   "basis": "confirmed by hand: same official website"
   },
   {
    "id": "plc_guide_glasgow_the-clydeside-distillery",
