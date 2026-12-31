@@ -230,13 +230,15 @@ test("every location confirmed by hand is on the map as recorded, with a reason"
   });
 });
 
-test("the rebuilt New York, Rome, Tokyo and Barcelona plans use only reviewed places, once each, on compact days", () => {
+test("the rebuilt city plans use only reviewed places, once each, on compact days", () => {
   const planner = vm.createContext({ window: { HB_DATA: {} } });
   vm.runInContext(read("data/trip-content.js"), planner);
   const helpers = planner.window.HB_TRIP_HELPERS;
-  // Its website refused our checks, so the plan names it and says so instead of describing it.
-  const unchecked = "Colosseum and Roman Forum";
-  const fewestPins = { "New York, United States": 19, "Rome, Italy": 16, "Tokyo, Japan": 11, "Barcelona, Spain": 16 };
+  // Their official sites couldn't be read, so the plan names them and says so instead of describing them.
+  const unchecked = ["Colosseum and Roman Forum", "Acropolis", "Wat Pho", "Hagia Sophia", "Museo del Prado"];
+  const fewestPins = { "New York, United States": 19, "Rome, Italy": 16, "Tokyo, Japan": 11, "Barcelona, Spain": 16,
+    "Amsterdam, Netherlands": 18, "Athens, Greece": 13, "Bangkok, Thailand": 14, "Istanbul, Turkey": 13, "Kyoto, Japan": 15,
+    "Lisbon, Portugal": 13, "Madrid, Spain": 17, "San Francisco, United States": 15, "Seoul, South Korea": 12, "Sydney, Australia": 15 };
   Object.entries(fewestPins).forEach(([city, fewest]) => {
     const { data } = cities.find((item) => item.city === city);
     const reviewed = Object.keys(ledger[city].placeSources).map((name) => ({ name }));
@@ -249,7 +251,7 @@ test("the rebuilt New York, Rome, Tokyo and Barcelona plans use only reviewed pl
       // A day with free time or five stops is never padded with an invented stop.
       assert.ok(day.timeline.length >= 5 || day.timeline.some((step) => step.kind === "flexible"), day.title);
       const spots = day.timeline.filter((step) => step.kind !== "flexible").map((step) => {
-        if (step.title === unchecked) {
+        if (unchecked.includes(step.title)) {
           assert.match(step.copy, /haven't been able to confirm/);
           return null;
         }

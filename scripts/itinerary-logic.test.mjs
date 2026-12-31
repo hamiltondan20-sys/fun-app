@@ -591,8 +591,8 @@ for (const dayCount of [3, 5, 7]) {
 }
 
 test("cities with only three written days keep them in order and close with the generic last day", () => {
-  const { days } = buildCityTrip("Lisbon", 7, []);
-  assert.equal(days[2].title, "Belem + riverfront close");
+  const { days } = buildCityTrip("Miami", 7, []);
+  assert.equal(days[2].title, "Little Havana + skyline close");
   assert.equal(days[3].title, "Generic signature day");
   assert.equal(days[6].title, "Generic lighter close");
 });
@@ -908,7 +908,7 @@ test("days swap around written weekly closing days, and a stop that can't move i
   assert.notEqual(days[2].title, "Doria Pamphilj, the Ara Pacis and the Pincio");
   assert.match(days[4].title, /Pantheon/, "the closing day stays last");
   // Whatever weekday a trip starts on, every day but the last avoids closed stops.
-  ["Rome", "Tokyo", "New York", "Barcelona"].forEach((city) => {
+  ["Rome", "Tokyo", "New York", "Barcelona", "Amsterdam", "Athens", "Bangkok", "Istanbul", "Kyoto", "Lisbon", "Madrid", "San Francisco", "Seoul", "Sydney"].forEach((city) => {
     for (let offset = 0; offset < 7; offset += 1) {
       const start = isoPlus("2027-02-01", offset);
       const trip = buildCityTrip(city, 5, [], start);

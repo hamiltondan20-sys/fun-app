@@ -5626,7 +5626,25 @@ function getBlueprintTopPlaces() {
             && !countClosedStops(order[other].template, isoDates[index], registry));
         if (swapWith !== undefined) [order[index], order[swapWith]] = [order[swapWith], order[index]];
       });
-      return order;
+      return rotateDaysAroundClosures(order, movable, isoDates, registry);
+    }
+
+    // When no single swap clears a closed stop, three or more days may still trade places: the day takes the
+    // nearest date it can, and whoever had that date looks for another. If someone can't, nothing moves.
+    function rotateDaysAroundClosures(order, movable, isoDates, registry) {
+      const fits = (from, date) => !countClosedStops(order[from].template, isoDates[date], registry);
+      const dayOn = new Map(movable.filter((index) => fits(index, index)).map((index) => [index, index]));
+      const place = (from, tried) => movable.slice()
+        .sort((left, right) => Math.abs(left - from) - Math.abs(right - from) || left - right)
+        .some((date) => {
+          if (tried.has(date) || !fits(from, date)) return false;
+          tried.add(date);
+          if (dayOn.has(date) && !place(dayOn.get(date), tried)) return false;
+          dayOn.set(date, from);
+          return true;
+        });
+      const isSettled = movable.filter((index) => !dayOn.has(index)).every((index) => place(index, new Set()));
+      return isSettled ? order.map((day, index) => (dayOn.has(index) ? order[dayOn.get(index)] : day)) : order;
     }
 
     // Straight-line distance in km between two registry coordinates (not a travel time).
