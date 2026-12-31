@@ -1,0 +1,163 @@
+{
+ "city": "Abu Dhabi, United Arab Emirates",
+ "retrievedOn": "2026-12-31",
+ "attribution": "© OpenStreetMap contributors, ODbL 1.0",
+ "places": [
+  {
+   "id": "plc_guide_abu_dhabi_sheikh-zayed-grand-mosque",
+   "name": "Sheikh Zayed Grand Mosque",
+   "kind": "landmark",
+   "address": "",
+   "url": "https://www.szgmc.gov.ae/en/worshippers/en-to-visiting-hours",
+   "checkedOn": "2026-11-17",
+   "lat": 24.41214,
+   "lng": 54.47397,
+   "osm": "node/14495175278",
+   "basis": "name and official website"
+  },
+  {
+   "id": "plc_guide_abu_dhabi_qasr-al-watan",
+   "name": "Qasr Al Watan",
+   "kind": "landmark",
+   "address": "Qasr Al Watan is in Al Ras Al Akhdar, near the Abu Dhabi Corniche (getting-here section)",
+   "url": "https://www.qasralwatan.ae/en/plan-your-visit/opening-hours",
+   "checkedOn": "2026-11-17",
+   "lat": 24.46209,
+   "lng": 54.30516,
+   "osm": "node/14495197922",
+   "basis": "name and official website"
+  },
+  {
+   "id": "plc_guide_abu_dhabi_qasr-al-hosn",
+   "name": "Qasr Al Hosn",
+   "kind": "museum",
+   "address": "Qasr Al Hosn, Sheikh Rashid Bin Saeed Al Maktoum Street, Al Hosn, Abu Dhabi",
+   "url": "https://www.qasralhosn.ae/en/plan-your-visit",
+   "checkedOn": "2026-11-17",
+   "lat": 24.48236,
+   "lng": 54.35467,
+   "osm": "node/14495183485",
+   "basis": "name and official website"
+  },
+  {
+   "id": "plc_guide_abu_dhabi_cultural-foundation",
+   "name": "Cultural Foundation",
+   "kind": "museum",
+   "address": "Cultural Foundation, Sheikh Rashid Bin Saeed Al Maktoum Street. Al Hosn – Abu Dhabi",
+   "url": "https://culturalfoundation.ae/en/plan-your-visit",
+   "checkedOn": "2026-11-17",
+   "lat": 24.4828,
+   "lng": 54.35737,
+   "osm": "way/397390538",
+   "basis": "name and official website"
+  },
+  {
+   "id": "plc_guide_abu_dhabi_jubail-mangrove-park",
+   "name": "Jubail Mangrove Park",
+   "kind": "park",
+   "address": "",
+   "url": "https://jubailisland.ae/jubail-mangrove-park/",
+   "checkedOn": "2026-11-17",
+   "lat": 24.54599,
+   "lng": 54.48673,
+   "osm": "node/13826405305",
+   "basis": "name of a one-of-a-kind sight"
+  },
+  {
+   "id": "plc_guide_abu_dhabi_abu-dhabi-falcon-hospital",
+   "name": "Abu Dhabi Falcon Hospital",
+   "kind": "landmark",
+   "address": "Al Sha-i' street 1,SH 34, Al Shamkha,Abu Dhabi",
+   "url": "https://www.falconhospital.com/services/adfh-tourism/abu-dhabi-falcon-hospital-tour",
+   "checkedOn": "2026-11-17",
+   "lat": 24.40775,
+   "lng": 54.69881,
+   "osm": "node/14491683820",
+   "basis": "name and official website"
+  },
+  {
+   "id": "plc_guide_abu_dhabi_the-galleria-al-maryah-island",
+   "name": "The Galleria Al Maryah Island",
+   "kind": "market",
+   "address": "107 Hamouda Bin Ali Al Dhaheri Street, Al Maryah Island, Abu Dhabi",
+   "url": "https://www.thegalleria.ae/en/visitors-information",
+   "checkedOn": "2026-11-17",
+   "lat": 24.50113,
+   "lng": 54.38955,
+   "osm": "node/5020416428",
+   "basis": "street address"
+  },
+  {
+   "id": "plc_guide_abu_dhabi_al-fanar-yas-mall",
+   "name": "Al Fanar (Yas Mall)",
+   "kind": "meal",
+   "address": "Yas Mall, Yas Island, Abu Dhabi, near Ferrari World",
+   "url": "https://www.alfanarrestaurant.com/",
+   "checkedOn": "2026-11-17",
+   "lat": 24.48546,
+   "lng": 54.60737,
+   "osm": "node/5042758644",
+   "basis": "confirmed by hand: same name, on Yas Island"
+  },
+  {
+   "id": "plc_guide_abu_dhabi_erth",
+   "name": "Erth",
+   "kind": "meal",
+   "address": "North Parking, Al Hosn, Abu Dhabi, United Arab Emirates",
+   "url": "https://erthrestaurant.ae/",
+   "checkedOn": "2026-11-17",
+   "lat": 24.48385,
+   "lng": 54.35667,
+   "osm": "node/10783767105",
+   "basis": "confirmed by hand: same name, beside Qasr Al Hosn"
+  },
+  {
+   "id": "plc_guide_abu_dhabi_hakkasan-abu-dhabi",
+   "name": "Hakkasan Abu Dhabi",
+   "kind": "meal",
+   "address": "Emirates Palace Mandarin Oriental, Corniche Road, Abu Dhabi",
+   "url": "https://hakkasangroup.com/venues/hakkasan-abu-dhabi/",
+   "checkedOn": "2026-11-17",
+   "lat": 24.46221,
+   "lng": 54.3184,
+   "osm": "node/1229153012",
+   "basis": "confirmed by hand: same name, at Emirates Palace"
+  },
+  {
+   "id": "plc_guide_abu_dhabi_zuma-abu-dhabi",
+   "name": "Zuma Abu Dhabi",
+   "kind": "meal",
+   "address": "Abu Dhabi Global Market, Al Maryah island, PO box 131281, Abu Dhabi – UAE",
+   "url": "https://www.zumarestaurant.com/en/abu-dhabi",
+   "checkedOn": "2026-11-17",
+   "lat": 24.50047,
+   "lng": 54.38794,
+   "osm": "node/8634876262",
+   "basis": "confirmed by hand: same name, on Al Maryah Island"
+  },
+  {
+   "id": "plc_guide_abu_dhabi_buddha-bar-beach-saint-regis-saadiyat-is",
+   "name": "Buddha-Bar Beach (St. Regis Saadiyat Island)",
+   "kind": "bar",
+   "address": "Saadiyat Island, P.O. Box 54345, Abu Dhabi, UAE",
+   "url": "https://www.marriott.com/en-us/hotels/auhxr-the-st-regis-saadiyat-island-resort-abu-dhabi/dining/",
+   "checkedOn": "2026-11-17",
+   "lat": 24.5409,
+   "lng": 54.42491,
+   "osm": "way/730778377",
+   "basis": "confirmed by hand: same name, on Saadiyat beach"
+  },
+  {
+   "id": "plc_guide_abu_dhabi_pickl-mamsha-soul-beach",
+   "name": "Pickl (Mamsha Soul Beach)",
+   "kind": "meal",
+   "address": "Mamsha, Soul Beach - Abu Dhabi",
+   "url": "https://www.eatpickl.com/locations",
+   "checkedOn": "2026-11-17",
+   "lat": 24.53904,
+   "lng": 54.40862,
+   "osm": "node/9462156544",
+   "basis": "confirmed by hand: same name, on Saadiyat Island"
+  }
+ ]
+}

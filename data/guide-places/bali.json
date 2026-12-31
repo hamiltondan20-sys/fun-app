@@ -1,0 +1,127 @@
+{
+ "city": "Bali, Indonesia",
+ "retrievedOn": "2026-12-31",
+ "attribution": "© OpenStreetMap contributors, ODbL 1.0",
+ "places": [
+  {
+   "id": "plc_guide_bali_monkey-forest-ubud",
+   "name": "Monkey Forest Ubud",
+   "kind": "park",
+   "address": "Jalan Monkey Forest, Padangtegal Ubud, 80571, BALI",
+   "url": "https://www.monkeyforestubud.com/visit/",
+   "checkedOn": "2026-12-03",
+   "lat": -8.51935,
+   "lng": 115.2607,
+   "osm": "node/5201147426",
+   "basis": "confirmed by hand: the main entrance, same official website"
+  },
+  {
+   "id": "plc_guide_bali_waterbom-bali",
+   "name": "Waterbom Bali",
+   "kind": "park",
+   "address": "Jl. Kartika Plaza, Kuta, Kec. Kuta, Kabupaten Badung, Bali 80361 Indonesia",
+   "url": "https://www.waterbom-bali.com/",
+   "checkedOn": "2026-12-03",
+   "lat": -8.72826,
+   "lng": 115.17051,
+   "osm": "way/499650673",
+   "basis": "confirmed by hand: same official website"
+  },
+  {
+   "id": "plc_guide_bali_merah-putih",
+   "name": "Merah Putih",
+   "kind": "meal",
+   "address": "Jl. Petitenget No. 100X, Kerobokan Kelod, Seminyak, Kuta Utara, Badung, Bali 80361",
+   "url": "https://www.merahputihbali.com/",
+   "checkedOn": "2026-12-03",
+   "lat": -8.67689,
+   "lng": 115.15452,
+   "osm": "node/4312457996",
+   "basis": "confirmed by hand: same street address and website"
+  },
+  {
+   "id": "plc_guide_bali_bebek-bengil-ubud",
+   "name": "Bebek Bengil (Ubud)",
+   "kind": "meal",
+   "address": "Jalan Hanoman, Padang Tegal, Ubud, Bali 80571 Indonesia",
+   "url": "https://www.bebekbengil.co.id/",
+   "checkedOn": "2026-12-03",
+   "lat": -8.51779,
+   "lng": 115.26368,
+   "osm": "way/512366894",
+   "basis": "name and street"
+  },
+  {
+   "id": "plc_guide_bali_hujan-locale",
+   "name": "Hujan Locale",
+   "kind": "meal",
+   "address": "Jl. Sri Wedari No.5, Ubud, Bali 80571",
+   "url": "https://www.hujanlocale.com/",
+   "checkedOn": "2026-12-03",
+   "lat": -8.50735,
+   "lng": 115.26508,
+   "osm": "node/5225493722",
+   "basis": "name and official website"
+  },
+  {
+   "id": "plc_guide_bali_sisterfields",
+   "name": "Sisterfields",
+   "kind": "cafe",
+   "address": "Jl. Kayu Cendana No.7, Kerobokan Kelod, Kec. Kuta Utara, Kabupaten Badung, Bali 80361",
+   "url": "https://www.sisterfieldsbali.com/",
+   "checkedOn": "2026-12-03",
+   "lat": -8.68295,
+   "lng": 115.15756,
+   "osm": "node/3737037449",
+   "basis": "confirmed by hand: same official website"
+  },
+  {
+   "id": "plc_guide_bali_clear-cafe-ubud",
+   "name": "Clear Cafe Ubud",
+   "kind": "cafe",
+   "address": "Jl. Hanoman No. 8, Ubud, Bali",
+   "url": "https://www.clearcafebali.com/",
+   "checkedOn": "2026-12-03",
+   "lat": -8.50929,
+   "lng": 115.26497,
+   "osm": "node/4231244095",
+   "basis": "confirmed by hand: same street address"
+  },
+  {
+   "id": "plc_guide_bali_monsieur-spoon-ubud",
+   "name": "Monsieur Spoon (Ubud)",
+   "kind": "bakery",
+   "address": "Jl. Hanoman No.10, Ubud, Gianyar, Bali 80571",
+   "url": "https://www.champ-group.com/monsieur-spoon/",
+   "checkedOn": "2026-12-03",
+   "lat": -8.5173,
+   "lng": 115.26375,
+   "osm": "node/3925135059",
+   "basis": "confirmed by hand: same name and street"
+  },
+  {
+   "id": "plc_guide_bali_potato-head-beach-club-seminyak",
+   "name": "Potato Head Beach Club (Seminyak)",
+   "kind": "bar",
+   "address": "Jalan Petitenget no. 51B, Seminyak, Kuta Utara Kabupaten Badung, Bali — 80361, Indonesia",
+   "url": "https://seminyak.potatohead.co/beach-club",
+   "checkedOn": "2026-12-03",
+   "lat": -8.67941,
+   "lng": 115.14996,
+   "osm": "way/260611621",
+   "basis": "confirmed by hand: same street address"
+  },
+  {
+   "id": "plc_guide_bali_single-fin",
+   "name": "Single Fin",
+   "kind": "bar",
+   "address": "Pantai Suluban, Jl. Labuan Sait, Pecatu, Uluwatu, Kuta Selatan, Kabupaten Badung, Bali 80361",
+   "url": "https://www.singlefinbali.com/",
+   "checkedOn": "2026-12-03",
+   "lat": -8.81501,
+   "lng": 115.08892,
+   "osm": "way/560610083",
+   "basis": "confirmed by hand: same name, at Suluban beach"
+  }
+ ]
+}

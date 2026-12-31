@@ -37,7 +37,12 @@ const TURNED_DOWN = {
   "San Francisco, United States": { "Cable cars (Powell & Market)": "a set of lines, not one place" },
   "Chicago, United States": { "Green City Market (Avondale winter market)": "the map result is another of its markets, not the winter one" },
   "Cape Town, South Africa": { "Bukhara (Church Street)": "the map result is the same address in another suburb" },
-  "Shanghai, China": { "ROOF (The Shanghai EDITION)": "the map result is a different restaurant on another street" }
+  "Shanghai, China": { "ROOF (The Shanghai EDITION)": "the map result is a different restaurant on another street" },
+  "Bogota, Colombia": { "Museo El Chicó": "the map result is a university building on the same avenue", "Myriam Camhi (Parque 93)": "the map result is another branch" },
+  "Cancun, Mexico": { "Fred's House": "the map result is a hotel at the same kilometer" },
+  "Orlando, United States": { "Foxtail Coffee (Winter Park)": "the map result is another branch" },
+  "Queenstown, New Zealand": { "RealNZ Milford Sound Signature Cruise": "70 km away over the mountains; it would zoom the whole trip map out" },
+  "Phuket, Thailand": { "John Gray's Sea Canoe": "the map result is an office in town, not where trips leave" }
 };
 const MAX_KM = 45;
 

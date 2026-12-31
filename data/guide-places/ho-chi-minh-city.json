@@ -1,0 +1,163 @@
+{
+ "city": "Ho Chi Minh City, Vietnam",
+ "retrievedOn": "2026-12-31",
+ "attribution": "© OpenStreetMap contributors, ODbL 1.0",
+ "places": [
+  {
+   "id": "plc_guide_ho_chi_minh_city_independence-palace",
+   "name": "Independence Palace",
+   "kind": "landmark",
+   "address": "135 Nam Kỳ Khởi Nghĩa, P. Bến Thành, Tp. Hồ Chí Minh",
+   "url": "https://dinhdoclap.gov.vn/",
+   "checkedOn": "2026-12-12",
+   "lat": 10.77703,
+   "lng": 106.69549,
+   "osm": "way/39598493",
+   "basis": "name and street address"
+  },
+  {
+   "id": "plc_guide_ho_chi_minh_city_ho-chi-minh-city-museum",
+   "name": "Ho Chi Minh City Museum",
+   "kind": "museum",
+   "address": "Số 65 Lý Tự Trọng, phường Sài Gòn, Thành phố Hồ Chí Minh",
+   "url": "https://hcmc-museum.edu.vn/",
+   "checkedOn": "2026-12-12",
+   "lat": 10.77591,
+   "lng": 106.69962,
+   "osm": "way/802105071",
+   "basis": "name and street address"
+  },
+  {
+   "id": "plc_guide_ho_chi_minh_city_ho-chi-minh-city-museum-of-history",
+   "name": "Ho Chi Minh City Museum of History",
+   "kind": "museum",
+   "address": "Số 2, Nguyễn Bỉnh Khiêm, Phường Bến Nghé, Quận 1, Thành phố Hồ Chí Minh",
+   "url": "https://www.baotanglichsutphcm.com.vn/ban-tin",
+   "checkedOn": "2026-12-12",
+   "lat": 10.78797,
+   "lng": 106.70496,
+   "osm": "relation/17758150",
+   "basis": "name and street address"
+  },
+  {
+   "id": "plc_guide_ho_chi_minh_city_saigon-zoo-and-botanical-gardens",
+   "name": "Saigon Zoo and Botanical Gardens",
+   "kind": "park",
+   "address": "02 Nguyễn Bỉnh Khiêm, phường Sài Gòn, TPHCM",
+   "url": "https://saigonzoo.vn/",
+   "checkedOn": "2026-12-12",
+   "lat": 10.78784,
+   "lng": 106.70633,
+   "osm": "way/32735038",
+   "basis": "name of a one-of-a-kind sight"
+  },
+  {
+   "id": "plc_guide_ho_chi_minh_city_anan-saigon",
+   "name": "Anan Saigon",
+   "kind": "meal",
+   "address": "89 Ton That Dam, D1, HCMC",
+   "url": "https://www.anansaigon.com/",
+   "checkedOn": "2026-12-12",
+   "lat": 10.7718,
+   "lng": 106.70297,
+   "osm": "node/10293027910",
+   "basis": "name and official website"
+  },
+  {
+   "id": "plc_guide_ho_chi_minh_city_propaganda-saigon",
+   "name": "Propaganda Saigon",
+   "kind": "meal",
+   "address": "21 Han Thuyen, District 1",
+   "url": "https://www.propagandabistros.com/",
+   "checkedOn": "2026-12-12",
+   "lat": 10.77871,
+   "lng": 106.69809,
+   "osm": "node/4183849494",
+   "basis": "name and street address"
+  },
+  {
+   "id": "plc_guide_ho_chi_minh_city_hoa-tuc-hai-ba-trung",
+   "name": "Hoa Túc (Hai Bà Trưng)",
+   "kind": "meal",
+   "address": "74/7 Hai Bà Trưng, Sài Gòn Ward",
+   "url": "https://hoatuc.com/",
+   "checkedOn": "2026-12-12",
+   "lat": 10.77835,
+   "lng": 106.70389,
+   "osm": "node/2176976134",
+   "basis": "name and street address"
+  },
+  {
+   "id": "plc_guide_ho_chi_minh_city_the-deck-saigon",
+   "name": "The Deck Saigon",
+   "kind": "meal",
+   "address": "38 Nguyen U Di Street, An Khanh Ward, Ho Chi Minh City",
+   "url": "https://thedecksaigon.com/",
+   "checkedOn": "2026-12-12",
+   "lat": 10.80727,
+   "lng": 106.74459,
+   "osm": "node/4751056521",
+   "basis": "name and street address"
+  },
+  {
+   "id": "plc_guide_ho_chi_minh_city_m-bar-hotel-majestic-saigon",
+   "name": "M Bar (Hotel Majestic Saigon)",
+   "kind": "bar",
+   "address": "8th Floor, New Wing, Hotel Majestic Saigon, 01 Dong Khoi Street, Saigon Ward",
+   "url": "https://www.majesticsaigon.com/our-restaurant-bar/m-bar/",
+   "checkedOn": "2026-12-12",
+   "lat": 10.77293,
+   "lng": 106.70607,
+   "osm": "way/193142038",
+   "basis": "confirmed by hand: the hotel it is in"
+  },
+  {
+   "id": "plc_guide_ho_chi_minh_city_catinat-lounge-hotel-majestic-saigon",
+   "name": "Catinat Lounge (Hotel Majestic Saigon)",
+   "kind": "cafe",
+   "address": "Hotel Majestic Saigon, 01 Dong Khoi Street, Saigon Ward (floor not stated)",
+   "url": "https://www.majesticsaigon.com/our-restaurant-bar/catinat-lounge/",
+   "checkedOn": "2026-12-12",
+   "lat": 10.77293,
+   "lng": 106.70607,
+   "osm": "way/193142038",
+   "basis": "confirmed by hand: the hotel it is in"
+  },
+  {
+   "id": "plc_guide_ho_chi_minh_city_chill-skybar",
+   "name": "Chill Skybar",
+   "kind": "bar",
+   "address": "Rooftop, Level 26, AB Tower, 76A Le Lai, District 1, HCMC, Vietnam",
+   "url": "https://www.chillsaigon.com/contact",
+   "checkedOn": "2026-12-12",
+   "lat": 10.77042,
+   "lng": 106.69434,
+   "osm": "node/1969579818",
+   "basis": "name and official website"
+  },
+  {
+   "id": "plc_guide_ho_chi_minh_city_social-club-rooftop-bar-hotel-des-arts-s",
+   "name": "Social Club Rooftop Bar (Hotel des Arts Saigon)",
+   "kind": "bar",
+   "address": "24th floor, Hotel des Arts Saigon, 76-78 Nguyen Thi Minh Khai, Xuan Hoa Ward",
+   "url": "https://www.hoteldesartssaigon.com/",
+   "checkedOn": "2026-12-12",
+   "lat": 10.78238,
+   "lng": 106.69732,
+   "osm": "node/9671017352",
+   "basis": "name and street"
+  },
+  {
+   "id": "plc_guide_ho_chi_minh_city_maison-marou-calmette",
+   "name": "Maison Marou (Calmette)",
+   "kind": "bakery",
+   "address": "167 – 169 Calmette ST, D1, HCMC",
+   "url": "https://maisonmarou.com/",
+   "checkedOn": "2026-12-12",
+   "lat": 10.76959,
+   "lng": 106.69787,
+   "osm": "node/4633807289",
+   "basis": "name and street address"
+  }
+ ]
+}

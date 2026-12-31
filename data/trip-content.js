@@ -2439,56 +2439,90 @@ window.HB_TRIP_HELPERS.getConcreteTripTemplates = function(city, areas) {
             ]
           }
         ],
+        // Rebuilt 2026-12-31 from places in the reviewed guide. "weather" holds closing days and booking notes.
         Busan: [
           {
-            title: "Haeundae start + Gwangalli close",
-            rationale: "This opens Busan with its clearest beach-city contrast and keeps the whole day on the coast instead of scattering energy.",
-            highlight: "Haeundae Beach + Gwangalli Bridge view",
-            timeShape: "Coastal day with a stronger evening payoff",
-            weather: "Keep the first day on the water side of the city so Busan starts scenic instead of spread out.",
-            itemTitle: "Haeundae walk + Gwangalli dinner",
-            itemBody: "Start with Haeundae, give the shoreline and Dongbaekseom real room, then finish across the bay where the skyline feels more dramatic at night.",
-            fit: "It gives you Busan's easiest first-day identity without turning the day into a transit-heavy introduction.",
+            title: "Haeundae",
+            rationale: "The coast train, the famous beach and drinks above the water.",
+            highlight: "Haeundae Blue Line Park",
+            timeShape: "Coast train, beach, aquarium, sea-view drinks",
+            weather: "Book the sky capsule ahead; it often sells out.",
+            itemTitle: "Haeundae Blue Line Park + Haeundae Beach + SEA LIFE Busan Aquarium",
+            itemBody: "Your named stops, in order: Haeundae Blue Line Park, Haeundae Beach, SEA LIFE Busan Aquarium and drinks at Panorama Lounge. The rest of the day is free time.",
+            fit: "It is all along one bay.",
             timeline: [
-              { time: "9:00 AM", title: "Coffee at OPS Haeundae", copy: "Start near the beach so the city feels relaxed and underway right from the first hour." },
-              { time: "10:30 AM", title: "Haeundae Beach + Dongbaekseom walk", copy: "Use the morning for Busan's clearest coastal stretch before the crowds and heat build." },
-              { time: "1:00 PM", title: "Lunch at Geumsubokguk Haeundae", copy: "A strong local lunch keeps the day grounded in the same part of the city." },
-              { time: "4:30 PM", title: "Cheongsapo coastal pause", copy: "Use one nearby shoreline continuation so the day deepens without losing its easy waterfront shape." },
-              { time: "7:00 PM", title: "Gwangalli Beach + dinner at Millak Raw Fish Town", copy: "Finish where the bridge view makes the evening feel unmistakably Busan." }
+              { time: "10:00 AM", title: "Haeundae Blue Line Park", copy: "Start at Mipo station. A beach train and small sky capsules run along the old railway." },
+              { time: "12:15 PM", title: "Lunch in Haeundae (your choice)", copy: "Nothing is booked.", kind: "flexible" },
+              { time: "1:30 PM", title: "Haeundae Beach", copy: "Open all year; swimming is allowed only in summer." },
+              { time: "3:00 PM", title: "SEA LIFE Busan Aquarium", copy: "266 Haeundaehaebyeon-ro. Last entry is an hour before closing." },
+              { time: "6:00 PM", title: "Dinner in Haeundae (your choice)", copy: "Nothing is booked.", kind: "flexible" },
+              { time: "8:00 PM", title: "Drinks at Panorama Lounge (The Westin Josun Busan)", copy: "67 Dongbaek-ro. Open from 8 AM to midnight every day." }
             ]
           },
           {
-            title: "Gamcheon + Jagalchi market day",
-            rationale: "This gives Busan's older, more textured side its own full day instead of treating it like a side trip from the beach.",
+            title: "Gamcheon, the fish market and Songdo",
+            rationale: "Painted houses on a hill, the harbor, and a cable car over the sea.",
             highlight: "Gamcheon Culture Village",
-            timeShape: "Planned with a food-heavy middle",
-            weather: "Let the south-side neighborhoods carry the whole route so the city feels coherent and not overcrossed.",
-            itemTitle: "Gamcheon morning + Jagalchi lunch",
-            itemBody: "Use Gamcheon first, then move into Jagalchi and BIFF Square so the day shifts naturally from views into street-level energy.",
-            fit: "It keeps Busan from feeling like only a beach city and adds a much more local texture to the trip.",
+            timeShape: "Hill village, market lunch, museum, cable car",
+            weather: "The history museum is closed on Mondays. People live in Gamcheon, so keep your voice down.",
+            itemTitle: "Busan Modern and Contemporary History Museum + Busan Air Cruise",
+            itemBody: "Your named stops, in order: Busan Modern and Contemporary History Museum and Busan Air Cruise. The rest of the day is free time.",
+            fit: "The day runs down the hill to the sea.",
             timeline: [
-              { time: "9:00 AM", title: "Gamcheon Culture Village", copy: "Start earlier so the hillside lanes still feel calm enough to enjoy instead of crowded." },
-              { time: "12:30 PM", title: "Lunch at Jagalchi Market", copy: "Use the market as one of the day's real anchors, not just a quick photo stop." },
-              { time: "2:30 PM", title: "BIFF Square + Gukje Market", copy: "Let the afternoon stay lively and walkable instead of jumping back across town." },
-              { time: "5:00 PM", title: "Yongdusan Park pause", copy: "Take one quieter breather before the final view so the second half does not feel like nonstop market energy." },
-              { time: "6:30 PM", title: "Busan Tower viewpoint", copy: "End with one broader look back over the side of the city you spent the day understanding." }
+              { time: "9:30 AM", title: "Explore Gamcheon Culture Village", copy: "Nothing is scheduled.", kind: "flexible" },
+              { time: "12:00 PM", title: "Seafood lunch at Jagalchi Market", copy: "Nothing is booked.", kind: "flexible" },
+              { time: "2:00 PM", title: "Busan Modern and Contemporary History Museum", copy: "104 Daecheong-ro. Free, until 6 PM.", closedDays: ["mon"] },
+              { time: "4:00 PM", title: "Busan Air Cruise", copy: "171 Songdohaebyeon-ro. A cable car across Songdo bay; it may close in strong wind." },
+              { time: "6:30 PM", title: "Dinner in Nampo-dong (your choice)", copy: "Nothing is booked.", kind: "flexible" }
             ]
           },
           {
-            title: "Temple coast + Spa Land reset",
-            rationale: "This gives the trip one stronger scenic outing, then intentionally softens the later hours so the day still feels easy to enjoy.",
-            highlight: "Haedong Yonggungsa",
-            timeShape: "Early scenic anchor + restorative close",
-            weather: "Do the bigger scenic stretch first and keep the second half lighter so the day does not peak too late.",
-            itemTitle: "Haedong Yonggungsa + Spa Land",
-            itemBody: "Start with Busan's most dramatic temple setting, return for an easier lunch, then use the late afternoon for a reset before one polished night view.",
-            fit: "It adds a bigger standout memory without making the whole day feel hard or overbuilt.",
+            title: "A temple by the sea and Gwangalli",
+            rationale: "Waves below a temple, art in the afternoon, and the bridge at night.",
+            highlight: "Haedong Yonggungsa Temple",
+            timeShape: "Temple morning, museum, beach evening",
+            weather: "The art museum is closed on Mondays.",
+            itemTitle: "Haedong Yonggungsa Temple + Busan Museum of Art",
+            itemBody: "Your named stops, in order: Haedong Yonggungsa Temple and Busan Museum of Art. The rest of the day is free time.",
+            fit: "You come back along the coast through the day.",
             timeline: [
-              { time: "8:30 AM", title: "Haedong Yonggungsa", copy: "Go early so the temple and coast feel spacious enough to actually land." },
-              { time: "10:30 AM", title: "Songjeong coast continuation", copy: "Use one nearby shoreline follow-through instead of trying to bolt on another distant attraction." },
-              { time: "12:30 PM", title: "Lunch at Mipojip Haeundae", copy: "Return to an easier coastal zone so the middle of the day stays smooth." },
-              { time: "4:00 PM", title: "Spa Land Centum City", copy: "Use the late afternoon for a genuine reset instead of forcing one more major stop." },
-              { time: "7:30 PM", title: "The Bay 101 night view", copy: "Close with one of the city's cleanest skyline moments after the slower build-up." }
+              { time: "9:30 AM", title: "Haedong Yonggungsa Temple", copy: "A temple on the rocks northeast of Haeundae. We haven't been able to confirm its hours, so check before you go." },
+              { time: "12:30 PM", title: "Lunch on the way back (your choice)", copy: "Nothing is booked.", kind: "flexible" },
+              { time: "2:00 PM", title: "Busan Museum of Art", copy: "58 APEC-ro. Open until 6 PM, with last entry at 5 PM.", closedDays: ["mon"] },
+              { time: "4:30 PM", title: "Walk Gwangalli beach", copy: "The bridge lights up after dark.", kind: "flexible" },
+              { time: "6:30 PM", title: "Dinner in Gwangalli (your choice)", copy: "Nothing is booked.", kind: "flexible" }
+            ]
+          },
+          {
+            title: "F1963 and a special dinner",
+            rationale: "Art and coffee in an old wire factory, and the trip's big dinner.",
+            highlight: "F1963",
+            timeShape: "Gallery, coffee, seafood lunch, booked dinner",
+            weather: "The gallery and Eobo Jechulso are closed on Mondays.",
+            itemTitle: "Kukje Gallery Busan + Terarosa + Eobo Jechulso",
+            itemBody: "Your named stops, in order: Kukje Gallery Busan, coffee at Terarosa, lunch at Eobo Jechulso and dinner at Palais de Chine. The rest of the day is free time.",
+            fit: "The morning is all in one building.",
+            timeline: [
+              { time: "10:00 AM", title: "Kukje Gallery Busan (F1963)", copy: "20 Gurak-ro 123beon-gil. Opens at 10 AM.", closedDays: ["mon"] },
+              { time: "11:00 AM", title: "Coffee at Terarosa (F1963)", copy: "Open from 9 AM to 9 PM every day." },
+              { time: "12:15 PM", title: "Lunch at Eobo Jechulso (F1963)", copy: "Marinated seafood. Opens at 11:30 AM.", closedDays: ["mon"] },
+              { time: "2:00 PM", title: "Free afternoon", copy: "Rest before dinner.", kind: "flexible" },
+              { time: "6:30 PM", title: "Dinner at Palais de Chine (Grand Josun Busan)", copy: "On the fifth floor. Modern Chinese food; book ahead." }
+            ]
+          },
+          {
+            title: "Last morning by Dongbaek Island",
+            rationale: "Pastries, a walk around the headland, and time to pack.",
+            highlight: "Josun Deli",
+            timeShape: "Bakery, coast walk, then time to pack",
+            weather: "The path around the headland is short and easy.",
+            itemTitle: "Josun Deli",
+            itemBody: "Your named stops, in order: breakfast at Josun Deli. The rest of the day is free time.",
+            fit: "There is nothing booked, so it is easy to stop early.",
+            timeline: [
+              { time: "8:30 AM", title: "Breakfast at Josun Deli (The Westin Josun Busan)", copy: "Open from 8 AM to 10 PM every day." },
+              { time: "9:30 AM", title: "Walk around Dongbaek Island", copy: "Nothing is scheduled.", kind: "flexible" },
+              { time: "11:30 AM", title: "Pack and travel", copy: "Keep the rest of the day for checkout and the journey.", kind: "flexible" }
             ]
           }
         ],
@@ -2632,56 +2666,87 @@ window.HB_TRIP_HELPERS.getConcreteTripTemplates = function(city, areas) {
             ]
           }
         ],
+        // Rebuilt 2026-12-31 from places in the reviewed guide. "weather" holds closing days and booking notes.
         Cancun: [
           {
-            title: "Hotel Zone opening day",
-            rationale: "The first day should feel like a vacation, not an outing schedule, so the beach and one dinner carry it.",
-            highlight: "Hotel Zone beach + RosaNegra",
-            timeShape: "Light and flexible",
-            weather: "Keep arrival day resort-first so the trip starts easy.",
-            itemTitle: "Beach afternoon + Hotel Zone dinner",
-            itemBody: "Use the first afternoon for the water, a slow reset, and one dinner that feels a little elevated without requiring a complex route.",
-            fit: "It immediately gives the trip the relaxed Cancun feeling most travelers want.",
+            title: "Maya history and the beach",
+            rationale: "A museum and ruins right in the Hotel Zone, then the sea.",
+            highlight: "Museo Maya de Cancún",
+            timeShape: "Museum, ruins, beach, seafood dinner",
+            weather: "The museum is closed on Mondays. Take water and insect repellent for the ruins.",
+            itemTitle: "Museo Maya de Cancún + Zona Arqueológica El Rey + Lorenzillo's Cancún",
+            itemBody: "Your named stops, in order: Museo Maya de Cancún, Zona Arqueológica El Rey and dinner at Lorenzillo's Cancún. The rest of the day is free time.",
+            fit: "Everything is along one road.",
             timeline: [
-              { time: "9:00 AM", title: "Hotel Zone beach start", copy: "Open with the water right away so the trip feels like a real beach getaway instead of a delayed resort day." },
-              { time: "11:30 AM", title: "Pool or beach club reset", copy: "Use a slower late morning stretch so the first day still feels easy and not agenda-driven." },
-              { time: "1:30 PM", title: "Lunch near the beach", copy: "Keep lunch steps from the sand so the day does not lose its vacation rhythm." },
-              { time: "5:00 PM", title: "Hotel Zone shoreline walk", copy: "Let the late afternoon bring one easy oceanfront stretch while the light is still doing the work." },
-              { time: "8:00 PM", title: "Dinner at RosaNegra", copy: "A slightly stronger first-night dinner helps the trip feel special without becoming formal or complicated." }
+              { time: "9:30 AM", title: "Museo Maya de Cancún", copy: "Kilometer 16.5 of Boulevard Kukulcán. The ticket includes the San Miguelito ruins.", closedDays: ["mon"] },
+              { time: "11:45 AM", title: "Zona Arqueológica El Rey", copy: "Kilometer 18. Small ruins full of iguanas, open from 8 AM to 5 PM every day." },
+              { time: "1:15 PM", title: "Lunch in the Hotel Zone (your choice)", copy: "Nothing is booked.", kind: "flexible" },
+              { time: "2:45 PM", title: "Afternoon at the beach", copy: "Nothing is booked.", kind: "flexible" },
+              { time: "7:00 PM", title: "Dinner at Lorenzillo's Cancún", copy: "Kilometer 10.5, over the lagoon. Known for lobster." }
             ]
           },
           {
-            title: "Isla Mujeres outing day",
-            rationale: "This is the one clear outing that should feel worth leaving the resort for.",
-            highlight: "Playa Norte + Isla Mujeres",
-            timeShape: "Planned, with room to breathe",
-            weather: "Keep the rest of the day light so the outing still feels enjoyable.",
-            itemTitle: "Isla Mujeres day + easy close",
-            itemBody: "Use one full outing day for Isla Mujeres, then return for a simpler evening back near the hotel.",
-            fit: "It balances resort ease with one memorable excursion instead of trying to cram in too many side trips.",
+            title: "Isla Mujeres",
+            rationale: "A short boat ride to a small island with clear water.",
+            highlight: "Isla Mujeres",
+            timeShape: "Reef park, island afternoon, easy evening",
+            weather: "Garrafón is closed on Mondays. Check the last boat back.",
+            itemTitle: "Garrafón Reef Natural Park",
+            itemBody: "Your named stops, in order: Garrafón Reef Natural Park. The rest of the day is free time.",
+            fit: "You spend the whole day on the island.",
             timeline: [
-              { time: "9:00 AM", title: "Ferry to Isla Mujeres", copy: "Commit the morning to the outing so the day has a clean shape from the start." },
-              { time: "11:00 AM", title: "Playa Norte or island-side continuation", copy: "Stay on the island for the next stretch instead of trying to bounce between too many mini-plans." },
-              { time: "1:00 PM", title: "Lunch near Playa Norte", copy: "Keep the middle of the day easy and beach-adjacent while you are already on the island." },
-              { time: "4:30 PM", title: "Return ferry and resort reset", copy: "Build in a real reset after the outing so the evening does not feel like it starts too late or too rushed." },
-              { time: "7:30 PM", title: "Dinner at El Fish Fritanga", copy: "A simpler dinner back in Cancun keeps the outing day from feeling longer than it needs to." }
+              { time: "10:00 AM", title: "Garrafón Reef Natural Park", copy: "At the south end of the island. Packages can include the boat from Cancún.", closedDays: ["mon"] },
+              { time: "1:30 PM", title: "Lunch on the island (your choice)", copy: "Nothing is booked.", kind: "flexible" },
+              { time: "3:00 PM", title: "Explore the island by golf cart", copy: "Or stay on the beach at the north end.", kind: "flexible" },
+              { time: "6:30 PM", title: "Dinner on the island or back in Cancún (your choice)", copy: "Nothing is booked.", kind: "flexible" }
             ]
           },
           {
-            title: "Resort day + dressed-up dinner",
-            rationale: "The final full day stays simple on purpose so the trip still feels like a real getaway.",
-            highlight: "Relaxed beach day + Puerto Madero Cancun",
-            timeShape: "Light, with one standout meal",
-            weather: "Protect the easy pace here instead of overbooking a final activity.",
-            itemTitle: "Beach time + Puerto Madero dinner",
-            itemBody: "Use most of the day for pool or beach time, then end with a more polished dinner that feels like the trip's nicer evening.",
-            fit: "It leaves the trip with a clear ending note without making the last full day feel busy.",
+            title: "El Meco, downtown and a floating party",
+            rationale: "Quiet ruins, a garden restaurant, and a night on painted boats.",
+            highlight: "Xoximilco",
+            timeShape: "Ruins, long lunch, beach, party boats",
+            weather: "Xoximilco does not run on Sundays or Mondays. Book it with transport.",
+            itemTitle: "Zona Arqueológica El Meco + La Habichuela + Xoximilco Cancún",
+            itemBody: "Your named stops, in order: Zona Arqueológica El Meco, lunch at La Habichuela and evening at Xoximilco Cancún. The rest of the day is free time.",
+            fit: "The beach time in the middle keeps the day easy.",
             timeline: [
-              { time: "9:30 AM", title: "Slow resort morning", copy: "Leave the morning deliberately open so the day stays restorative and vacation-like." },
-              { time: "12:00 PM", title: "Beach or pool afternoon", copy: "Keep the middle of the day easy and close to where you are staying." },
-              { time: "2:30 PM", title: "Spa, cabana, or long lunch pause", copy: "Use one softer indulgent stretch so the final full day feels intentional instead of empty." },
-              { time: "5:30 PM", title: "Sunset shoreline or marina pause", copy: "Give the day one scenic follow-through before dinner without turning it into another outing." },
-              { time: "8:00 PM", title: "Dinner at Puerto Madero Cancun", copy: "Use the evening for one more polished dinner instead of turning the final day into another outing." }
+              { time: "9:30 AM", title: "Zona Arqueológica El Meco", copy: "On the road to Punta Sam. Open from 8 AM to 4:30 PM every day." },
+              { time: "12:45 PM", title: "Lunch at La Habichuela", copy: "Calle Margaritas 25, downtown. Opens at 12:30 PM every day." },
+              { time: "2:45 PM", title: "Free afternoon at the beach", copy: "Nothing is booked.", kind: "flexible" },
+              { time: "7:00 PM", title: "Evening at Xoximilco Cancún", copy: "Boats, live music and dinner until 11 PM.", closedDays: ["sun","mon"] }
+            ]
+          },
+          {
+            title: "Beach, spa and a special dinner",
+            rationale: "A day to do very little, then the trip's big dinner.",
+            highlight: "Fantino",
+            timeShape: "Beach morning, spa, booked dinner",
+            weather: "Book the spa and the restaurant ahead, and check which nights Fantino is open.",
+            itemTitle: "NIZUC Spa by ESPA + Fantino",
+            itemBody: "Your named stops, in order: NIZUC Spa by ESPA and dinner at Fantino. The rest of the day is free time.",
+            fit: "There is nowhere to rush to.",
+            timeline: [
+              { time: "10:00 AM", title: "Morning at the beach", copy: "Nothing is booked.", kind: "flexible" },
+              { time: "12:30 PM", title: "Lunch by the sea (your choice)", copy: "Nothing is booked.", kind: "flexible" },
+              { time: "2:30 PM", title: "NIZUC Spa by ESPA", copy: "At Punta Nizuc. Open from 9 AM to 9 PM every day." },
+              { time: "5:00 PM", title: "Free time", copy: "Rest before dinner.", kind: "flexible" },
+              { time: "7:30 PM", title: "Dinner at Fantino", copy: "In the Kempinski Hotel. Mediterranean food; dress up a little." }
+            ]
+          },
+          {
+            title: "Last morning by the sea",
+            rationale: "A Mexican breakfast, a last swim, and time to pack.",
+            highlight: "El Café Mexicano",
+            timeShape: "Breakfast, beach, then time to pack",
+            weather: "Sargassum seaweed can wash up from spring to autumn; ask your hotel about the beach.",
+            itemTitle: "El Café Mexicano",
+            itemBody: "Your named stops, in order: breakfast at El Café Mexicano. The rest of the day is free time.",
+            fit: "There is nothing booked, so it is easy to stop early.",
+            timeline: [
+              { time: "8:30 AM", title: "Breakfast at El Café Mexicano", copy: "In the Kempinski Hotel. Opens at 7 AM every day." },
+              { time: "10:00 AM", title: "Last swim", copy: "Nothing is scheduled.", kind: "flexible" },
+              { time: "12:00 PM", title: "Pack and travel", copy: "Keep the rest of the day for checkout and the journey.", kind: "flexible" }
             ]
           }
         ],
@@ -2993,56 +3058,90 @@ window.HB_TRIP_HELPERS.getConcreteTripTemplates = function(city, areas) {
             ]
           }
         ],
+        // Rebuilt 2026-12-31 from places in the reviewed guide. "weather" holds closing days and booking notes.
         Mumbai: [
           {
-            title: "Colaba opening day",
-            rationale: "This gives Mumbai its clearest first-day identity by keeping the route elegant, central, and sea-facing.",
-            highlight: "Gateway of India + Marine Drive",
-            timeShape: "Classic South Mumbai day",
-            weather: "Stay on the south side first so the city feels iconic instead of traffic-defined.",
-            itemTitle: "Gateway morning + Marine Drive evening",
-            itemBody: "Use Colaba and the harbor first, keep lunch nearby, and let the evening drift toward the bay curve that makes Mumbai feel cinematic.",
-            fit: "It gives the trip a strong Mumbai opening without bouncing between districts too early.",
+            title: "The Gateway and the Fort",
+            rationale: "The city's grand waterfront, its great museum and an evening on Marine Drive.",
+            highlight: "Gateway of India",
+            timeShape: "Waterfront, museum, galleries, sunset",
+            weather: "Start early to beat the heat and the crowds.",
+            itemTitle: "Chhatrapati Shivaji Maharaj Vastu Sangrahalaya + Burma Burma + Jehangir Art Gallery",
+            itemBody: "Your named stops, in order: Chhatrapati Shivaji Maharaj Vastu Sangrahalaya, lunch at Burma Burma, Jehangir Art Gallery and dinner at Ziya. The rest of the day is free time.",
+            fit: "The daytime stops are all on foot.",
             timeline: [
-              { time: "9:00 AM", title: "Gateway of India + Taj waterfront", copy: "Start where the city feels immediately recognizable and easy to enter." },
-              { time: "11:30 AM", title: "Colaba Causeway walk", copy: "Let the district's texture carry the rest of the morning instead of forcing another jump." },
-              { time: "1:30 PM", title: "Lunch at Trishna", copy: "A landmark lunch gives the day a stronger middle than a generic break would." },
-              { time: "4:30 PM", title: "Art Deco or bayfront pause", copy: "Use one softer sea-facing continuation before sunset so the day feels more fully stitched together." },
-              { time: "6:30 PM", title: "Marine Drive sunset", copy: "Use the evening for one of the city's clearest public-view payoffs." }
+              { time: "9:00 AM", title: "See the Gateway of India", copy: "It stands by the water in Colaba and is free to visit.", kind: "flexible" },
+              { time: "10:30 AM", title: "Chhatrapati Shivaji Maharaj Vastu Sangrahalaya", copy: "The city's main museum, in Fort. We haven't been able to confirm its hours, so check before you go." },
+              { time: "1:00 PM", title: "Lunch at Burma Burma (Fort)", copy: "In Kothari House, Kala Ghoda. Lunch is until 3:30 PM, and 4 PM at weekends." },
+              { time: "2:45 PM", title: "Jehangir Art Gallery", copy: "161B Mahatma Gandhi Road. Several small shows at once." },
+              { time: "5:30 PM", title: "Sunset on Marine Drive", copy: "Nothing is scheduled.", kind: "flexible" },
+              { time: "7:00 PM", title: "Dinner at Ziya (The Oberoi)", copy: "At Nariman Point. Seatings at 7 PM and 9:30 PM; book ahead." }
             ]
           },
           {
-            title: "Fort + Kala Ghoda day",
-            rationale: "This keeps Mumbai cultural, walkable, and grounded in one of the city's most rewarding central stretches.",
-            highlight: "Kala Ghoda",
-            timeShape: "Walkable heritage-and-food day",
-            weather: "Build this one around close stops so the day feels textured rather than transfer-heavy.",
-            itemTitle: "Fort walk + Kala Ghoda lunch",
-            itemBody: "Use the Fort area and Kala Ghoda as the spine of the day, then keep the rest of the route inside the same historic pocket.",
-            fit: "It makes Mumbai feel richer and more local than only doing the obvious harbor icons.",
+            title: "Temples, a shrine and street snacks",
+            rationale: "Two of the city's great places of worship, then Gujarati snacks.",
+            highlight: "Haji Ali Dargah",
+            timeShape: "Temple morning, shrine, snacks, bar",
+            weather: "Dress modestly. The path to Haji Ali floods at high tide, so check the tide first. The temple is busiest on Tuesdays.",
+            itemTitle: "Shree Siddhivinayak Temple + Haji Ali Dargah + Swati Snacks",
+            itemBody: "Your named stops, in order: Shree Siddhivinayak Temple, Haji Ali Dargah, lunch at Swati Snacks and drinks at The Eau Bar. The rest of the day is free time.",
+            fit: "The day runs south down the coast.",
             timeline: [
-              { time: "9:30 AM", title: "Chhatrapati Shivaji Maharaj Terminus exterior + Fort walk", copy: "Start with the historic core while the streets still feel manageable." },
-              { time: "11:30 AM", title: "Kala Ghoda district", copy: "Let this district hold the midday because it gives the city its clearest cultural texture." },
-              { time: "1:30 PM", title: "Lunch at The Table", copy: "A stronger lunch keeps the day polished without breaking the neighborhood focus." },
-              { time: "3:30 PM", title: "Gallery or bookshop continuation", copy: "Use one quieter cultural follow-through so the district day lands with more texture before the close." },
-              { time: "5:30 PM", title: "Asiatic Library steps or Oval Maidan close", copy: "End with one calmer architectural note instead of stretching for another district." }
+              { time: "8:30 AM", title: "Shree Siddhivinayak Temple", copy: "In Prabhadevi. Open from early morning until late evening." },
+              { time: "10:45 AM", title: "Haji Ali Dargah", copy: "On an islet reached by a causeway. Open from 5:30 AM to 10 PM." },
+              { time: "12:45 PM", title: "Lunch at Swati Snacks (Tardeo)", copy: "Opens at 11:45 AM. Expect a short wait." },
+              { time: "2:30 PM", title: "Free afternoon", copy: "Rest, or shop in Colaba.", kind: "flexible" },
+              { time: "6:00 PM", title: "Drinks at The Eau Bar (The Oberoi)", copy: "Open from 5 PM to 1:30 AM, with a view of the bay." },
+              { time: "8:00 PM", title: "Dinner nearby (your choice)", copy: "Nothing is booked.", kind: "flexible" }
             ]
           },
           {
-            title: "Bandra + sea-link evening",
-            rationale: "This brings in Mumbai's more contemporary social side and gives the trip a different mood from South Mumbai.",
-            highlight: "Bandra waterfront",
-            timeShape: "Later-rhythm neighborhood day",
-            weather: "Let Bandra carry the route so the day stays social, local, and easier to enjoy.",
-            itemTitle: "Bandra cafes + sea-facing dinner",
-            itemBody: "Use Bandra for the easier daytime pace, then let the evening gather around the water and one stronger dinner.",
-            fit: "It rounds out the trip with a version of Mumbai that feels lived-in and current, not only historic.",
+            title: "The great pagoda and Bandra",
+            rationale: "A giant golden meditation hall north of the city, then an evening in Bandra.",
+            highlight: "Global Vipassana Pagoda",
+            timeShape: "Pagoda morning, Bandra afternoon, dinner",
+            weather: "The pagoda is far north, so allow about two hours each way. Dress modestly; you cannot bring food in.",
+            itemTitle: "Global Vipassana Pagoda + Hakkasan Mumbai",
+            itemBody: "Your named stops, in order: Global Vipassana Pagoda and dinner at Hakkasan Mumbai. The rest of the day is free time.",
+            fit: "You stop in Bandra on the way back.",
             timeline: [
-              { time: "9:30 AM", title: "Breakfast at Veronica's", copy: "Start with one of the city's stronger casual food moments and let the day build from there." },
-              { time: "12:00 PM", title: "Bandra lanes + Chapel Road", copy: "Keep the middle of the day neighborhood-led so the area has time to feel distinct." },
-              { time: "2:30 PM", title: "Cafe or boutique pause", copy: "Use one softer neighborhood continuation so the day does not jump too suddenly from lunch to the waterfront close." },
-              { time: "4:30 PM", title: "Bandra Fort and sea-link view", copy: "Use the late afternoon for the side of Mumbai that feels broad, breezy, and cinematic." },
-              { time: "8:00 PM", title: "Dinner at Pali Village Cafe", copy: "End with a dinner that matches the neighborhood's more relaxed, stylish mood." }
+              { time: "10:30 AM", title: "Global Vipassana Pagoda", copy: "In Gorai. Free, and open from 9 AM to 7 PM every day." },
+              { time: "1:30 PM", title: "Lunch on the way back (your choice)", copy: "Nothing is booked.", kind: "flexible" },
+              { time: "4:00 PM", title: "Walk around Bandra", copy: "Old lanes, street art and the seafront.", kind: "flexible" },
+              { time: "7:30 PM", title: "Dinner at Hakkasan Mumbai (Bandra)", copy: "On Waterfield Road. Dinner is from 7 PM to 1 AM every day." }
+            ]
+          },
+          {
+            title: "Art galleries and a special dinner",
+            rationale: "Contemporary galleries in Fort, a free afternoon, and the trip's big dinner.",
+            highlight: "Masque",
+            timeShape: "Galleries, free afternoon, booked dinner",
+            weather: "The galleries close on Sundays, and TARQ on Mondays too. Masque is closed on Mondays and takes a deposit.",
+            itemTitle: "Gallery Chemould Prescott Road + TARQ + Masque",
+            itemBody: "Your named stops, in order: Gallery Chemould Prescott Road, TARQ and dinner at Masque. The rest of the day is free time.",
+            fit: "The galleries are a few minutes apart on foot.",
+            timeline: [
+              { time: "11:00 AM", title: "Gallery Chemould Prescott Road", copy: "On the third floor of Queens Mansion. Open until 6 PM.", closedDays: ["sun"] },
+              { time: "12:15 PM", title: "TARQ", copy: "In KK (Navsari) Chambers on AK Nayak Marg. Opens at 11 AM.", closedDays: ["sun","mon"] },
+              { time: "1:15 PM", title: "Lunch in Fort (your choice)", copy: "Nothing is booked.", kind: "flexible" },
+              { time: "3:00 PM", title: "Free afternoon", copy: "Rest before dinner.", kind: "flexible" },
+              { time: "7:00 PM", title: "Dinner at Masque", copy: "In the old Laxmi Woollen Mills. A set tasting menu.", closedDays: ["mon"] }
+            ]
+          },
+          {
+            title: "Last morning on Marine Drive",
+            rationale: "Breakfast by the bay, a last walk, and time to pack.",
+            highlight: "Fenix",
+            timeShape: "Breakfast, sea walk, then time to pack",
+            weather: "Allow extra time for traffic on the way to the airport.",
+            itemTitle: "Fenix",
+            itemBody: "Your named stops, in order: breakfast at Fenix. The rest of the day is free time.",
+            fit: "There is nothing booked, so it is easy to stop early.",
+            timeline: [
+              { time: "8:30 AM", title: "Breakfast at Fenix (The Oberoi)", copy: "At Nariman Point. Opens at 6:30 AM." },
+              { time: "10:00 AM", title: "Last walk along the seafront", copy: "Nothing is scheduled.", kind: "flexible" },
+              { time: "12:00 PM", title: "Pack and travel", copy: "Keep the rest of the day for checkout and the journey.", kind: "flexible" }
             ]
           }
         ],
@@ -3133,109 +3232,174 @@ window.HB_TRIP_HELPERS.getConcreteTripTemplates = function(city, areas) {
             ]
           }
         ],
+        // Rebuilt 2026-12-31 from places in the reviewed guide. "weather" holds closing days and booking notes.
         "Abu Dhabi": [
           {
-            title: "Corniche opening day",
-            rationale: "This starts Abu Dhabi in its easiest waterfront zone, so the city feels calm and polished before the bigger landmarks arrive.",
-            highlight: "Corniche waterfront",
-            timeShape: "Waterfront day with a polished evening",
-            weather: "Open with the water side of the city so the scale feels comfortable instead of oversized.",
-            itemTitle: "Corniche walk + Emirates Palace evening",
-            itemBody: "Use the Corniche and one calmer cultural stop first, then keep the evening in the same polished part of the city.",
-            fit: "It gives the trip an unmistakably Abu Dhabi opening without overbuilding the first day.",
-            timeline: [
-              { time: "9:00 AM", title: "Coffee near the Corniche", copy: "A slower waterfront start helps Abu Dhabi feel composed instead of distant." },
-              { time: "10:30 AM", title: "Corniche walk + beach stretch", copy: "Use the morning for the city's easiest public-facing waterfront rhythm." },
-              { time: "1:00 PM", title: "Lunch at Niri Restaurant & Bar", copy: "A stronger lunch gives the middle of the day shape without forcing a long transfer." },
-              { time: "4:30 PM", title: "Qasr Al Watan area or waterfront pause", copy: "Use one polished afternoon continuation before the evening so the opening day feels fuller without becoming heavy." },
-              { time: "6:30 PM", title: "Emirates Palace area evening", copy: "Close in one of the city's most polished settings so the first full day lands clearly." }
-            ]
-          },
-          {
-            title: "Grand Mosque + Louvre day",
-            rationale: "These are the two biggest cultural anchors, and they work best when the whole day is built around them rather than padded with extras.",
+            title: "The Grand Mosque and the palace",
+            rationale: "The two great white buildings, and dinner by the sea.",
             highlight: "Sheikh Zayed Grand Mosque",
-            timeShape: "Signature-sight day with room to absorb it",
-            weather: "Start with the mosque early and let the museum carry the quieter second half of the day.",
-            itemTitle: "Grand Mosque + Louvre Abu Dhabi",
-            itemBody: "Use the mosque as the clear morning centerpiece, then ease the afternoon down through Louvre Abu Dhabi and a slower waterfront close.",
-            fit: "It covers the city's most expected essentials in a way that still feels refined and enjoyable.",
+            timeShape: "Mosque morning, palace afternoon, booked dinner",
+            weather: "Book a free mosque visit online. Cover your arms, legs and, for women, hair. It closes to visitors around Friday noon prayers.",
+            itemTitle: "Sheikh Zayed Grand Mosque + Qasr Al Watan + Hakkasan Abu Dhabi",
+            itemBody: "Your named stops, in order: Sheikh Zayed Grand Mosque, Qasr Al Watan and dinner at Hakkasan Abu Dhabi. The rest of the day is free time.",
+            fit: "The free middle of the day keeps you out of the heat.",
             timeline: [
-              { time: "8:30 AM", title: "Sheikh Zayed Grand Mosque", copy: "Go earlier so the scale and calm of the site can actually land." },
-              { time: "11:00 AM", title: "Mosque grounds continuation", copy: "Stay with the landmark long enough that the morning still feels spacious rather than quickly consumed." },
-              { time: "12:30 PM", title: "Lunch at Aptitude Cafe", copy: "Pause properly before the second major stop so the day does not start feeling monumental all the way through." },
-              { time: "2:30 PM", title: "Louvre Abu Dhabi", copy: "Use the afternoon for the cultural stretch that feels lighter, quieter, and more reflective." },
-              { time: "6:30 PM", title: "Mamsha Al Saadiyat evening walk", copy: "Finish by the water so the day softens after its two biggest landmarks." }
+              { time: "9:30 AM", title: "Sheikh Zayed Grand Mosque", copy: "Opens to visitors at 9 AM. Get your access pass online first." },
+              { time: "12:00 PM", title: "Lunch nearby (your choice)", copy: "Nothing is booked.", kind: "flexible" },
+              { time: "3:00 PM", title: "Qasr Al Watan", copy: "The working presidential palace. Tickets are for a set date." },
+              { time: "5:00 PM", title: "Walk along the Corniche", copy: "Nothing is scheduled.", kind: "flexible" },
+              { time: "7:30 PM", title: "Dinner at Hakkasan Abu Dhabi", copy: "In the Emirates Palace hotel. Dinner starts at 6 PM every day." }
             ]
           },
           {
-            title: "Saadiyat ease + Yas close",
-            rationale: "This gives the trip a more open, comfort-first day after the heavier signature sights.",
-            highlight: "Saadiyat shoreline",
-            timeShape: "Open daytime + stronger evening",
-            weather: "Let this be the easier day that protects energy and gives the city one more modern side.",
-            itemTitle: "Saadiyat morning + Yas dinner",
-            itemBody: "Use Saadiyat for a lighter, design-forward stretch, then finish on Yas Island if you want one more polished evening.",
-            fit: "It rounds out Abu Dhabi with breathing room instead of making every day compete with the grand landmarks.",
+            title: "The old fort and Emirati food",
+            rationale: "The city's oldest building, art next door, and lunch from an Emirati kitchen.",
+            highlight: "Qasr Al Hosn",
+            timeShape: "Fort, art center, Emirati lunch, island dinner",
+            weather: "The fort and the Cultural Foundation open at 2 PM on Fridays.",
+            itemTitle: "Qasr Al Hosn + Cultural Foundation + Erth",
+            itemBody: "Your named stops, in order: Qasr Al Hosn, Cultural Foundation, lunch at Erth and dinner at Zuma Abu Dhabi. The rest of the day is free time.",
+            fit: "The morning stops share one garden.",
             timeline: [
-              { time: "9:30 AM", title: "Slow Saadiyat morning", copy: "Protect an easier start so the day feels intentionally lighter, not thin." },
-              { time: "11:00 AM", title: "Beach or design-district continuation", copy: "Use one gentle continuation so the easier day still feels shaped and premium." },
-              { time: "12:30 PM", title: "Lunch at Raclette Brasserie & Cafe", copy: "Keep lunch in the same general zone so the relaxed pacing holds." },
-              { time: "4:30 PM", title: "Saadiyat Cultural District or beach time", copy: "Use the afternoon for one softer continuation rather than another major landmark push." },
-              { time: "7:30 PM", title: "Dinner on Yas Island", copy: "End with one cleaner modern-night finish if the trip still wants a final polished evening." }
+              { time: "10:00 AM", title: "Qasr Al Hosn", copy: "Open from 9 AM to 8 PM on most days.", closedDays: ["fri"], closedNote: "On Fridays it opens at 2 PM." },
+              { time: "11:30 AM", title: "Cultural Foundation", copy: "Next to the fort. Check what is on.", closedDays: ["fri"], closedNote: "On Fridays it opens at 2 PM." },
+              { time: "12:45 PM", title: "Lunch at Erth", copy: "Emirati cooking in the same grounds. Book online." },
+              { time: "2:30 PM", title: "Free afternoon", copy: "Nothing is booked.", kind: "flexible" },
+              { time: "7:00 PM", title: "Dinner at Zuma Abu Dhabi", copy: "On Al Maryah Island. Dinner starts at 6:30 PM every day." }
+            ]
+          },
+          {
+            title: "Saadiyat Island",
+            rationale: "A great museum under a silver dome, then the beach.",
+            highlight: "Louvre Abu Dhabi",
+            timeShape: "Museum morning, beach afternoon, beach bar",
+            weather: "Bring swimwear and sun protection.",
+            itemTitle: "Louvre Abu Dhabi + Pickl + Buddha-Bar Beach",
+            itemBody: "Your named stops, in order: Louvre Abu Dhabi, lunch at Pickl and drinks at Buddha-Bar Beach. The rest of the day is free time.",
+            fit: "The day stays on one island.",
+            timeline: [
+              { time: "10:00 AM", title: "Louvre Abu Dhabi", copy: "On Saadiyat Island. Book on its official site. We haven't been able to confirm its hours, so check before you go." },
+              { time: "1:00 PM", title: "Lunch at Pickl (Mamsha Soul Beach)", copy: "Burgers by the beach, from 11 AM to midnight." },
+              { time: "2:30 PM", title: "Afternoon at the beach", copy: "Nothing is booked.", kind: "flexible" },
+              { time: "6:00 PM", title: "Drinks at Buddha-Bar Beach (St. Regis Saadiyat Island)", copy: "Open from 1 PM to 1 AM every day. Dress smart casual." },
+              { time: "8:00 PM", title: "Dinner on the island (your choice)", copy: "Nothing is booked.", kind: "flexible" }
+            ]
+          },
+          {
+            title: "Mangroves and a special dinner",
+            rationale: "A quiet boardwalk early, a free afternoon, and the trip's big dinner.",
+            highlight: "99 Sushi Bar",
+            timeShape: "Mangrove morning, free afternoon, booked dinner",
+            weather: "Go early; there is little shade on the boardwalk. Kayak tours need booking.",
+            itemTitle: "Jubail Mangrove Park + 99 Sushi Bar Abu Dhabi",
+            itemBody: "Your named stops, in order: Jubail Mangrove Park and dinner at 99 Sushi Bar Abu Dhabi. The rest of the day is free time.",
+            fit: "You are back in the city before the heat.",
+            timeline: [
+              { time: "8:30 AM", title: "Jubail Mangrove Park", copy: "On Jubail Island. Opens at 7 AM." },
+              { time: "12:00 PM", title: "Lunch back in the city (your choice)", copy: "Nothing is booked.", kind: "flexible" },
+              { time: "2:00 PM", title: "Free afternoon", copy: "Rest before dinner.", kind: "flexible" },
+              { time: "7:00 PM", title: "Dinner at 99 Sushi Bar Abu Dhabi", copy: "By the Four Seasons on Al Maryah Island. Dinner starts at 7 PM every day." }
+            ]
+          },
+          {
+            title: "Last morning on Yas Island",
+            rationale: "An Emirati breakfast, a little shopping, and time to pack.",
+            highlight: "Al Fanar",
+            timeShape: "Breakfast, shopping, then time to pack",
+            weather: "Yas Island is close to the airport.",
+            itemTitle: "Al Fanar",
+            itemBody: "Your named stops, in order: breakfast at Al Fanar. The rest of the day is free time.",
+            fit: "It is all in one mall, so it is easy to stop early.",
+            timeline: [
+              { time: "9:30 AM", title: "Breakfast at Al Fanar (Yas Mall)", copy: "Emirati food from 9 AM to 10 PM every day." },
+              { time: "10:45 AM", title: "Shopping in Yas Mall", copy: "Nothing is scheduled.", kind: "flexible" },
+              { time: "12:30 PM", title: "Pack and travel", copy: "Keep the rest of the day for checkout and the journey.", kind: "flexible" }
             ]
           }
         ],
+        // Rebuilt 2026-12-31 from places in the reviewed guide. "weather" holds closing days and booking notes.
         Doha: [
           {
-            title: "Souq opening day",
-            rationale: "This opens Doha with one of its clearest cultural anchors, then lets the waterfront carry the easier evening rhythm.",
-            highlight: "Souq Waqif + Corniche",
-            timeShape: "Cultural morning with a polished evening",
-            weather: "Keep the first full day central so Doha feels cohesive and comfortable right away.",
-            itemTitle: "Souq Waqif + Corniche evening",
-            itemBody: "Use the souq and nearby museum zone first, then let the evening settle into the Corniche and one stronger dinner.",
-            fit: "It gives Doha both tradition and polish without making the day feel stretched across the city.",
-            timeline: [
-              { time: "9:00 AM", title: "Coffee near Souq Waqif", copy: "Start close to the old core so the day feels grounded instead of abstract." },
-              { time: "10:30 AM", title: "Souq Waqif walk", copy: "Let the market lanes and atmosphere carry the first half of the day without trying to force too much more." },
-              { time: "1:00 PM", title: "Lunch at Parisa", copy: "A destination meal inside the souq helps the district feel like a full chapter of the trip." },
-              { time: "4:30 PM", title: "Souq courtyard or museum-side pause", copy: "Use one calmer continuation before the waterfront shift so the day does not jump too abruptly into the evening." },
-              { time: "6:30 PM", title: "Corniche walk + skyline view", copy: "Finish with the version of Doha that feels broader, cleaner, and more waterfront-led." }
-            ]
-          },
-          {
-            title: "MIA + Msheireb day",
-            rationale: "This gives Doha a cleaner museum-and-design day that stays compact and easy to enjoy.",
+            title: "Islamic art and Souq Waqif",
+            rationale: "A museum rising from the water, its park, and the old market at night.",
             highlight: "Museum of Islamic Art",
-            timeShape: "Balanced cultural day",
-            weather: "Keep the route central and indoor-friendly so the day stays polished instead of draining.",
-            itemTitle: "Museum of Islamic Art + Msheireb",
-            itemBody: "Use the museum as the clear anchor, then shift into Msheireb for a more contemporary neighborhood follow-through.",
-            fit: "It helps Doha feel more layered than skyline and resort polish alone.",
+            timeShape: "Museum, waterfront park, souq evening",
+            weather: "The museum is closed on Wednesdays and opens at 1:30 PM on Fridays.",
+            itemTitle: "Museum of Islamic Art + MIA Park",
+            itemBody: "Your named stops, in order: Museum of Islamic Art and MIA Park. The rest of the day is free time.",
+            fit: "The souq is a walk from the museum.",
             timeline: [
-              { time: "9:30 AM", title: "Museum of Islamic Art", copy: "Start with the city's strongest cultural anchor while the day still feels fresh and focused." },
-              { time: "11:30 AM", title: "Museum park or waterfront continuation", copy: "Stay with the museum side a little longer so the cultural morning feels complete before lunch." },
-              { time: "12:30 PM", title: "Lunch at Jiwan", copy: "A stronger lunch keeps the day elevated and still geographically clean." },
-              { time: "3:30 PM", title: "Msheireb Downtown walk", copy: "Use the afternoon for a different kind of city texture without losing the compact day shape." },
-              { time: "7:00 PM", title: "Dinner in Msheireb", copy: "Keep the evening close so the day ends polished rather than overextended." }
+              { time: "9:30 AM", title: "Museum of Islamic Art", copy: "On the Corniche. Open until 7 PM, and until 9 PM on Thursdays.", closedDays: ["wed","fri"], closedNote: "Closed on Wednesdays, and opens at 1:30 PM on Fridays." },
+              { time: "12:00 PM", title: "MIA Park", copy: "Lawns by the water with a view of the skyline. Always open." },
+              { time: "1:00 PM", title: "Lunch nearby (your choice)", copy: "Nothing is booked.", kind: "flexible" },
+              { time: "2:30 PM", title: "Free afternoon", copy: "Rest out of the heat.", kind: "flexible" },
+              { time: "5:00 PM", title: "Explore Souq Waqif", copy: "Spices, birds and cafés. It is liveliest after dark.", kind: "flexible" },
+              { time: "7:00 PM", title: "Dinner in the souq (your choice)", copy: "Nothing is booked.", kind: "flexible" }
             ]
           },
           {
-            title: "Pearl side + quieter close",
-            rationale: "This gives the trip a more open, comfort-first day after the stronger cultural anchors.",
-            highlight: "The Pearl waterfront",
-            timeShape: "Lighter day with one clear mood",
-            weather: "Let this be the easier day that protects energy and leans into Doha's polished seaside side.",
-            itemTitle: "The Pearl + Katara close",
-            itemBody: "Use the waterfront and a gentler lunch stretch first, then finish with one nearby cultural or evening stop instead of another major push.",
-            fit: "It rounds out the trip with breathing room and a more lifestyle-driven version of Doha.",
+            title: "The National Museum",
+            rationale: "Qatar's story in a building shaped like a desert rose, and lunch above it.",
+            highlight: "National Museum of Qatar",
+            timeShape: "Museum, long lunch, new downtown",
+            weather: "The museum and Jiwan are closed on Tuesdays. The museum opens at 1:30 PM on Fridays.",
+            itemTitle: "National Museum of Qatar + Jiwan + EL&N Deli & Bakery",
+            itemBody: "Your named stops, in order: National Museum of Qatar, lunch at Jiwan and coffee at EL&N Deli & Bakery. The rest of the day is free time.",
+            fit: "Lunch is on the museum's top floor.",
             timeline: [
-              { time: "9:30 AM", title: "Slow morning at The Pearl", copy: "Start a little later on purpose so the day feels like a softer follow-through, not a thinner copy of the others." },
-              { time: "11:00 AM", title: "Marina-side continuation", copy: "Use one easy waterfront continuation so the lighter day still feels intentional and complete." },
-              { time: "12:30 PM", title: "Lunch on the marina", copy: "Keep the middle of the day easy and scenic rather than overly programmed." },
-              { time: "4:00 PM", title: "Katara Cultural Village", copy: "Add one nearby cultural stop that still belongs to the same side of the city." },
-              { time: "7:30 PM", title: "Waterfront dinner close", copy: "Finish with a polished evening that keeps the city feeling composed and easy to enjoy." }
+              { time: "10:00 AM", title: "National Museum of Qatar", copy: "On Museum Park Street. Opens at 9 AM on most days.", closedDays: ["tue","fri"], closedNote: "Closed on Tuesdays, and opens at 1:30 PM on Fridays." },
+              { time: "12:45 PM", title: "Lunch at Jiwan", copy: "On the fourth floor. Qatari dishes to share; reserve online.", closedDays: ["tue"] },
+              { time: "3:00 PM", title: "Walk around Msheireb", copy: "The new downtown, with shaded streets and a tram.", kind: "flexible" },
+              { time: "4:30 PM", title: "Coffee at EL&N Deli & Bakery (Msheireb)", copy: "On Wadi Msheireb Street. Open from 9 AM to midnight every day." },
+              { time: "7:00 PM", title: "Dinner in Msheireb (your choice)", copy: "Nothing is booked.", kind: "flexible" }
+            ]
+          },
+          {
+            title: "Education City",
+            rationale: "A spectacular library and modern Arab art, a metro ride from the center.",
+            highlight: "Qatar National Library",
+            timeShape: "Library, museum, waterfront evening",
+            weather: "Mathaf is closed on Mondays. On Fridays the library opens at 4 PM and Mathaf at 1:30 PM.",
+            itemTitle: "Qatar National Library + Mathaf: Arab Museum of Modern Art",
+            itemBody: "Your named stops, in order: Qatar National Library and Mathaf: Arab Museum of Modern Art. The rest of the day is free time.",
+            fit: "The metro takes you most of the way.",
+            timeline: [
+              { time: "10:00 AM", title: "Qatar National Library", copy: "At the Green Line station of the same name. Opens at 8 AM on most days.", closedDays: ["fri"], closedNote: "On Fridays it opens at 4 PM." },
+              { time: "12:00 PM", title: "Lunch in Education City (your choice)", copy: "Nothing is booked.", kind: "flexible" },
+              { time: "1:30 PM", title: "Mathaf: Arab Museum of Modern Art", copy: "Open until 7 PM, and until 9 PM on Thursdays.", closedDays: ["mon"] },
+              { time: "4:30 PM", title: "Evening at Katara or The Pearl", copy: "Both are on the waterfront.", kind: "flexible" },
+              { time: "7:00 PM", title: "Dinner by the water (your choice)", copy: "Nothing is booked.", kind: "flexible" }
+            ]
+          },
+          {
+            title: "Desert or beach, and a special dinner",
+            rationale: "A free morning outdoors and the trip's big dinner in West Bay.",
+            highlight: "Hakkasan Doha",
+            timeShape: "Outdoor morning, long lunch, booked dinner",
+            weather: "Book any desert trip with a licensed operator. Dress smart casual for dinner.",
+            itemTitle: "Spice Market + Hakkasan Doha",
+            itemBody: "Your named stops, in order: lunch at Spice Market and dinner at Hakkasan Doha. The rest of the day is free time.",
+            fit: "This day suits a Friday, when the museums open late.",
+            timeline: [
+              { time: "8:00 AM", title: "Desert drive or a morning at the beach", copy: "Nothing is booked.", kind: "flexible" },
+              { time: "1:00 PM", title: "Lunch at Spice Market (W Doha)", copy: "In West Bay. Asian food from noon every day." },
+              { time: "2:30 PM", title: "Free afternoon", copy: "Rest before dinner.", kind: "flexible" },
+              { time: "7:00 PM", title: "Dinner at Hakkasan Doha", copy: "At The St. Regis. Cantonese food; dinner is served every evening." }
+            ]
+          },
+          {
+            title: "Last morning in West Bay",
+            rationale: "A slow breakfast, a last walk, and time to pack.",
+            highlight: "Sarab Lounge",
+            timeShape: "Breakfast, short walk, then time to pack",
+            weather: "The airport is a short drive from the center.",
+            itemTitle: "Sarab Lounge",
+            itemBody: "Your named stops, in order: breakfast at Sarab Lounge. The rest of the day is free time.",
+            fit: "There is nothing booked, so it is easy to stop early.",
+            timeline: [
+              { time: "9:00 AM", title: "Breakfast at Sarab Lounge (The St. Regis Doha)", copy: "Open from 7 AM to midnight every day." },
+              { time: "10:30 AM", title: "Last walk on the Corniche", copy: "Nothing is scheduled.", kind: "flexible" },
+              { time: "12:00 PM", title: "Pack and travel", copy: "Keep the rest of the day for checkout and the journey.", kind: "flexible" }
             ]
           }
         ],
@@ -3292,111 +3456,175 @@ window.HB_TRIP_HELPERS.getConcreteTripTemplates = function(city, areas) {
             ]
           }
         ],
+        // Rebuilt 2026-12-31 from places in the reviewed guide. "weather" holds closing days and booking notes.
         Jerusalem: [
           {
-            title: "Old City opening day",
-            rationale: "Jerusalem feels strongest when the Old City gets a dedicated day instead of being squeezed between unrelated stops.",
-            highlight: "Old City walls + core sites",
-            timeShape: "Historic day with a measured pace",
-            weather: "Start earlier and keep the route contained because this part of the city carries more emotional and physical weight than it first seems.",
-            itemTitle: "Old City walk + Mamilla evening",
-            itemBody: "Use the morning for the Old City, keep lunch nearby, and let the evening soften into Mamilla so the day lands clearly instead of heavily.",
-            fit: "It gives Jerusalem its clearest identity without forcing the entire trip to stay at one intensity level.",
+            title: "The Old City",
+            rationale: "The holiest places and busiest lanes, with a rooftop café in the middle.",
+            highlight: "Western Wall",
+            timeShape: "Wall, market lanes, café, abbey, booked dinner",
+            weather: "Cover your shoulders and knees. The Eucalyptus is closed on Fridays and Saturdays. Check the security situation before you travel.",
+            itemTitle: "Western Wall + Austrian Hospice Café Triest + Dormition Abbey",
+            itemBody: "Your named stops, in order: Western Wall, lunch at Austrian Hospice Café Triest, Dormition Abbey and dinner at The Eucalyptus. The rest of the day is free time.",
+            fit: "Everything is inside or just beside the walls.",
             timeline: [
-              { time: "8:30 AM", title: "Jaffa Gate + Old City start", copy: "Go early so the city still feels spacious enough to absorb and not only navigate." },
-              { time: "11:30 AM", title: "Old City route", copy: "Let one contained historic stretch be enough instead of trying to pair it with another distant district." },
-              { time: "1:30 PM", title: "Lunch near Mamilla", copy: "Use lunch to give the day a pause before deciding whether you want a quieter afternoon." },
-              { time: "4:30 PM", title: "Lookout or quieter lane pause", copy: "Use one softer continuation before the evening so the day lands with a little more room and reflection." },
-              { time: "6:30 PM", title: "Mamilla evening walk", copy: "Finish somewhere calmer and more open so the day can settle before night." }
+              { time: "9:00 AM", title: "Western Wall", copy: "The plaza is open day and night, every day. The tunnels need a booking." },
+              { time: "10:30 AM", title: "Walk the Old City lanes", copy: "See the markets and the Church of the Holy Sepulchre.", kind: "flexible" },
+              { time: "12:30 PM", title: "Lunch at Austrian Hospice Café Triest", copy: "Via Dolorosa 37. Go up to the roof for the view." },
+              { time: "2:45 PM", title: "Dormition Abbey", copy: "On Mount Zion. The church is open until 5 PM." },
+              { time: "4:00 PM", title: "Free time", copy: "Rest before dinner.", kind: "flexible" },
+              { time: "6:30 PM", title: "Dinner at The Eucalyptus", copy: "Near the Old City walls. Reservation required.", closedDays: ["fri","sat"] }
             ]
           },
           {
-            title: "Machane Yehuda + central city day",
-            rationale: "This gives Jerusalem a more contemporary local rhythm and prevents the trip from feeling only monumental.",
-            highlight: "Machane Yehuda Market",
-            timeShape: "Food-led city day",
-            weather: "Keep the route local and walkable so the market and city texture can carry the day naturally.",
-            itemTitle: "Machane Yehuda + central neighborhoods",
-            itemBody: "Use the market as the anchor, then let the surrounding streets and one calmer cultural stop shape the rest of the day.",
-            fit: "It rounds out Jerusalem with a more lived-in version of the city, not only the historic-core experience.",
+            title: "The Mount of Olives",
+            rationale: "Gardens and churches across the valley, and an easy afternoon.",
+            highlight: "Gethsemane",
+            timeShape: "Garden morning, viewpoint, long lunch, café dinner",
+            weather: "Go early for the light and the quiet. This day works well on a Saturday, when much of the city is closed.",
+            itemTitle: "Basilica of the Agony + Notre Dame Center Bistro + Talbiye",
+            itemBody: "Your named stops, in order: Basilica of the Agony, lunch at Notre Dame Center Bistro and dinner at Talbiye. The rest of the day is free time.",
+            fit: "You walk down the hill and come back up by taxi.",
             timeline: [
-              { time: "9:30 AM", title: "Coffee near Machane Yehuda", copy: "Start with a more local morning rhythm before the market gets busier." },
-              { time: "11:00 AM", title: "Machane Yehuda Market", copy: "Let food and neighborhood texture become the point of the day, not just a break between sights." },
-              { time: "1:30 PM", title: "Lunch in the market district", copy: "Stay rooted nearby so the whole day still feels cohesive." },
-              { time: "4:00 PM", title: "Central city bookshop or street pause", copy: "Use one easier follow-through before evening so the market day does not taper off too suddenly." },
-              { time: "5:30 PM", title: "Central city stroll", copy: "Use the late afternoon for an easier, more open-ended follow-through instead of another heavy site." },
-              { time: "7:30 PM", title: "Dinner near the market quarter", copy: "Finish with one more local evening so the day closes on food and city texture, not just a slow fade-out." }
+              { time: "8:30 AM", title: "Basilica of the Agony (Gethsemane)", copy: "At the foot of the Mount of Olives. Opens at 8 AM." },
+              { time: "10:00 AM", title: "Walk or ride up the Mount of Olives", copy: "The best view of the Old City is from the top.", kind: "flexible" },
+              { time: "12:30 PM", title: "Lunch at Notre Dame Center Bistro", copy: "HaTsanhanim 3. Open from noon to 9 PM every day." },
+              { time: "2:30 PM", title: "Free afternoon", copy: "Nothing is booked.", kind: "flexible" },
+              { time: "6:30 PM", title: "Dinner at Talbiye", copy: "Chopin Street 5, by the Jerusalem Theatre. Open until midnight every day." }
             ]
           },
           {
-            title: "Mount of Olives side + slower close",
-            rationale: "This gives the trip one broader perspective day without making every hour feel monumental.",
-            highlight: "Mount of Olives viewpoint",
-            timeShape: "Scenic historic day with room to exhale",
-            weather: "Do the viewpoint earlier and keep the later hours lighter so the day feels thoughtful, not overloaded.",
-            itemTitle: "Mount of Olives + German Colony evening",
-            itemBody: "Use the morning for the wider Jerusalem panorama, then let the rest of the day ease into a gentler neighborhood finish.",
-            fit: "It adds one more memorable city-scale moment while still protecting the trip from becoming too heavy end to end.",
+            title: "The museums on the hill",
+            rationale: "The Dead Sea Scrolls and the ancient Near East, then the city's liveliest kitchen.",
+            highlight: "Israel Museum",
+            timeShape: "Two museums, booked dinner",
+            weather: "Bible Lands Museum is closed on Saturdays and closes at 2 PM on Fridays. Machneyuda closes on Friday afternoon.",
+            itemTitle: "Israel Museum + Bible Lands Museum + Machneyuda",
+            itemBody: "Your named stops, in order: Israel Museum, Bible Lands Museum and dinner at Machneyuda. The rest of the day is free time.",
+            fit: "The two museums are across the road from each other.",
             timeline: [
-              { time: "9:00 AM", title: "Mount of Olives viewpoint", copy: "Start with the broader city perspective before the day grows warmer and busier." },
-              { time: "11:30 AM", title: "Garden of Gethsemane or nearby historic walk", copy: "Add one close continuation that still belongs to the same side of the city." },
-              { time: "1:30 PM", title: "Lunch near central Jerusalem", copy: "Reset properly before the day shifts into its gentler final mood." },
-              { time: "4:30 PM", title: "Quiet overlook or lane-side pause", copy: "Use the afternoon for one smaller reflective continuation instead of letting the day drop away too quickly after lunch." },
-              { time: "7:00 PM", title: "German Colony dinner", copy: "End in a calmer neighborhood so the trip leaves space for warmth and ease too." }
+              { time: "10:00 AM", title: "Israel Museum", copy: "On Museum Row. Allow the whole morning. We haven't been able to confirm its hours, so check before you go." },
+              { time: "12:45 PM", title: "Lunch at the museum (your choice)", copy: "Nothing is booked.", kind: "flexible" },
+              { time: "2:00 PM", title: "Bible Lands Museum", copy: "21 Shmuel Stefan Wise Street. Open until 5 PM, and until 9 PM on Wednesdays.", closedDays: ["fri","sat"], closedNote: "Closed on Saturdays, and closes at 2 PM on Fridays." },
+              { time: "4:30 PM", title: "Free time", copy: "Nothing is booked.", kind: "flexible" },
+              { time: "7:00 PM", title: "Dinner at Machneyuda", copy: "Beit Ya'akov 10, by the market. Book ahead online.", closedDays: ["fri","sat"], closedNote: "Closes on Friday afternoon and reopens after dark on Saturday." }
+            ]
+          },
+          {
+            title: "The Botanical Gardens and a special dinner",
+            rationale: "A calm morning among the trees and the trip's big dinner above the Old City.",
+            highlight: "Notre Dame Center Rooftop",
+            timeShape: "Garden morning, free afternoon, rooftop dinner",
+            weather: "The rooftop restaurant is closed on Sundays and Mondays, and the garden café on Saturdays.",
+            itemTitle: "Jerusalem Botanical Gardens + Caffit + Notre Dame Center Rooftop Restaurant",
+            itemBody: "Your named stops, in order: Jerusalem Botanical Gardens, lunch at Caffit and dinner at Notre Dame Center Rooftop Restaurant. The rest of the day is free time.",
+            fit: "The free afternoon leaves energy for the evening.",
+            timeline: [
+              { time: "10:00 AM", title: "Jerusalem Botanical Gardens", copy: "Yehuda Burla 1. Opens at 9 AM every day." },
+              { time: "12:15 PM", title: "Lunch at Caffit (Botanical Garden)", copy: "By the lake. Closes at 3 PM on Fridays.", closedDays: ["sat"] },
+              { time: "2:30 PM", title: "Free afternoon", copy: "Rest before dinner.", kind: "flexible" },
+              { time: "5:30 PM", title: "Dinner at Notre Dame Center Rooftop Restaurant", copy: "HaTsanhanim 3. Go before sunset; reservations recommended.", closedDays: ["sun","mon"] }
+            ]
+          },
+          {
+            title: "Last morning in the German Colony",
+            rationale: "A long café breakfast, a last walk, and time to pack.",
+            highlight: "Caffit",
+            timeShape: "Café, short walk, then time to pack",
+            weather: "The café is closed on Saturday mornings. Trains and most buses stop for Shabbat, so plan your trip to the airport.",
+            itemTitle: "Caffit",
+            itemBody: "Your named stops, in order: breakfast at Caffit. The rest of the day is free time.",
+            fit: "There is nothing booked, so it is easy to stop early.",
+            timeline: [
+              { time: "9:00 AM", title: "Breakfast at Caffit (German Colony)", copy: "Emek Refaim 36. Opens at 7:30 AM.", closedDays: ["sat"], closedNote: "Closed on Saturdays until evening." },
+              { time: "10:30 AM", title: "Last walk along Emek Refaim", copy: "Nothing is scheduled.", kind: "flexible" },
+              { time: "12:00 PM", title: "Pack and travel", copy: "Keep the rest of the day for checkout and the journey.", kind: "flexible" }
             ]
           }
         ],
+        // Rebuilt 2026-12-31 from places in the reviewed guide. "weather" holds closing days and booking notes.
         "Tel Aviv": [
           {
-            title: "Neve Tzedek opening day",
-            rationale: "Tel Aviv starts best when the first day stays neighborhood-led, walkable, and warm rather than trying to compete with the whole city at once.",
-            highlight: "Neve Tzedek",
-            timeShape: "Neighborhood day with a beach close",
-            weather: "Keep the opening day rooted in one walkable district so Tel Aviv feels stylish and easy instead of broad and traffic-heavy.",
-            itemTitle: "Neve Tzedek walk + beach evening",
-            itemBody: "Use the morning for Neve Tzedek, slow the middle down over lunch, then let the evening widen toward the water.",
-            fit: "It opens Tel Aviv with character, food, and beach energy without overscheduling the first day.",
+            title: "Art and the White City",
+            rationale: "The main art museum, a market lunch and Bauhaus streets.",
+            highlight: "Tel Aviv Museum of Art",
+            timeShape: "Museum morning, market lunch, architecture walk",
+            weather: "The museum is closed on Sundays and closes at 2 PM on Fridays. Check the security situation before you travel.",
+            itemTitle: "Tel Aviv Museum of Art + Sarona Market + Shila",
+            itemBody: "Your named stops, in order: Tel Aviv Museum of Art, lunch at Sarona Market and dinner at Shila. The rest of the day is free time.",
+            fit: "The day moves on foot from the museum to the boulevards.",
             timeline: [
-              { time: "9:30 AM", title: "Cafe start in Neve Tzedek", copy: "Begin with a slower neighborhood rhythm so the city feels inviting right away." },
-              { time: "11:00 AM", title: "Neve Tzedek walking stretch", copy: "Let one district carry the late morning instead of trying to sample everything." },
-              { time: "1:30 PM", title: "Long lunch at Dallal", copy: "Use lunch to keep the day warm and social rather than rushed." },
-              { time: "4:00 PM", title: "Gallery or side-street pause", copy: "Use one softer neighborhood continuation before the beach shift so the day feels shaped and not purely transitional." },
-              { time: "5:00 PM", title: "Beach or promenade close", copy: "Use the later hours to shift naturally toward the water." },
-              { time: "8:00 PM", title: "Dinner at Manta Ray", copy: "Finish with a stronger evening that still feels effortless." }
+              { time: "10:00 AM", title: "Tel Aviv Museum of Art", copy: "27 Shaul HaMelech Boulevard. Last entry is an hour before closing.", closedDays: ["sun"] },
+              { time: "12:45 PM", title: "Lunch at Sarona Market", copy: "Kalman Magen 3. An indoor food hall; check its hours on Fridays and Saturdays." },
+              { time: "2:30 PM", title: "Walk Rothschild Boulevard", copy: "Look for the white Bauhaus buildings.", kind: "flexible" },
+              { time: "7:00 PM", title: "Dinner at Shila", copy: "Montefiore 9. Open from 6 PM to midnight every day; book online." }
             ]
           },
           {
-            title: "Rothschild and city rhythm day",
-            rationale: "This gives Tel Aviv one fuller urban day where design, food, and city texture lead instead of beach time alone.",
-            highlight: "Rothschild Boulevard",
-            timeShape: "Urban day with a polished pace",
-            weather: "Let Rothschild and one nearby continuation shape the route so the city feels cohesive and not over-spread.",
-            itemTitle: "Rothschild morning + central dinner",
-            itemBody: "Build the day around the boulevard, one long lunch, and a nearby evening close rather than too many separate crossings.",
-            fit: "It shows Tel Aviv's more urban, design-forward side without losing the easy pace that makes it appealing.",
+            title: "Old Jaffa and the sea",
+            rationale: "Stone lanes, a house full of art and the long beach path back.",
+            highlight: "Old Jaffa",
+            timeShape: "Port morning, museum, seaside walk",
+            weather: "This day works well on any day of the week.",
+            itemTitle: "Ilana Goor Museum",
+            itemBody: "Your named stops, in order: Ilana Goor Museum. The rest of the day is free time.",
+            fit: "You walk one way along the sea.",
             timeline: [
-              { time: "9:30 AM", title: "Rothschild start", copy: "Begin in one clear central zone so the city feels more readable." },
-              { time: "12:00 PM", title: "Cafe and boulevard continuation", copy: "Let the district itself be the reason for the day." },
-              { time: "2:00 PM", title: "Long lunch at HaBasta", copy: "Use lunch to keep the city day generous and enjoyable." },
-              { time: "5:00 PM", title: "Easy market or gallery follow-through", copy: "Choose one practical continuation that still belongs to the same side of town." },
-              { time: "8:00 PM", title: "Dinner at North Abraxas", copy: "End without widening the route into a more complicated evening." }
+              { time: "9:30 AM", title: "Explore Old Jaffa and the port", copy: "Nothing is scheduled.", kind: "flexible" },
+              { time: "11:00 AM", title: "Ilana Goor Museum", copy: "Mazal Dagim 4. Open from 10 AM every day, until 4 PM or 2 PM on Fridays." },
+              { time: "1:00 PM", title: "Lunch in Jaffa (your choice)", copy: "Nothing is booked.", kind: "flexible" },
+              { time: "2:30 PM", title: "Walk or cycle along the beach", copy: "Nothing is booked.", kind: "flexible" },
+              { time: "7:00 PM", title: "Dinner by the sea (your choice)", copy: "Nothing is booked.", kind: "flexible" }
             ]
           },
           {
-            title: "Jaffa and softer close",
-            rationale: "A final Jaffa day rounds out Tel Aviv with older texture and a slightly slower waterfront rhythm.",
-            highlight: "Jaffa",
-            timeShape: "Historic waterfront day with room to wander",
-            weather: "Use Jaffa and the port-side stretch as enough for the day instead of forcing more citywide movement.",
-            itemTitle: "Jaffa morning + long final dinner",
-            itemBody: "Let the older waterfront side shape the final day through one scenic walk, a slower meal, and a softer evening.",
-            fit: "It rounds out Tel Aviv with contrast and atmosphere rather than one more modern-city loop.",
+            title: "Neve Tzedek",
+            rationale: "The oldest neighborhood: two painters' houses, a slow lunch and dance at night.",
+            highlight: "Nahum Gutman Museum",
+            timeShape: "Two small museums, long lunch, dance",
+            weather: "Both museums are closed on Sundays. Check what is on at Suzanne Dellal and book ahead.",
+            itemTitle: "Nahum Gutman Museum + Rubin Museum + Cafe Noir",
+            itemBody: "Your named stops, in order: Nahum Gutman Museum, Rubin Museum, lunch at Cafe Noir and Suzanne Dellal Centre. The rest of the day is free time.",
+            fit: "The stops are a walk apart.",
             timeline: [
-              { time: "9:30 AM", title: "Jaffa old-town start", copy: "Begin where the city feels more textured and scenic from the first hour." },
-              { time: "11:00 AM", title: "Port market or lane continuation", copy: "Stay with Jaffa a little longer so the older waterfront side feels fully developed before lunch." },
-              { time: "12:30 PM", title: "Lunch at Puaa", copy: "Stay local so the district truly gets to define the day." },
-              { time: "4:00 PM", title: "Port or promenade continuation", copy: "Use the afternoon for one easy waterfront extension." },
-              { time: "8:00 PM", title: "Final dinner at The Old Man and the Sea", copy: "Finish with an evening that feels atmospheric and easy, not overplanned." }
+              { time: "10:00 AM", title: "Nahum Gutman Museum", copy: "Shimon Rokach 21. Opens at 10 AM.", closedDays: ["sun"] },
+              { time: "11:45 AM", title: "Rubin Museum", copy: "14 Bialik Street. Open until 2 PM on Saturdays and 3 PM on most other days.", closedDays: ["sun"] },
+              { time: "1:15 PM", title: "Lunch at Cafe Noir", copy: "Ahad HaAm 43. Open from noon to 11 PM every day." },
+              { time: "3:00 PM", title: "Browse Carmel Market", copy: "Closed for Shabbat from Friday afternoon.", kind: "flexible" },
+              { time: "6:00 PM", title: "Dinner in Neve Tzedek (your choice)", copy: "Nothing is booked.", kind: "flexible" },
+              { time: "8:00 PM", title: "Suzanne Dellal Centre", copy: "Yehieli Street 5. The home of Israeli dance; times depend on the show." }
+            ]
+          },
+          {
+            title: "Yarkon Park and a special dinner",
+            rationale: "A sprawling museum, the river park, and the trip's big dinner.",
+            highlight: "Taizu",
+            timeShape: "Museum morning, park, booked dinner",
+            weather: "The museum is closed on Sundays. Check which days Taizu is open when you book.",
+            itemTitle: "Eretz Israel Museum + Yarkon Park + Taizu",
+            itemBody: "Your named stops, in order: Eretz Israel Museum, Yarkon Park and dinner at Taizu. The rest of the day is free time.",
+            fit: "The museum and the park are neighbors.",
+            timeline: [
+              { time: "10:00 AM", title: "Eretz Israel Museum (MUZA)", copy: "2 Haim Levanon Street. Open until 4 PM on most days and 2 PM on Fridays.", closedDays: ["sun"] },
+              { time: "12:30 PM", title: "Lunch near the park (your choice)", copy: "Nothing is booked.", kind: "flexible" },
+              { time: "2:00 PM", title: "Yarkon Park (Ganei Yehoshua)", copy: "Rent a bike or a boat." },
+              { time: "4:00 PM", title: "Free time", copy: "Rest before dinner.", kind: "flexible" },
+              { time: "7:30 PM", title: "Dinner at Taizu", copy: "Menachem Begin 23. Reserve online or by phone." }
+            ]
+          },
+          {
+            title: "Last morning by the beach",
+            rationale: "An all-day breakfast, a last swim, and time to pack.",
+            highlight: "Cafe Xoho",
+            timeShape: "Breakfast, beach, then time to pack",
+            weather: "The café is closed on Saturdays. Trains stop for Shabbat, so plan your trip to the airport.",
+            itemTitle: "Cafe Xoho",
+            itemBody: "Your named stops, in order: breakfast at Cafe Xoho. The rest of the day is free time.",
+            fit: "There is nothing booked, so it is easy to stop early.",
+            timeline: [
+              { time: "9:00 AM", title: "Breakfast at Cafe Xoho", copy: "73 Ben Yehuda Street. Opens at 8 AM.", closedDays: ["sat"] },
+              { time: "10:00 AM", title: "Last walk or swim at the beach", copy: "Nothing is scheduled.", kind: "flexible" },
+              { time: "12:00 PM", title: "Pack and travel", copy: "Keep the rest of the day for checkout and the journey.", kind: "flexible" }
             ]
           }
         ],
@@ -5217,55 +5445,91 @@ window.HB_TRIP_HELPERS.getConcreteTripTemplates = function(city, areas) {
             ]
           }
         ],
+        // Rebuilt 2026-12-31 from places in the reviewed guide. "weather" holds closing days and booking notes.
         "Ho Chi Minh City": [
           {
-            title: "First day in District 1",
-            rationale: "Ho Chi Minh City works best when the first day stays rooted in District 1 and lets the energy build without too much crossing.",
-            highlight: "District 1",
-            timeShape: "Central city day with a stronger evening close",
-            weather: "Keep the opening compact and urban so the city feels exciting instead of immediately traffic-heavy.",
-            itemTitle: "District 1 opener + city dinner",
-            itemBody: "Use District 1 for the morning and lunch, then let the evening turn into one stronger food or skyline moment without making the route messy.",
-            fit: "It opens the city with the density and energy people usually came for without making the route messy.",
+            title: "The palace and the war museum",
+            rationale: "The city's recent history in one walkable day, with a drink above the river.",
+            highlight: "Independence Palace",
+            timeShape: "Palace morning, long lunch, museum, rooftop",
+            weather: "Take breaks out of the heat. Some of the war museum's photographs are upsetting.",
+            itemTitle: "Independence Palace + Propaganda Saigon + War Remnants Museum",
+            itemBody: "Your named stops, in order: Independence Palace, lunch at Propaganda Saigon, War Remnants Museum and drinks at M Bar. The rest of the day is free time.",
+            fit: "Everything is in the center.",
             timeline: [
-              { time: "9:00 AM", title: "District 1 morning start", copy: "Begin in the city's clearest central zone so the day feels readable from the start." },
-              { time: "11:30 AM", title: "Central boulevard continuation", copy: "Let one connected district carry the late morning rather than forcing a larger loop." },
-              { time: "1:30 PM", title: "Long lunch at Cuc Gach Quan", copy: "Stay rooted in the same area so the opening day keeps its shape." },
-              { time: "5:00 PM", title: "Cafe or market-side pause", copy: "Use the afternoon for one practical continuation that does not add too much transit." },
-              { time: "8:00 PM", title: "Dinner at Shri Restaurant & Lounge", copy: "Finish with one stronger evening that suits the city’s energy." }
+              { time: "9:00 AM", title: "Independence Palace", copy: "135 Nam Kỳ Khởi Nghĩa. Open every day; adult tickets cost 80,000 dong." },
+              { time: "11:00 AM", title: "See the cathedral and the old post office", copy: "Both are a short walk away.", kind: "flexible" },
+              { time: "12:15 PM", title: "Lunch at Propaganda Saigon", copy: "21 Hàn Thuyên. Open from 7:30 AM to 11 PM every day." },
+              { time: "2:00 PM", title: "War Remnants Museum", copy: "On Võ Văn Tần. We haven't been able to confirm its hours, so check before you go." },
+              { time: "6:00 PM", title: "Dinner in the center (your choice)", copy: "Nothing is booked.", kind: "flexible" },
+              { time: "8:30 PM", title: "Drinks at M Bar (Hotel Majestic Saigon)", copy: "On the 8th floor, open until midnight. Live bands play every night at 8 PM." }
             ]
           },
           {
-            title: "District 3 and calmer city texture day",
-            rationale: "A second day gives Ho Chi Minh City a more local-feeling side after the denser central opening.",
-            highlight: "District 3",
-            timeShape: "Calmer city day with room to slow down",
-            weather: "Use District 3 and one longer meal as enough for the day so the city still feels enjoyable, not overrun by traffic.",
-            itemTitle: "District 3 day + slower lunch",
-            itemBody: "Build around one calmer neighborhood, then keep the rest of the route nearby and easy to manage instead of returning to an all-center rush.",
-            fit: "It rounds out the city with texture and livability rather than another all-center rush.",
+            title: "Markets, city history and chocolate",
+            rationale: "Stalls early, a museum in a grand old building, and chocolate in the afternoon.",
+            highlight: "Ho Chi Minh City Museum",
+            timeShape: "Market, museum, garden lunch, chocolate",
+            weather: "Bargain politely in the market.",
+            itemTitle: "Ho Chi Minh City Museum + Hoa Túc + Maison Marou",
+            itemBody: "Your named stops, in order: Ho Chi Minh City Museum, lunch at Hoa Túc, Maison Marou and dinner at Quán Bụi. The rest of the day is free time.",
+            fit: "The stops are a walk apart.",
             timeline: [
-              { time: "10:00 AM", title: "District 3 start", copy: "Begin later so the second day feels a little softer than the central opener." },
-              { time: "12:00 PM", title: "Neighborhood continuation", copy: "Let the district itself shape the day instead of stacking scattered stops." },
-              { time: "2:00 PM", title: "Long lunch at Cuc Gach Quan", copy: "Use lunch to keep the pace warmer and less rushed." },
-              { time: "5:00 PM", title: "Easy cafe follow-through", copy: "Choose one close continuation rather than another traffic-heavy transfer." },
-              { time: "8:00 PM", title: "Dinner at Secret Garden", copy: "End with one easier evening that still feels distinctly city-led." }
+              { time: "8:30 AM", title: "Look around Bến Thành Market", copy: "Nothing is scheduled.", kind: "flexible" },
+              { time: "10:00 AM", title: "Ho Chi Minh City Museum", copy: "65 Lý Tự Trọng. Open from 8 AM to 5 PM every day." },
+              { time: "12:15 PM", title: "Lunch at Hoa Túc (Hai Bà Trưng)", copy: "74/7 Hai Bà Trưng. Open from 11 AM to 10 PM every day." },
+              { time: "2:30 PM", title: "Maison Marou (Calmette)", copy: "167-169 Calmette. A chocolate maker and café." },
+              { time: "4:00 PM", title: "Free time", copy: "Nothing is booked.", kind: "flexible" },
+              { time: "7:00 PM", title: "Dinner at Quán Bụi (Ngô Văn Năm)", copy: "19 Ngô Văn Năm. Vietnamese home cooking until 11 PM every day." }
             ]
           },
           {
-            title: "Thu Duc contrast day",
-            rationale: "A final lighter day gives Ho Chi Minh City one more contemporary contrast without overprogramming the close.",
-            highlight: "Thu Duc side",
-            timeShape: "Broader city day with a gentler finish",
-            weather: "Use one clearer district and one longer meal as enough for the day instead of trying to squeeze in more cross-city coverage.",
-            itemTitle: "Thu Duc side + final dinner",
-            itemBody: "Let the final day breathe through one different city zone, a slower lunch, and a calmer evening finish instead of another cross-city sweep.",
-            fit: "It rounds out the trip with a little more scale and variety while keeping the day practical.",
+            title: "Old Vietnam and the riverside",
+            rationale: "Ancient history beside the botanical gardens, then dinner on the river.",
+            highlight: "Museum of History",
+            timeShape: "Museum, gardens, free afternoon, river dinner",
+            weather: "The history museum is closed on Mondays and for lunch from 11:30 AM to 1 PM.",
+            itemTitle: "Ho Chi Minh City Museum of History + Saigon Zoo and Botanical Gardens + The Deck Saigon",
+            itemBody: "Your named stops, in order: Ho Chi Minh City Museum of History, Saigon Zoo and Botanical Gardens and dinner at The Deck Saigon. The rest of the day is free time.",
+            fit: "The two morning stops share one entrance street.",
             timeline: [
-              { time: "10:30 AM", title: "Thu Duc-side start", copy: "Begin later on purpose so the last day clearly feels lighter." },
-              { time: "1:00 PM", title: "Long lunch at Pizza 4P's Thao Dien", copy: "Keep the center of the day generous enough that the trip still feels easy." },
-              { time: "4:30 PM", title: "Easy city continuation", copy: "Choose one practical follow-through instead of another ambitious route." },
-              { time: "8:00 PM", title: "Final relaxed dinner at Quince Saigon", copy: "Finish with a softer evening that leaves the city feeling balanced." }
+              { time: "8:30 AM", title: "Ho Chi Minh City Museum of History", copy: "2 Nguyễn Bỉnh Khiêm. The morning session ends at 11:30 AM.", closedDays: ["mon"] },
+              { time: "10:30 AM", title: "Saigon Zoo and Botanical Gardens", copy: "Next door. Open until 6:30 PM every day." },
+              { time: "12:30 PM", title: "Lunch in the center (your choice)", copy: "Nothing is booked.", kind: "flexible" },
+              { time: "2:00 PM", title: "Free afternoon", copy: "Rest out of the sun.", kind: "flexible" },
+              { time: "6:00 PM", title: "Dinner at The Deck Saigon", copy: "38 Nguyễn Ư Dĩ, by the river. Open from 8 AM until late every day." }
+            ]
+          },
+          {
+            title: "The Củ Chi tunnels and a special dinner",
+            rationale: "A half-day trip out of the city, then the trip's big dinner.",
+            highlight: "Anan Saigon",
+            timeShape: "Morning trip, free afternoon, booked dinner",
+            weather: "Anan is closed on Mondays. Book a tunnels tour with pickup from your hotel.",
+            itemTitle: "Anan Saigon + Chill Skybar",
+            itemBody: "Your named stops, in order: dinner at Anan Saigon and drinks at Chill Skybar. The rest of the day is free time.",
+            fit: "The free afternoon gives you time to rest and change.",
+            timeline: [
+              { time: "8:00 AM", title: "Half-day trip to the Củ Chi tunnels", copy: "The tunnels aren't one of our guide's checked places, so confirm times with your tour.", kind: "flexible" },
+              { time: "1:00 PM", title: "Lunch back in the city (your choice)", copy: "Nothing is booked.", kind: "flexible" },
+              { time: "2:30 PM", title: "Free afternoon", copy: "Rest before dinner.", kind: "flexible" },
+              { time: "5:30 PM", title: "Dinner at Anan Saigon", copy: "89 Tôn Thất Đạm. Seatings at 5:30 PM and 8:30 PM; book by email.", closedDays: ["mon"] },
+              { time: "8:30 PM", title: "Drinks at Chill Skybar", copy: "On level 26 of AB Tower. Check the dress code." }
+            ]
+          },
+          {
+            title: "Last morning on Đồng Khởi",
+            rationale: "Breakfast in a grand hotel, a last walk, and time to pack.",
+            highlight: "Catinat Lounge",
+            timeShape: "Breakfast, short walk, then time to pack",
+            weather: "Allow extra time for traffic on the way to the airport.",
+            itemTitle: "Catinat Lounge",
+            itemBody: "Your named stops, in order: breakfast at Catinat Lounge. The rest of the day is free time.",
+            fit: "There is nothing booked, so it is easy to stop early.",
+            timeline: [
+              { time: "8:30 AM", title: "Breakfast at Catinat Lounge (Hotel Majestic Saigon)", copy: "1 Đồng Khởi. Opens at 7 AM every day." },
+              { time: "10:00 AM", title: "Last shopping on Đồng Khởi", copy: "Nothing is scheduled.", kind: "flexible" },
+              { time: "12:00 PM", title: "Pack and travel", copy: "Keep the rest of the day for checkout and the journey.", kind: "flexible" }
             ]
           }
         ],
@@ -6454,53 +6718,90 @@ window.HB_TRIP_HELPERS.getConcreteTripTemplates = function(city, areas) {
             ]
           }
         ],
+        // Rebuilt 2026-12-31 from places in the reviewed guide. "weather" holds closing days and booking notes.
         Denver: [
           {
-            title: "First day in LoDo",
-            rationale: "Denver starts best when the first day stays in LoDo and lets the city feel clear before the mountain-side contrast enters the trip.",
-            highlight: "LoDo",
-            timeShape: "City day with a warmer close",
-            weather: "Keep the opening compact and neighborhood-led so Denver feels easy and not spread thin too early.",
-            itemTitle: "LoDo opener + local dinner",
-            itemBody: "Use LoDo for the morning and lunch, then let one easy evening continuation complete the day without too much crossing or trying to force a bigger regional identity too soon.",
-            fit: "It opens Denver with urban texture while saving the mountain-facing contrast for later in the trip.",
+            title: "Two art museums and Union Station",
+            rationale: "Art in the Golden Triangle, then an old station full of life.",
+            highlight: "Denver Art Museum",
+            timeShape: "Two museums, station, Italian dinner",
+            weather: "The Denver Art Museum is closed on Wednesdays and the Clyfford Still Museum on Mondays.",
+            itemTitle: "Denver Art Museum + Clyfford Still Museum + Denver Union Station",
+            itemBody: "Your named stops, in order: Denver Art Museum, Clyfford Still Museum, Denver Union Station and dinner at Tavernetta. The rest of the day is free time.",
+            fit: "The museums are next door to each other.",
             timeline: [
-              { time: "9:30 AM", title: "LoDo morning walk", copy: "Start in one of the city’s easiest districts so the day feels organized from the first hour." },
-              { time: "12:30 PM", title: "Long lunch in LoDo", copy: "Keep lunch local so the opening day stays low-friction." },
-              { time: "4:30 PM", title: "Union Station or plaza continuation", copy: "Choose one close follow-through instead of widening the route too much." },
-              { time: "7:30 PM", title: "Dinner at Tavernetta", copy: "Finish with one stronger evening that still feels contained and easy." }
+              { time: "10:00 AM", title: "Denver Art Museum", copy: "100 West 14th Avenue Parkway. Open until 5 PM, and until 8 PM on Tuesdays.", closedDays: ["wed"] },
+              { time: "12:30 PM", title: "Lunch nearby (your choice)", copy: "Nothing is booked.", kind: "flexible" },
+              { time: "1:45 PM", title: "Clyfford Still Museum", copy: "1250 Bannock Street. Open until 5 PM.", closedDays: ["mon"] },
+              { time: "3:30 PM", title: "Walk along 16th Street", copy: "Nothing is scheduled.", kind: "flexible" },
+              { time: "5:30 PM", title: "Denver Union Station", copy: "1701 Wynkoop Street. Shops, bars and trains in a grand hall." },
+              { time: "7:00 PM", title: "Dinner at Tavernetta", copy: "1889 16th Street, behind the station. Dinner starts at 5 PM every day." }
             ]
           },
           {
-            title: "RiNo contrast day",
-            rationale: "A second Denver day works best when one creative neighborhood carries the pace instead of trying to become a citywide loop.",
-            highlight: "RiNo",
-            timeShape: "Creative-neighborhood day with room to linger",
-            weather: "Use RiNo and one longer meal as enough for the day rather than stacking too many separate districts.",
-            itemTitle: "RiNo day + slower lunch",
-            itemBody: "Build around one district, keep lunch long, and let the second half of the day stay practical and local instead of trying to make Denver feel bigger than it needs to be here.",
-            fit: "It gives Denver a more current, city-forward chapter after the tidier LoDo opener.",
+            title: "Red Rocks",
+            rationale: "Red sandstone, big views and the city's oldest steakhouse.",
+            highlight: "Red Rocks",
+            timeShape: "Foothills morning, free afternoon, steakhouse",
+            weather: "Drink plenty of water; you are high up. The park can close early on concert days.",
+            itemTitle: "Red Rocks Park & Amphitheatre + Buckhorn Exchange",
+            itemBody: "Your named stops, in order: Red Rocks Park & Amphitheatre and dinner at Buckhorn Exchange. The rest of the day is free time.",
+            fit: "You go out to the hills once and come back to rest.",
             timeline: [
-              { time: "10:00 AM", title: "RiNo start", copy: "Begin a little later so the day feels looser and more neighborhood-led." },
-              { time: "1:00 PM", title: "Long lunch at Work & Class", copy: "Use lunch to keep the city day broad and easy." },
-              { time: "4:30 PM", title: "Easy district continuation", copy: "Choose one more close follow-through instead of another longer crossing." },
-              { time: "7:30 PM", title: "Dinner at Hop Alley", copy: "End with a comfortable evening that still feels distinctly Denver." }
+              { time: "9:30 AM", title: "Red Rocks Park & Amphitheatre", copy: "In Morrison. Climb the seats and walk the short trails." },
+              { time: "12:30 PM", title: "Lunch in Morrison or Golden (your choice)", copy: "Nothing is booked.", kind: "flexible" },
+              { time: "2:30 PM", title: "Free afternoon", copy: "Nothing is booked.", kind: "flexible" },
+              { time: "6:30 PM", title: "Dinner at Buckhorn Exchange", copy: "1000 Osage Street. Serving since 1893; book ahead." }
             ]
           },
           {
-            title: "Cherry Creek and easier close",
-            rationale: "A final lighter Denver day rounds out the city with a calmer, more polished district rhythm.",
-            highlight: "Cherry Creek",
-            timeShape: "Polished final day with a lighter pace",
-            weather: "Use one district and one long meal as enough for the final day instead of pretending Denver needs nonstop structure.",
-            itemTitle: "Cherry Creek + final dinner",
-            itemBody: "Let the final day breathe through one cleaner district, a slower lunch, and a softer evening close instead of returning to heavier movement.",
-            fit: "It rounds out Denver with balance rather than one more packed route.",
+            title: "City Park",
+            rationale: "Animals in the morning, dinosaurs in the afternoon and cocktails at night.",
+            highlight: "Denver Museum of Nature & Science",
+            timeShape: "Zoo, science museum, lively dinner",
+            weather: "The zoo needs a timed ticket booked online. Hop Alley is closed on Sundays.",
+            itemTitle: "Denver Zoo + Denver Museum of Nature & Science + Hop Alley",
+            itemBody: "Your named stops, in order: Denver Zoo, Denver Museum of Nature & Science, dinner at Hop Alley and drinks at Death & Co Denver. The rest of the day is free time.",
+            fit: "The zoo and the museum share one park.",
             timeline: [
-              { time: "10:30 AM", title: "Cherry Creek start", copy: "Begin later so the last day clearly feels lighter." },
-              { time: "1:00 PM", title: "Long lunch at Cherry Cricket", copy: "Keep the middle of the day broad and low-pressure." },
-              { time: "4:30 PM", title: "Easy neighborhood continuation", copy: "Choose one quiet follow-through rather than another more ambitious city plan." },
-              { time: "7:30 PM", title: "Final relaxed dinner at Quality Italian", copy: "Finish with a softer evening that leaves Denver feeling balanced." }
+              { time: "9:30 AM", title: "Denver Zoo", copy: "2300 Steele Street. Open from 9 AM to 4 PM every day." },
+              { time: "12:15 PM", title: "Lunch in or near the park (your choice)", copy: "Nothing is booked.", kind: "flexible" },
+              { time: "1:30 PM", title: "Denver Museum of Nature & Science", copy: "2001 Colorado Boulevard. Open until 5 PM every day." },
+              { time: "4:30 PM", title: "Free time", copy: "Nothing is booked.", kind: "flexible" },
+              { time: "6:30 PM", title: "Dinner at Hop Alley", copy: "3500 Larimer Street. Chinese food; book online.", closedDays: ["sun"] },
+              { time: "8:30 PM", title: "Drinks at Death & Co Denver", copy: "1280 25th Street, in The Ramble Hotel. Walk-ins are welcome." }
+            ]
+          },
+          {
+            title: "A historic house, Meow Wolf and a special dinner",
+            rationale: "Two very different houses and the trip's big dinner.",
+            highlight: "Rioja",
+            timeShape: "House tour, market lunch, strange art, booked dinner",
+            weather: "The Molly Brown House is closed on Mondays and Tuesdays. Meow Wolf sells timed tickets and its days vary.",
+            itemTitle: "Molly Brown House Museum + Denver Central Market + Meow Wolf Denver: Convergence Station",
+            itemBody: "Your named stops, in order: Molly Brown House Museum, lunch at Denver Central Market, Meow Wolf Denver: Convergence Station and dinner at Rioja. The rest of the day is free time.",
+            fit: "The stops are a short ride apart.",
+            timeline: [
+              { time: "10:00 AM", title: "Molly Brown House Museum", copy: "1340 Pennsylvania Street. Seen on a tour; book online.", closedDays: ["mon","tue"] },
+              { time: "12:00 PM", title: "Lunch at Denver Central Market", copy: "2669 Larimer Street. A food hall, open from 8 AM every day." },
+              { time: "2:00 PM", title: "Meow Wolf Denver: Convergence Station", copy: "1338 1st Street. Walk-through art worlds." },
+              { time: "4:30 PM", title: "Free time", copy: "Rest before dinner.", kind: "flexible" },
+              { time: "7:00 PM", title: "Dinner at Rioja", copy: "1431 Larimer Street. Dinner is served every day." }
+            ]
+          },
+          {
+            title: "Last morning downtown",
+            rationale: "A big diner breakfast, a last walk, and time to pack.",
+            highlight: "Sam's No. 3",
+            timeShape: "Diner, short walk, then time to pack",
+            weather: "The airport is far out; the train from Union Station is easiest.",
+            itemTitle: "Sam's No. 3",
+            itemBody: "Your named stops, in order: breakfast at Sam's No. 3. The rest of the day is free time.",
+            fit: "There is nothing booked, so it is easy to stop early.",
+            timeline: [
+              { time: "8:30 AM", title: "Breakfast at Sam's No. 3 (Downtown)", copy: "1500 Curtis Street. Opens at 7 AM or earlier every day." },
+              { time: "9:45 AM", title: "Last walk around Larimer Square", copy: "Nothing is scheduled.", kind: "flexible" },
+              { time: "11:30 AM", title: "Pack and travel", copy: "Keep the rest of the day for checkout and the journey.", kind: "flexible" }
             ]
           }
         ],
@@ -6744,53 +7045,89 @@ window.HB_TRIP_HELPERS.getConcreteTripTemplates = function(city, areas) {
             ]
           }
         ],
+        // Rebuilt 2026-12-31 from places in the reviewed guide. "weather" holds closing days and booking notes.
         Auckland: [
           {
-            title: "First day at the Viaduct",
-            rationale: "Auckland starts best when the first day stays harbor-led and lets the waterfront define the city right away.",
-            highlight: "Viaduct",
-            timeShape: "Harbor day with a warm close",
-            weather: "Keep the opening around the Viaduct so Auckland feels open, scenic, and easy to navigate from the start.",
-            itemTitle: "Viaduct opener + harbor dinner",
-            itemBody: "Use the harbor for the morning and lunch, then let one easy evening continuation finish the day cleanly without trying to stretch Auckland into something denser than it is.",
-            fit: "It opens Auckland with its strongest waterfront identity without overreaching.",
+            title: "The city and the harbor",
+            rationale: "Art, boats and dinner on the waterfront.",
+            highlight: "Auckland Art Gallery",
+            timeShape: "Gallery, lunch, maritime museum, harbor dinner",
+            weather: "All of these are open every day except Christmas Day.",
+            itemTitle: "Auckland Art Gallery Toi o Tāmaki + Depot Eatery + New Zealand Maritime Museum",
+            itemBody: "Your named stops, in order: Auckland Art Gallery Toi o Tāmaki, lunch at Depot Eatery, New Zealand Maritime Museum and dinner at Soul Bar & Bistro. The rest of the day is free time.",
+            fit: "It is all downhill to the water.",
             timeline: [
-              { time: "9:30 AM", title: "Viaduct morning walk", copy: "Start where the city feels broadest and most immediately scenic." },
-              { time: "12:30 PM", title: "Long lunch at Amano", copy: "Keep lunch close so the opening day stays easy and low-friction." },
-              { time: "4:30 PM", title: "Easy waterfront continuation", copy: "Choose one practical follow-through rather than broadening the route too much." },
-              { time: "7:30 PM", title: "Dinner at Soul Bar & Bistro", copy: "Finish with one stronger evening that still belongs to the harbor-led day." }
+              { time: "10:00 AM", title: "Auckland Art Gallery Toi o Tāmaki", copy: "On the corner of Wellesley and Kitchener Streets. Open until 5 PM." },
+              { time: "12:15 PM", title: "Lunch at Depot Eatery", copy: "86 Federal Street. Walk-ins only." },
+              { time: "2:00 PM", title: "New Zealand Maritime Museum", copy: "On the corner of Quay and Hobson Streets. Last entry is at 4 PM." },
+              { time: "4:00 PM", title: "Walk around the Viaduct", copy: "Nothing is scheduled.", kind: "flexible" },
+              { time: "6:30 PM", title: "Dinner at Soul Bar & Bistro", copy: "18 Lower Hobson Street. Open from 11 AM until late every day." }
             ]
           },
           {
-            title: "Ponsonby contrast day",
-            rationale: "A second Auckland day works best when one neighborhood and one longer meal set the whole pace.",
-            highlight: "Ponsonby",
-            timeShape: "Neighborhood day with a slower middle",
-            weather: "Use Ponsonby and one nearby continuation as enough for the day instead of trying to cover too many separate zones.",
-            itemTitle: "Ponsonby day + slower lunch",
-            itemBody: "Build around one district, let lunch carry the center, and keep the second half of the day close by instead of broadening the loop.",
-            fit: "It gives Auckland a more local, design-and-food chapter after the easier harbor opener.",
+            title: "The museum and Mount Eden",
+            rationale: "Māori treasures, pizza in Parnell and the view from a volcano.",
+            highlight: "Auckland War Memorial Museum",
+            timeShape: "Museum morning, long lunch, volcano, dinner",
+            weather: "The summit road on Mount Eden is closed to cars, so you walk the last part.",
+            itemTitle: "Auckland War Memorial Museum + Non Solo Pizza + Maungawhau / Mount Eden",
+            itemBody: "Your named stops, in order: Auckland War Memorial Museum, lunch at Non Solo Pizza, Maungawhau / Mount Eden and dinner at Azabu Ponsonby. The rest of the day is free time.",
+            fit: "The day makes a loop around the center.",
             timeline: [
-              { time: "10:00 AM", title: "Ponsonby start", copy: "Begin later so the day feels more neighborhood-led and relaxed." },
-              { time: "1:00 PM", title: "Long lunch at Prego", copy: "Use lunch to keep the city day broad and easy." },
-              { time: "4:30 PM", title: "Easy district continuation", copy: "Choose one close follow-through instead of another wider city loop." },
-              { time: "7:30 PM", title: "Dinner at Sidart", copy: "End with an evening that still feels distinctly local and practical." }
+              { time: "10:00 AM", title: "Auckland War Memorial Museum", copy: "In the Auckland Domain. Check the day's hours; it is open late on Tuesdays." },
+              { time: "12:45 PM", title: "Lunch at Non Solo Pizza", copy: "259 Parnell Road. Opens at noon every day." },
+              { time: "2:30 PM", title: "Browse the shops in Parnell", copy: "Nothing is scheduled.", kind: "flexible" },
+              { time: "4:00 PM", title: "Maungawhau / Mount Eden", copy: "250 Mount Eden Road. Stay on the paths; the crater is sacred to Māori." },
+              { time: "7:00 PM", title: "Dinner at Azabu Ponsonby", copy: "26 Ponsonby Road. Japanese and Peruvian food every evening." }
             ]
           },
           {
-            title: "Parnell and softer close",
-            rationale: "A final lighter Auckland day rounds out the city with one calmer district rhythm and an easier finish.",
-            highlight: "Parnell",
-            timeShape: "Softer city day with a scenic finish",
-            weather: "Use one district, one long meal, and a gentle close as enough for the final day.",
-            itemTitle: "Parnell morning + final dinner",
-            itemBody: "Let the final day breathe through one quieter area, a slower lunch, and one easier evening continuation instead of another packed city route.",
-            fit: "It rounds out Auckland with balance and breathing room rather than one more packed route." ,
+            title: "Devonport",
+            rationale: "A short ferry ride to a village of old villas and naval history.",
+            highlight: "Devonport",
+            timeShape: "Ferry, navy museum, village, rooftop beer",
+            weather: "Check the ferry times before you go.",
+            itemTitle: "Torpedo Bay Navy Museum + Dr Rudi's Rooftop Brewing Co. + Cassia",
+            itemBody: "Your named stops, in order: Torpedo Bay Navy Museum, drinks at Dr Rudi's Rooftop Brewing Co. and dinner at Cassia. The rest of the day is free time.",
+            fit: "You spend the day on one side of the harbor.",
             timeline: [
-              { time: "10:30 AM", title: "Parnell start", copy: "Begin later so the final day clearly feels lighter and more open." },
-              { time: "1:00 PM", title: "Long lunch at Non Solo Pizza", copy: "Keep the middle of the day broad and restorative." },
-              { time: "4:30 PM", title: "Easy neighborhood continuation", copy: "Choose one quiet follow-through rather than another larger outing." },
-              { time: "7:30 PM", title: "Final relaxed dinner at Onemata", copy: "Finish with a softer evening that leaves Auckland feeling balanced." }
+              { time: "9:30 AM", title: "Ferry to Devonport", copy: "It leaves from the downtown terminal.", kind: "flexible" },
+              { time: "10:30 AM", title: "Torpedo Bay Navy Museum", copy: "64 King Edward Parade. Open from 10 AM to 5 PM." },
+              { time: "12:15 PM", title: "Lunch in Devonport (your choice)", copy: "Nothing is booked.", kind: "flexible" },
+              { time: "1:45 PM", title: "Walk up to the headland and the beach", copy: "Nothing is scheduled.", kind: "flexible" },
+              { time: "5:00 PM", title: "Drinks at Dr Rudi's Rooftop Brewing Co.", copy: "204 Quay Street. Open from 11 AM until late every day." },
+              { time: "7:00 PM", title: "Dinner at Cassia", copy: "58 Albert Street. Modern Indian food; dinner is served every night." }
+            ]
+          },
+          {
+            title: "Waiheke Island and a special dinner",
+            rationale: "Vineyards, a beach, and the trip's big dinner above the sea.",
+            highlight: "Waiheke Island",
+            timeShape: "Ferry, vineyard, beach, booked dinner",
+            weather: "Check the last ferry back before you book dinner.",
+            itemTitle: "Cable Bay + Mudbrick",
+            itemBody: "Your named stops, in order: lunch at Cable Bay and dinner at Mudbrick. The rest of the day is free time.",
+            fit: "You go over once and stay until evening.",
+            timeline: [
+              { time: "10:00 AM", title: "Ferry to Waiheke Island", copy: "Allow about 40 minutes each way.", kind: "flexible" },
+              { time: "12:00 PM", title: "Lunch at Cable Bay", copy: "12 Nick Johnstone Drive. Wine and food with a wide view." },
+              { time: "2:00 PM", title: "Afternoon at Oneroa beach", copy: "Nothing is booked.", kind: "flexible" },
+              { time: "5:30 PM", title: "Dinner at Mudbrick", copy: "126 Church Bay Road. Reserve online." }
+            ]
+          },
+          {
+            title: "Last morning in Britomart",
+            rationale: "A good breakfast, a last walk, and time to pack.",
+            highlight: "Amano",
+            timeShape: "Breakfast, short walk, then time to pack",
+            weather: "Declare any food when you fly home.",
+            itemTitle: "Amano",
+            itemBody: "Your named stops, in order: breakfast at Amano. The rest of the day is free time.",
+            fit: "There is nothing booked, so it is easy to stop early.",
+            timeline: [
+              { time: "9:00 AM", title: "Breakfast at Amano", copy: "68 Tyler Street. Opens at 7 AM every day." },
+              { time: "10:15 AM", title: "Last walk along the waterfront", copy: "Nothing is scheduled.", kind: "flexible" },
+              { time: "12:00 PM", title: "Pack and travel", copy: "Keep the rest of the day for checkout and the journey.", kind: "flexible" }
             ]
           }
         ],
@@ -6968,52 +7305,88 @@ window.HB_TRIP_HELPERS.getConcreteTripTemplates = function(city, areas) {
             ]
           }
         ],
+        // Rebuilt 2026-12-31 from places in the reviewed guide. "weather" holds closing days and booking notes.
         Orlando: [
           {
-            title: "First day at Disney Springs",
-            rationale: "The first day should feel like vacation right away, but still leave plenty of energy for the main park push later.",
-            highlight: "Disney Springs + Gideon's Bakehouse",
-            timeShape: "Easy and family-friendly",
-            weather: "Treat the first day as a soft opener rather than trying to force in a partial park day.",
-            itemTitle: "Disney Springs opener",
-            itemBody: "Use Disney Springs as a real first-day anchor with one lighter morning, one midday stop, and an evening that still feels distinctly Orlando.",
-            fit: "It starts the trip cleanly without burning energy that is better saved for the bigger park days.",
+            title: "Islands of Adventure",
+            rationale: "A full day of rides, with the big wheel lit up after dark.",
+            highlight: "Universal Islands of Adventure",
+            timeShape: "Park day, then the wheel",
+            weather: "Park hours change by day and season, so check yours before you go. Arrive before opening.",
+            itemTitle: "Universal Islands of Adventure + ICON Park",
+            itemBody: "Your named stops, in order: Universal Islands of Adventure and ICON Park. The rest of the day is free time.",
+            fit: "It is one park and one easy evening stop.",
             timeline: [
-              { time: "9:30 AM", title: "Morning start near Lake Buena Vista", copy: "Stay close to where the trip will actually operate so the first day feels easy right away." },
-              { time: "11:00 AM", title: "Coffee or bakery pause before the crowds build", copy: "Use one lighter stop so the day feels shaped before Disney Springs becomes the main event." },
-              { time: "1:00 PM", title: "Lunch at Chicken Guy or Wine Bar George", copy: "A real lunch keeps the first day from becoming a long wait for dinner." },
-              { time: "4:00 PM", title: "Disney Springs walk + shops", copy: "Let the afternoon and early evening stay low-pressure and vacation-forward instead of feeling like prep for a park day." },
-              { time: "7:00 PM", title: "Dinner at The Boathouse", copy: "A stronger but easy dinner is enough to make the trip feel underway without overloading day one." }
+              { time: "9:00 AM", title: "Universal Islands of Adventure", copy: "Park at 6000 Universal Boulevard." },
+              { time: "1:00 PM", title: "Lunch in the park", copy: "Nothing is booked.", kind: "flexible" },
+              { time: "5:30 PM", title: "Free time", copy: "Rest at your hotel.", kind: "flexible" },
+              { time: "7:30 PM", title: "ICON Park", copy: "8375 International Drive. The Wheel takes about 20 minutes." },
+              { time: "8:30 PM", title: "Dinner on International Drive (your choice)", copy: "Nothing is booked.", kind: "flexible" }
             ]
           },
           {
-            title: "Main park day",
-            rationale: "The biggest Orlando day should stay protected instead of being surrounded by too many other commitments.",
-            highlight: "Magic Kingdom or Universal Orlando",
-            timeShape: "Structured and protected",
-            weather: "Do not ask this day to be anything except the park day.",
-            itemTitle: "Protected park day",
-            itemBody: "Use one full day for the main park you care about most, then keep the evening lighter so the day still feels enjoyable.",
-            fit: "It treats Orlando realistically and gives the headline attraction the energy it needs.",
+            title: "Magic Kingdom",
+            rationale: "The classic Disney day, then dinner with live Irish music.",
+            highlight: "Magic Kingdom",
+            timeShape: "Park day, lively dinner",
+            weather: "Buy dated tickets and check the hours on the official Disney site.",
+            itemTitle: "Magic Kingdom + Raglan Road",
+            itemBody: "Your named stops, in order: Magic Kingdom and dinner at Raglan Road. The rest of the day is free time.",
+            fit: "Dinner is on Disney property too.",
             timeline: [
-              { time: "8:30 AM", title: "Magic Kingdom or Universal rope drop", copy: "Start early because the park day is the main event, not one stop among many." },
-              { time: "1:00 PM", title: "Park lunch break", copy: "Take a real reset instead of treating the whole day like one continuous sprint." },
-              { time: "7:00 PM", title: "Early dinner or resort close", copy: "A softer evening protects the rest of the trip from park-day fatigue." }
+              { time: "9:00 AM", title: "Magic Kingdom", copy: "At Walt Disney World. We haven't been able to confirm its hours, so check before you go." },
+              { time: "1:00 PM", title: "Lunch in the park", copy: "Nothing is booked.", kind: "flexible" },
+              { time: "4:30 PM", title: "Free time", copy: "Stay longer, or rest before dinner.", kind: "flexible" },
+              { time: "7:00 PM", title: "Dinner at Raglan Road", copy: "At Disney Springs. Reservations are strongly recommended." }
             ]
           },
           {
-            title: "Recovery day + Winter Park or resort time",
-            rationale: "A lighter day after the main park helps the whole trip feel much better.",
-            highlight: "Winter Park + Briarpatch",
-            timeShape: "Light, with room to rest",
-            weather: "Leave this day intentionally softer so it does real recovery work.",
-            itemTitle: "Winter Park recovery day",
-            itemBody: "Use the day for pool time, Disney-area ease, or a lighter trip out to Winter Park instead of another full-intensity schedule.",
-            fit: "It keeps Orlando from becoming exhausting and makes the bigger days more enjoyable in hindsight.",
+            title: "Winter Park and the gardens",
+            rationale: "A slow day away from the parks: lakes, art and cake.",
+            highlight: "Winter Park",
+            timeShape: "Boat tour, free museum, brunch, gardens",
+            weather: "The museum is closed on Mondays. The gardens let the last visitors in at 3 PM.",
+            itemTitle: "Scenic Boat Tour + Rollins Museum of Art + The Glass Knife",
+            itemBody: "Your named stops, in order: Scenic Boat Tour, Rollins Museum of Art, lunch at The Glass Knife, Harry P. Leu Gardens and drinks at The Courtesy. The rest of the day is free time.",
+            fit: "The first three stops are on foot.",
             timeline: [
-              { time: "10:30 AM", title: "Slow morning", copy: "Let people sleep in and reset after the heavier day instead of forcing another early start." },
-              { time: "1:00 PM", title: "Lunch at Briarpatch or The Ravenous Pig", copy: "Keep the middle of the day pleasant and low-pressure." },
-              { time: "5:00 PM", title: "Pool time or easy evening stroll", copy: "Use the evening to stay light so the trip keeps feeling like a vacation, not a recovery drill." }
+              { time: "10:00 AM", title: "Scenic Boat Tour (Winter Park)", copy: "312 East Morse Boulevard. Tours leave every hour; no reservations." },
+              { time: "11:30 AM", title: "Rollins Museum of Art", copy: "1000 Holt Avenue. Free. Opens at noon on Sundays.", closedDays: ["mon"] },
+              { time: "12:45 PM", title: "Lunch at The Glass Knife (Park Avenue)", copy: "212 North Park Avenue. Known for its cakes." },
+              { time: "2:30 PM", title: "Harry P. Leu Gardens", copy: "1920 North Forest Avenue. Open until 4 PM every day." },
+              { time: "6:30 PM", title: "Dinner in Winter Park (your choice)", copy: "Nothing is booked.", kind: "flexible" },
+              { time: "8:30 PM", title: "Drinks at The Courtesy", copy: "1288 North Orange Avenue. Cocktails, open every day." }
+            ]
+          },
+          {
+            title: "Epic Universe and a special dinner",
+            rationale: "Universal's newest park, a rest, and the trip's big dinner.",
+            highlight: "Universal Epic Universe",
+            timeShape: "Park day, free time, booked dinner",
+            weather: "Kadence takes reservations only, through Tock.",
+            itemTitle: "Universal Epic Universe + Kadence",
+            itemBody: "Your named stops, in order: Universal Epic Universe and dinner at Kadence. The rest of the day is free time.",
+            fit: "You leave the park early enough to rest.",
+            timeline: [
+              { time: "10:00 AM", title: "Universal Epic Universe", copy: "1001 Epic Boulevard. Check the hours for your date." },
+              { time: "1:00 PM", title: "Lunch in the park", copy: "Nothing is booked.", kind: "flexible" },
+              { time: "4:30 PM", title: "Free time", copy: "Rest before dinner.", kind: "flexible" },
+              { time: "7:30 PM", title: "Dinner at Kadence", copy: "1809 Winter Park Road. A small counter for sushi." }
+            ]
+          },
+          {
+            title: "Last morning in the city",
+            rationale: "A food hall breakfast, swans on the lake, and time to pack.",
+            highlight: "East End Market",
+            timeShape: "Food hall, lake walk, then time to pack",
+            weather: "The swan boats do not run on Mondays.",
+            itemTitle: "East End Market + Lake Eola Park",
+            itemBody: "Your named stops, in order: breakfast at East End Market and Lake Eola Park. The rest of the day is free time.",
+            fit: "There is nothing booked, so it is easy to stop early.",
+            timeline: [
+              { time: "9:00 AM", title: "Breakfast at East End Market", copy: "3201 Corrine Drive. Opens at 8 AM every day." },
+              { time: "10:15 AM", title: "Lake Eola Park", copy: "Downtown. Walk around the lake or take out a swan boat." },
+              { time: "11:45 AM", title: "Pack and travel", copy: "Keep the rest of the day for checkout and the journey.", kind: "flexible" }
             ]
           }
         ],
@@ -7510,56 +7883,88 @@ window.HB_TRIP_HELPERS.getConcreteTripTemplates = function(city, areas) {
             ]
           }
         ],
+        // Rebuilt 2026-12-31 from places in the reviewed guide. "weather" holds closing days and booking notes.
         Honolulu: [
           {
-            title: "First day in Waikiki",
-            rationale: "Honolulu should open with the beach, one classic meal, and plenty of air and light, not a long list of logistics.",
-            highlight: "Waikiki + Duke's",
-            timeShape: "Beach-forward opener with an easy close",
-            weather: "Keep the first day by Waikiki so the trip starts with the city's most intuitive payoff.",
-            itemTitle: "Waikiki opener + Duke's close",
-            itemBody: "Start with Waikiki, a little beach time, and one reliable dinner that feels classic, easy, and exactly right for a first day in Honolulu.",
-            fit: "It delivers the kind of welcome most first-time Honolulu travelers actually hope the trip will begin with.",
+            title: "Diamond Head and Waikīkī",
+            rationale: "An early climb, hot malasadas and an afternoon in the water.",
+            highlight: "Diamond Head",
+            timeShape: "Early hike, bakery, beach, sunset dinner",
+            weather: "Visitors from outside Hawaiʻi need a reservation for Diamond Head. Take water and a hat.",
+            itemTitle: "Diamond Head State Monument + Leonard's Bakery + House Without a Key",
+            itemBody: "Your named stops, in order: Diamond Head State Monument, malasadas at Leonard's Bakery and dinner at House Without a Key. The rest of the day is free time.",
+            fit: "Everything is close to Waikīkī.",
             timeline: [
-              { time: "8:30 AM", title: "Waikiki beach start", copy: "Begin by the water so the trip feels like Honolulu right away, not like a travel day that happens to be near the beach." },
-              { time: "10:30 AM", title: "Coffee and pastry near Waikiki", copy: "Use one easy morning stop so the day feels shaped without becoming rigid." },
-              { time: "1:00 PM", title: "Lunch near Kalakaua Avenue", copy: "Keep lunch in the heart of Waikiki so the beach rhythm stays intact." },
-              { time: "5:00 PM", title: "Waikiki beach walk", copy: "Let the late afternoon stay about the sand, the light, and zero pressure." },
-              { time: "7:30 PM", title: "Dinner at Duke's Waikiki", copy: "A classic first-night dinner keeps the opening easy and memorable." }
+              { time: "8:00 AM", title: "Diamond Head State Monument", copy: "Opens at 6 AM. The walk up and back takes most people about two hours." },
+              { time: "10:45 AM", title: "Malasadas at Leonard's Bakery", copy: "933 Kapahulu Avenue. Open from 5:30 AM to 7 PM every day." },
+              { time: "12:00 PM", title: "Lunch in Waikīkī (your choice)", copy: "Nothing is booked.", kind: "flexible" },
+              { time: "1:30 PM", title: "Afternoon at the beach", copy: "Nothing is booked.", kind: "flexible" },
+              { time: "5:30 PM", title: "Dinner at House Without a Key (Halekulani)", copy: "2199 Kalia Road. Hawaiian music starts at 5:30 PM and hula at 6:30 PM." }
             ]
           },
           {
-            title: "Diamond Head + beach day",
-            rationale: "This handles the obvious first-time Honolulu day cleanly, then lets the second half soften back into vacation mode.",
-            highlight: "Diamond Head + Leonard's + Waikiki Beach",
-            timeShape: "Active morning with a softer beach reset",
-            weather: "Do the hike earlier, then bring the rest of the day back down.",
-            itemTitle: "Diamond Head morning + beach afternoon",
-            itemBody: "Use the morning for Diamond Head, then move into lunch and beach time instead of stacking another outing or keeping the whole day in go-mode.",
-            fit: "It covers one of the big Honolulu essentials without letting the day tip into too much effort.",
+            title: "Pearl Harbor",
+            rationale: "The memorial and the battleship, then fresh fish by the harbor.",
+            highlight: "Pearl Harbor National Memorial",
+            timeShape: "Memorial morning, battleship, fish lunch, music",
+            weather: "Reserve the USS Arizona program ahead. Bags are not allowed inside; there is paid storage.",
+            itemTitle: "Pearl Harbor National Memorial + Battleship Missouri Memorial + Nico's Pier 38",
+            itemBody: "Your named stops, in order: Pearl Harbor National Memorial, Battleship Missouri Memorial, lunch at Nico's Pier 38 and drinks at Mai Tai Bar. The rest of the day is free time.",
+            fit: "You go out once and stop for lunch on the way back.",
             timeline: [
-              { time: "8:30 AM", title: "Diamond Head hike", copy: "Start earlier while the weather and energy are both still on your side." },
-              { time: "10:30 AM", title: "Leonard's stop after the hike", copy: "Use one classic post-hike treat so the morning feels complete before you settle back into town." },
-              { time: "12:30 PM", title: "Lunch at Duke's Waikiki", copy: "Use lunch to reset before the afternoon softens back into beach time." },
-              { time: "3:00 PM", title: "Waikiki beach afternoon", copy: "Let the second half of the day feel easy, sunny, and restorative." },
-              { time: "7:00 PM", title: "Dinner at Hau Tree", copy: "Keep the evening close and low-effort so the hike day still ends feeling like vacation." }
+              { time: "8:00 AM", title: "Pearl Harbor National Memorial", copy: "1 Arizona Memorial Place. Opens at 7 AM." },
+              { time: "11:00 AM", title: "Battleship Missouri Memorial", copy: "On Ford Island, reached by shuttle. Open until 4 PM." },
+              { time: "1:45 PM", title: "Lunch at Nico's Pier 38", copy: "1129 North Nimitz Highway. Fresh fish by the auction pier." },
+              { time: "3:30 PM", title: "Free time", copy: "Nothing is booked.", kind: "flexible" },
+              { time: "6:30 PM", title: "Drinks at Mai Tai Bar (The Royal Hawaiian)", copy: "On the beach, with live music from 6 PM to 10 PM. It serves dinner too." }
             ]
           },
           {
-            title: "North Shore or east-side day",
-            rationale: "This adds one fuller island day that feels distinct from beach-only Waikiki time without making every day equally ambitious.",
-            highlight: "North Shore or Makapu'u side",
-            timeShape: "Scenic island day with a quieter return",
-            weather: "Keep the evening quieter after the longer outing day.",
-            itemTitle: "Island outing + hotel-side dinner",
-            itemBody: "Give one day to a longer scenic outing, then come back for a simple dinner instead of trying to squeeze in a second big plan after the drive.",
-            fit: "It broadens the trip and lets Oahu feel bigger, while still protecting the easier vacation rhythm.",
+            title: "The palace and downtown",
+            rationale: "The royal palace, Hawaiian food and the art museum.",
+            highlight: "ʻIolani Palace",
+            timeShape: "Palace tour, lunch, art museum, local dinner",
+            weather: "The palace is closed on Sundays and Mondays, and the art museum on Mondays and Tuesdays. Book the palace tour ahead.",
+            itemTitle: "ʻIolani Palace + Highway Inn + Honolulu Museum of Art",
+            itemBody: "Your named stops, in order: ʻIolani Palace, lunch at Highway Inn, Honolulu Museum of Art and dinner at Side Street Inn. The rest of the day is free time.",
+            fit: "The stops are a short ride apart downtown.",
             timeline: [
-              { time: "9:00 AM", title: "Scenic island outing", copy: "Use one proper day to see a different side of Oahu instead of grazing at it in fragments." },
-              { time: "11:30 AM", title: "North Shore beach or Makapu'u continuation", copy: "Let the outing deepen in the same part of the island rather than adding one more disconnected stop." },
-              { time: "1:00 PM", title: "Lunch at Giovanni's Shrimp Truck or along the route", copy: "Keep the meal tied to the island day instead of over-planning it." },
-              { time: "4:30 PM", title: "Return and hotel reset", copy: "Build in a real transition back into town so the evening can stay pleasant." },
-              { time: "7:00 PM", title: "Dinner at House Without a Key", copy: "A softer close keeps the longer day from feeling too full." }
+              { time: "9:30 AM", title: "ʻIolani Palace", copy: "364 South King Street. Tours run Tuesday to Saturday.", closedDays: ["sun","mon"] },
+              { time: "12:00 PM", title: "Lunch at Highway Inn (Kakaʻako)", copy: "680 Ala Moana Boulevard. Hawaiian plates since 1947." },
+              { time: "2:00 PM", title: "Honolulu Museum of Art", copy: "900 South Beretania Street. Open until 6 PM, and until 9 PM on Fridays.", closedDays: ["mon","tue"] },
+              { time: "4:15 PM", title: "Free time", copy: "Nothing is booked.", kind: "flexible" },
+              { time: "5:30 PM", title: "Dinner at Side Street Inn (Hopaka Street)", copy: "1225 Hopaka Street. Big plates to share; the kitchen closes at 8 PM.", closedDays: ["mon"] }
+            ]
+          },
+          {
+            title: "The Bishop Museum and a special dinner",
+            rationale: "Hawaiʻi's great museum, a free afternoon, and the trip's big dinner.",
+            highlight: "La Mer",
+            timeShape: "Museum morning, free afternoon, booked dinner",
+            weather: "La Mer is closed on Sundays and Mondays.",
+            itemTitle: "Bishop Museum + La Mer",
+            itemBody: "Your named stops, in order: Bishop Museum and dinner at La Mer. The rest of the day is free time.",
+            fit: "The free afternoon leaves time for the beach.",
+            timeline: [
+              { time: "9:30 AM", title: "Bishop Museum", copy: "1525 Bernice Street. Open from 9 AM to 5 PM every day." },
+              { time: "12:30 PM", title: "Lunch back in Waikīkī (your choice)", copy: "Nothing is booked.", kind: "flexible" },
+              { time: "2:00 PM", title: "Free afternoon", copy: "Rest before dinner.", kind: "flexible" },
+              { time: "6:00 PM", title: "Dinner at La Mer (Halekulani)", copy: "2199 Kalia Road. Seated from 5:30 PM to 8:30 PM.", closedDays: ["sun","mon"] }
+            ]
+          },
+          {
+            title: "Last morning in Waikīkī",
+            rationale: "Coffee, a last swim, and time to pack.",
+            highlight: "Island Vintage Coffee",
+            timeShape: "Coffee, beach, then time to pack",
+            weather: "There is often a line at the café, so go early.",
+            itemTitle: "Island Vintage Coffee",
+            itemBody: "Your named stops, in order: breakfast at Island Vintage Coffee. The rest of the day is free time.",
+            fit: "There is nothing booked, so it is easy to stop early.",
+            timeline: [
+              { time: "8:00 AM", title: "Breakfast at Island Vintage Coffee (Royal Hawaiian Center)", copy: "2301 Kalākaua Avenue. Opens at 5 AM every day." },
+              { time: "9:30 AM", title: "Last swim", copy: "Nothing is scheduled.", kind: "flexible" },
+              { time: "11:30 AM", title: "Pack and travel", copy: "Keep the rest of the day for checkout and the journey.", kind: "flexible" }
             ]
           }
         ],
@@ -8110,56 +8515,87 @@ window.HB_TRIP_HELPERS.getConcreteTripTemplates = function(city, areas) {
             ]
           }
         ],
+        // Rebuilt 2026-12-31 from places in the reviewed guide. "weather" holds closing days and booking notes.
         Phuket: [
           {
-            title: "First day at Kata Beach",
-            rationale: "Phuket starts better with the beach, one slower lunch, and a dinner nearby, not a transport-heavy opener that burns energy too early.",
-            highlight: "Kata sunset + beach dinner",
-            timeShape: "Beach-led day with a polished dinner close",
-            weather: "Keep the first day beach-forward so the trip starts feeling like a vacation immediately.",
-            itemTitle: "Kata opener + seaside dinner",
-            itemBody: "Start with the sand, a slower lunch, and a dinner close to where you are staying so Phuket immediately feels easy without feeling empty.",
-            fit: "It brings in the island mood most travelers want right away while still giving the day some real shape.",
-            timeline: [
-              { time: "9:30 AM", title: "Kata Beach start", copy: "Stay close to the beach so the first stretch stays simple and vacation-like." },
-              { time: "11:30 AM", title: "Coffee at The Boathouse or nearby beach cafe", copy: "Use one easy stop so the day feels relaxed and not just empty time between swims." },
-              { time: "1:00 PM", title: "Lunch near the beach", copy: "Keep the middle of the day easy and close to the water." },
-              { time: "5:30 PM", title: "Kata viewpoint or sunset beach walk", copy: "Let the late afternoon be about water and a slower reset instead of a bigger transfer." },
-              { time: "8:00 PM", title: "Dinner at Mom Tri's Kitchen", copy: "A stronger first-day dinner is enough to make Phuket feel good immediately." }
-            ]
-          },
-          {
-            title: "Old Phuket Town + market day",
-            rationale: "This adds a more textured side of Phuket that feels clearly different from beach-only resort time.",
+            title: "Phuket Old Town",
+            rationale: "Colored shophouses, southern Thai cooking and a rum distillery.",
             highlight: "Old Phuket Town",
-            timeShape: "Town day with room to wander",
-            weather: "Keep this day focused on town so it feels distinct from the coast days.",
-            itemTitle: "Old Phuket Town + softer return",
-            itemBody: "Spend the morning and lunch in Old Phuket Town, then keep the second half lighter and more open instead of treating the island like beach time only.",
-            fit: "It keeps the trip from becoming one-note while still feeling easy to follow.",
+            timeShape: "Café, old streets, long lunch, rum, seafood",
+            weather: "Book the distillery visit ahead; tours are at 1, 3 and 5 PM.",
+            itemTitle: "Cafe Delight + Raya + Chalong Bay Rum Distillery",
+            itemBody: "Your named stops, in order: breakfast at Cafe Delight, lunch at Raya, Chalong Bay Rum Distillery and dinner at Kan Eang Restaurant. The rest of the day is free time.",
+            fit: "You start in town and work south for dinner.",
             timeline: [
-              { time: "9:30 AM", title: "Old Phuket Town streets", copy: "Use the morning for the island's more colorful and textured urban side." },
-              { time: "11:00 AM", title: "Soi Romanee and market-lane continuation", copy: "Let one connected old-town stretch carry the day instead of splitting it with another zone too early." },
-              { time: "1:00 PM", title: "Lunch at One Chun", copy: "Keep lunch rooted in the district already defining the day." },
-              { time: "4:30 PM", title: "Rang Hill or cafe pause", copy: "Use one easy scenic continuation before shifting back toward the coast." },
-              { time: "7:30 PM", title: "Return for a quieter beach evening", copy: "Let the second half of the day relax back into the beach rhythm." }
+              { time: "9:00 AM", title: "Breakfast at Cafe Delight", copy: "27 Ratsada Road. Open from 8 AM to 6 PM every day." },
+              { time: "10:15 AM", title: "Walk through the old streets", copy: "Look for the painted shophouses on Thalang Road.", kind: "flexible" },
+              { time: "12:30 PM", title: "Lunch at Raya", copy: "48/1 Dibuk Road. Known for crab curry." },
+              { time: "2:30 PM", title: "Free time", copy: "Nothing is booked.", kind: "flexible" },
+              { time: "5:00 PM", title: "Chalong Bay Rum Distillery", copy: "14/2 Soi Palai 2. The bar is open until 11 PM." },
+              { time: "7:00 PM", title: "Dinner at Kan Eang Restaurant", copy: "On the water in Chalong. Open until 11 PM every day." }
             ]
           },
           {
-            title: "Island outing day",
-            rationale: "Phuket gets one clearer outing day here without making every day about transfers and movement.",
-            highlight: "Boat outing or quieter beach cove",
-            timeShape: "Water outing day with a softer return",
-            weather: "Keep the evening soft after the outing so the trip still feels restorative overall.",
-            itemTitle: "Boat day + quiet evening",
-            itemBody: "Use one day for a boat outing or a farther beach, then return for a simpler dinner rather than trying to make the evening compete too.",
-            fit: "It broadens the trip while protecting the slower island pace.",
+            title: "Phang Nga Bay by sea canoe",
+            rationale: "Sea caves and hidden lagoons among the limestone islands.",
+            highlight: "Phang Nga Bay",
+            timeShape: "Full day on the water, quiet evening",
+            weather: "Weather can change the trip, so keep a spare day in mind. Take a dry bag and sun protection.",
+            itemTitle: "John Gray's Sea Canoe",
+            itemBody: "Your named stops, in order: John Gray's Sea Canoe. The rest of the day is free time.",
+            fit: "The tour fills the day, so the evening is free.",
             timeline: [
-              { time: "9:00 AM", title: "Boat or beach outing", copy: "Use one proper outing day instead of scattering small excursions across the whole trip." },
-              { time: "11:30 AM", title: "Snorkel or cove-side continuation", copy: "Let the outing actually breathe instead of rushing straight from stop to stop." },
-              { time: "1:00 PM", title: "Lunch on the outing", copy: "Keep the middle of the day tied to the water." },
-              { time: "4:30 PM", title: "Return and pool or beach reset", copy: "Build in a softer landing back on Phuket so the excursion does not dominate the whole evening." },
-              { time: "7:30 PM", title: "Dinner at Acqua Restaurant", copy: "A softer evening helps the day stay enjoyable." }
+              { time: "10:30 AM", title: "John Gray's Sea Canoe", copy: "Book ahead and confirm your pickup time; trips leave from the east coast." },
+              { time: "6:30 PM", title: "Free evening", copy: "Rest after a day on the water.", kind: "flexible" },
+              { time: "8:00 PM", title: "Dinner near your hotel (your choice)", copy: "Nothing is booked.", kind: "flexible" }
+            ]
+          },
+          {
+            title: "Zip lines and Kata",
+            rationale: "Treetops in the morning, a beach afternoon and sunset from the rocks.",
+            highlight: "Flying Hanuman",
+            timeShape: "Treetops, beach, sunset, booked dinner",
+            weather: "Wear closed shoes for the zip lines.",
+            itemTitle: "Flying Hanuman + Kata Rocks Lounge and Bar + Mom Tri's Kitchen",
+            itemBody: "Your named stops, in order: Flying Hanuman, drinks at Kata Rocks Lounge and Bar and dinner at Mom Tri's Kitchen. The rest of the day is free time.",
+            fit: "The afternoon stops are along one bay.",
+            timeline: [
+              { time: "9:30 AM", title: "Flying Hanuman", copy: "89/16 Soi Namtok Kathu. Open from 8 AM to 5 PM every day; book ahead." },
+              { time: "12:30 PM", title: "Lunch nearby (your choice)", copy: "Nothing is booked.", kind: "flexible" },
+              { time: "2:00 PM", title: "Afternoon at Kata beach", copy: "Nothing is booked.", kind: "flexible" },
+              { time: "5:30 PM", title: "Drinks at Kata Rocks Lounge and Bar", copy: "On Kok Tanode Road. Go before sunset." },
+              { time: "7:30 PM", title: "Dinner at Mom Tri's Kitchen", copy: "12 Kata Noi Road. Above the sea; book ahead." }
+            ]
+          },
+          {
+            title: "Bang Tao and a special dinner",
+            rationale: "A lazy beach day and the trip's big dinner.",
+            highlight: "PRU",
+            timeShape: "Beach day, free time, booked dinner",
+            weather: "PRU is closed for dinner on Sundays and Mondays, and serves a set menu only.",
+            itemTitle: "Catch Beach Club + PRU",
+            itemBody: "Your named stops, in order: lunch at Catch Beach Club and dinner at PRU. The rest of the day is free time.",
+            fit: "Both stops are in the northwest of the island.",
+            timeline: [
+              { time: "10:00 AM", title: "Morning at Bang Tao beach", copy: "Nothing is booked.", kind: "flexible" },
+              { time: "12:30 PM", title: "Lunch at Catch Beach Club", copy: "On Bang Tao beach. Lunch starts at noon every day." },
+              { time: "2:30 PM", title: "Free afternoon", copy: "Stay on the beach, then change for dinner.", kind: "flexible" },
+              { time: "6:30 PM", title: "Dinner at PRU", copy: "60/1 Srisoonthorn Road. Dinner seatings run from 5:45 PM to 7 PM.", closedDays: ["sun","mon"] }
+            ]
+          },
+          {
+            title: "Last morning in Rawai",
+            rationale: "A good breakfast, a last look at the sea, and time to pack.",
+            highlight: "Crème Café",
+            timeShape: "Breakfast, seafront walk, then time to pack",
+            weather: "The airport is at the other end of the island, so leave extra time.",
+            itemTitle: "Crème Café",
+            itemBody: "Your named stops, in order: breakfast at Crème Café. The rest of the day is free time.",
+            fit: "There is nothing booked, so it is easy to stop early.",
+            timeline: [
+              { time: "8:30 AM", title: "Breakfast at Crème Café (Rawai)", copy: "35/32 Moo 1, Rawai. Open from 7:30 AM to 5 PM every day." },
+              { time: "9:45 AM", title: "Last walk by the sea", copy: "Nothing is scheduled.", kind: "flexible" },
+              { time: "11:30 AM", title: "Pack and travel", copy: "Keep the rest of the day for checkout and the journey.", kind: "flexible" }
             ]
           }
         ],
@@ -8425,56 +8861,89 @@ window.HB_TRIP_HELPERS.getConcreteTripTemplates = function(city, areas) {
             ]
           }
         ],
+        // Rebuilt 2026-12-31 from places in the reviewed guide. "weather" holds closing days and booking notes.
         QuebecCity: [
           {
-            title: "First day in Old Quebec",
-            rationale: "Quebec City opens best through the old streets, one overlook, and a dinner that feels historic without trying too hard.",
-            highlight: "Old Quebec + Terrasse Dufferin",
-            timeShape: "Storybook old-city day with a cozy close",
-            weather: "Keep the first day in the old city so the destination feels transportive immediately.",
-            itemTitle: "Old Quebec opener + cozy dinner",
-            itemBody: "Begin in Old Quebec with the terrace and one cozy dinner nearby, keeping the first day simple, atmospheric, and true to what people come here hoping to feel.",
-            fit: "It gives you the exact version of Quebec City most travelers hope for, without overcomplicating the route.",
+            title: "The Upper Town",
+            rationale: "The fortress, a very old house for lunch, and the boardwalk above the river.",
+            highlight: "Citadelle de Québec",
+            timeShape: "Fortress morning, old-town afternoon, booked dinner",
+            weather: "Chez Boulay is closed for dinner on Sundays and Mondays. Wear shoes with grip in winter.",
+            itemTitle: "Citadelle de Québec + Aux Anciens Canadiens + Morrin Centre",
+            itemBody: "Your named stops, in order: Citadelle de Québec, lunch at Aux Anciens Canadiens, Morrin Centre and dinner at Chez Boulay. The rest of the day is free time.",
+            fit: "Everything is inside or beside the walls.",
             timeline: [
-              { time: "9:30 AM", title: "Terrasse Dufferin start", copy: "Begin with the city's clearest overlook so Quebec City feels transportive from the first hour." },
-              { time: "11:00 AM", title: "Old Quebec streets continuation", copy: "Let the old streets and small squares carry the late morning instead of expanding farther." },
-              { time: "1:00 PM", title: "Lunch in Old Quebec", copy: "Keep lunch inside the old city so the day stays atmospheric and compact." },
-              { time: "4:30 PM", title: "Lower-town pause or overlook return", copy: "Use one softer scenic follow-through before the evening settles in." },
-              { time: "8:00 PM", title: "Dinner in Old Quebec", copy: "A warm first-night meal fits the mood better than pushing beyond the walls." }
+              { time: "10:00 AM", title: "Citadelle de Québec", copy: "1 Côte de la Citadelle. Seen on a guided tour." },
+              { time: "12:30 PM", title: "Lunch at Aux Anciens Canadiens", copy: "34 Rue Saint-Louis. Traditional Quebec cooking from noon to 9 PM every day." },
+              { time: "2:00 PM", title: "Walk Dufferin Terrace", copy: "See the Château Frontenac and the river.", kind: "flexible" },
+              { time: "3:30 PM", title: "Morrin Centre", copy: "44 Chaussée des Écossais. An old jail and a beautiful library; tours run until 4:30 PM." },
+              { time: "5:00 PM", title: "Free time", copy: "Nothing is booked.", kind: "flexible" },
+              { time: "7:00 PM", title: "Dinner at Chez Boulay", copy: "1110 Rue Saint-Jean. Northern flavors; book online.", closedDays: ["sun","mon"] }
             ]
           },
           {
-            title: "Petit Champlain + Château side day",
-            rationale: "Quebec City gets its strongest first-time walking day here, and the setting does most of the work once you keep the route compact.",
-            highlight: "Petit Champlain + Château Frontenac",
-            timeShape: "Iconic walking day with time to stroll",
-            weather: "Let the district itself carry the day instead of trying to add too many farther neighborhoods.",
-            itemTitle: "Petit Champlain day + long lunch",
-            itemBody: "Spend the morning and lunch around Petit Champlain and the Château, then let the afternoon stay scenic and easy rather than stretching for more distance.",
-            fit: "It turns the most iconic part of the city into a full satisfying day rather than a quick photo stop.",
+            title: "The Lower Town",
+            rationale: "A lively museum and the oldest shopping street in the city.",
+            highlight: "Musée de la civilisation",
+            timeShape: "Museum morning, Petit-Champlain, cocktails",
+            weather: "The museum is closed on most Mondays outside summer.",
+            itemTitle: "Musée de la civilisation + Le Cochon Dingue + Bar Artefact",
+            itemBody: "Your named stops, in order: Musée de la civilisation, lunch at Le Cochon Dingue and drinks at Bar Artefact. The rest of the day is free time.",
+            fit: "The day stays at the foot of the cliff.",
             timeline: [
-              { time: "9:30 AM", title: "Petit Champlain wandering", copy: "Start with the city's most storybook-feeling quarter and let it be the center of the day." },
-              { time: "11:30 AM", title: "Funicular or riverside continuation", copy: "Use one connected follow-through so the lower town still feels like a full chapter." },
-              { time: "1:00 PM", title: "Lunch near the lower town", copy: "Keep lunch inside the district already defining the day." },
-              { time: "4:00 PM", title: "Château Frontenac and upper town walk", copy: "Let the afternoon stay scenic and close by rather than forcing more distance." },
-              { time: "7:30 PM", title: "Quiet evening in the old city", copy: "Finish with one more atmospheric old-city stretch instead of another heavier stop." }
+              { time: "10:00 AM", title: "Musée de la civilisation", copy: "85 Rue Dalhousie. Open until 5 PM.", closedDays: ["mon"] },
+              { time: "12:30 PM", title: "Lunch at Le Cochon Dingue (Champlain)", copy: "46 Boulevard Champlain. Open from 8 AM to 9 PM every day." },
+              { time: "2:00 PM", title: "Explore Petit-Champlain and Place Royale", copy: "Nothing is scheduled.", kind: "flexible" },
+              { time: "5:00 PM", title: "Drinks at Bar Artefact (Auberge Saint-Antoine)", copy: "8 Rue Saint-Antoine. Open from noon to 10 PM every day." },
+              { time: "7:00 PM", title: "Dinner in the Lower Town (your choice)", copy: "Nothing is booked.", kind: "flexible" }
             ]
           },
           {
-            title: "Plains + softer close",
-            rationale: "This adds one more day that feels broader and calmer after the denser old-city walking, so the trip does not repeat its own mood too much.",
-            highlight: "Plains of Abraham",
-            timeShape: "Calmer city day with room to breathe",
-            weather: "Keep this day lighter on purpose so the city does not start feeling repetitive.",
-            itemTitle: "Plains walk + easy evening",
-            itemBody: "Start with the Plains or another open-air stretch, then let the rest of the day stay low-pressure and elegant instead of returning to denser old-city walking all day.",
-            fit: "It rounds out Quebec City without forcing too much more historic density into the trip.",
+            title: "The Plains of Abraham",
+            rationale: "Quebec's art, a famous battlefield and the city from the 31st floor.",
+            highlight: "Musée national des beaux-arts du Québec",
+            timeShape: "Art museum, park lunch, history, view",
+            weather: "The art museum is closed on Mondays.",
+            itemTitle: "Musée national des beaux-arts du Québec + La Maison Smith + Plains of Abraham Museum",
+            itemBody: "Your named stops, in order: Musée national des beaux-arts du Québec, lunch at La Maison Smith, Plains of Abraham Museum and Observatoire de la Capitale. The rest of the day is free time.",
+            fit: "It is one walk through a big park.",
             timeline: [
-              { time: "9:30 AM", title: "Plains of Abraham walk", copy: "Use the morning for one of the city's broader, calmer stretches." },
-              { time: "11:30 AM", title: "Citadelle or overlook continuation", copy: "Add one nearby follow-through so the open-air day still feels fully shaped." },
-              { time: "1:30 PM", title: "Long lunch", copy: "Let lunch slow the day down rather than accelerate it." },
-              { time: "4:30 PM", title: "Cafe or bookshop pause", copy: "Use one softer afternoon beat so the final full day stays elegant and unforced." },
-              { time: "6:30 PM", title: "Easy final dinner in Old Quebec", copy: "Finish with one more low-pressure old-city evening instead of another denser plan." }
+              { time: "10:00 AM", title: "Musée national des beaux-arts du Québec", copy: "179 Grande Allée West. Open until 5 PM.", closedDays: ["mon"] },
+              { time: "12:30 PM", title: "Lunch at La Maison Smith (Plains of Abraham)", copy: "A café in the park, open from 7 AM every day." },
+              { time: "2:00 PM", title: "Plains of Abraham Museum", copy: "835 Avenue Wilfrid-Laurier. Open until 5 PM every day." },
+              { time: "4:00 PM", title: "Observatoire de la Capitale", copy: "1037 Rue De La Chevrotière, 31st floor. Closes at 5 PM." },
+              { time: "6:30 PM", title: "Dinner on Grande Allée (your choice)", copy: "Nothing is booked.", kind: "flexible" }
+            ]
+          },
+          {
+            title: "The old monastery and a special dinner",
+            rationale: "A quiet museum, a market lunch, and the trip's big dinner.",
+            highlight: "Le Continental",
+            timeShape: "Monastery morning, market, booked dinner",
+            weather: "Book Le Continental ahead.",
+            itemTitle: "Monastère des Augustines + Grand Marché de Québec + Le Continental",
+            itemBody: "Your named stops, in order: Monastère des Augustines, lunch at Grand Marché de Québec and dinner at Le Continental. The rest of the day is free time.",
+            fit: "The free afternoon leaves energy for the evening.",
+            timeline: [
+              { time: "10:00 AM", title: "Monastère des Augustines", copy: "77 Rue des Remparts. The museum is open until 5 PM every day." },
+              { time: "12:30 PM", title: "Lunch at Grand Marché de Québec", copy: "220 Boulevard Wilfrid-Hamel. Open from 9 AM every day." },
+              { time: "2:30 PM", title: "Free afternoon", copy: "Rest before dinner.", kind: "flexible" },
+              { time: "6:30 PM", title: "Dinner at Le Continental", copy: "26 Rue Saint-Louis. Classic dishes finished at the table, from 4 PM every day." }
+            ]
+          },
+          {
+            title: "Last morning on Rue Saint-Jean",
+            rationale: "Croissants, a last walk, and time to pack.",
+            highlight: "Paillard",
+            timeShape: "Bakery, short walk, then time to pack",
+            weather: "Check the bakery's opening time before you go.",
+            itemTitle: "Paillard",
+            itemBody: "Your named stops, in order: breakfast at Paillard. The rest of the day is free time.",
+            fit: "There is nothing booked, so it is easy to stop early.",
+            timeline: [
+              { time: "9:00 AM", title: "Breakfast at Paillard (Rue Saint-Jean)", copy: "1097 Rue Saint-Jean." },
+              { time: "10:00 AM", title: "Last walk along the walls", copy: "Nothing is scheduled.", kind: "flexible" },
+              { time: "12:00 PM", title: "Pack and travel", copy: "Keep the rest of the day for checkout and the journey.", kind: "flexible" }
             ]
           }
         ],
@@ -8531,56 +9000,88 @@ window.HB_TRIP_HELPERS.getConcreteTripTemplates = function(city, areas) {
             ]
           }
         ],
+        // Rebuilt 2026-12-31 from places in the reviewed guide. "weather" holds closing days and booking notes.
         Bali: [
           {
-            title: "Seminyak opening day",
-            rationale: "Bali opens best when the first day stays stylish, easy, and coastal instead of trying to jump straight into a full-island itinerary.",
-            highlight: "Seminyak beach + sunset dinner",
-            timeShape: "Beach-led opener with a warm evening",
-            weather: "Keep the first day close to Seminyak so Bali feels smooth and indulgent right away.",
-            itemTitle: "Seminyak beach day + sunset dinner",
-            itemBody: "Start with one easier beach-and-cafe stretch, then let the day build toward a sunset dinner instead of sending the route across the island too soon.",
-            fit: "It gives Bali an unmistakable opening mood without using too much energy too early.",
+            title: "Ubud on foot",
+            rationale: "Monkeys in the forest, craft shops and crispy duck, all in the middle of Ubud.",
+            highlight: "Monkey Forest Ubud",
+            timeShape: "Forest morning, long lunch, easy evening",
+            weather: "Keep food, glasses and loose things out of the monkeys' reach.",
+            itemTitle: "Monkey Forest Ubud + Bebek Bengil + Hujan Locale",
+            itemBody: "Your named stops, in order: Monkey Forest Ubud, lunch at Bebek Bengil and dinner at Hujan Locale. The rest of the day is free time.",
+            fit: "Everything is a walk or a short ride apart.",
             timeline: [
-              { time: "9:00 AM", title: "Coffee at Revolver Espresso", copy: "Begin with one recognizable Bali cafe moment so the trip feels underway from the first hour." },
-              { time: "10:30 AM", title: "Seminyak Beach walk", copy: "Use the late morning for one broad coastal stretch instead of overprogramming the arrival day." },
-              { time: "1:00 PM", title: "Lunch at Sea Circus", copy: "Keep lunch light and nearby so the beach mood stays intact." },
-              { time: "4:30 PM", title: "Petitenget or boutique pause", copy: "Use one easy afternoon continuation so the day still feels shaped." },
-              { time: "6:30 PM", title: "Sunset dinner at La Lucciola", copy: "Finish with a dinner that immediately delivers the polished side of Bali people usually imagine." }
+              { time: "9:00 AM", title: "Monkey Forest Ubud", copy: "On Jalan Monkey Forest. Opens at 9 AM; the last entry is at 5 PM." },
+              { time: "11:00 AM", title: "Explore the shops and lanes of Ubud", copy: "Nothing is scheduled.", kind: "flexible" },
+              { time: "1:00 PM", title: "Lunch at Bebek Bengil (Ubud)", copy: "On Jalan Hanoman, known for crispy duck. Check its hours before you go." },
+              { time: "3:00 PM", title: "Free afternoon", copy: "Rest, or book a massage.", kind: "flexible" },
+              { time: "7:00 PM", title: "Dinner at Hujan Locale", copy: "Jalan Sri Wedari 5. Open from noon to 10 PM every day." }
             ]
           },
           {
-            title: "Ubud contrast day",
-            rationale: "A second Bali day works best when one greener, slower inland chapter gets full room to breathe.",
-            highlight: "Ubud rice-terrace and temple rhythm",
-            timeShape: "Cultural day with scenic breathing room",
-            weather: "Leave extra room for traffic and slower pacing because Ubud feels best when it is not rushed.",
-            itemTitle: "Ubud outing + longer lunch",
-            itemBody: "Use Ubud for the day’s clear inland chapter, with one scenic or spiritual stop, a stronger lunch, and a softer afternoon close.",
-            fit: "It gives Bali more depth than beaches alone without making the day feel too ambitious.",
+            title: "Seminyak and the beach",
+            rationale: "Brunch, sand and a sunset by the pool on the west coast.",
+            highlight: "Potato Head Beach Club",
+            timeShape: "Brunch, beach, long lunch, sunset",
+            weather: "Potato Head charges a cover. Swim only between the flags; the currents are strong.",
+            itemTitle: "Sisterfields + Merah Putih + Potato Head Beach Club",
+            itemBody: "Your named stops, in order: breakfast at Sisterfields, lunch at Merah Putih and Potato Head Beach Club. The rest of the day is free time.",
+            fit: "The stops are all in Seminyak.",
             timeline: [
-              { time: "8:30 AM", title: "Early start for Tegallalang or Campuhan Ridge", copy: "Go earlier so the scenic portion feels calmer and more worthwhile." },
-              { time: "11:00 AM", title: "Temple or central Ubud continuation", copy: "Add one cultural follow-through so the inland day feels rounded out, not one-note." },
-              { time: "1:00 PM", title: "Lunch at Hujan Locale", copy: "Use lunch to make the Ubud chapter feel generous instead of rushed." },
-              { time: "4:00 PM", title: "Ubud market or river-side pause", copy: "Keep the afternoon softer so the day does not become a nonstop car-and-stop loop." },
-              { time: "7:30 PM", title: "Dinner at Sangsaka", copy: "Finish quietly so the island day still feels restorative." }
+              { time: "9:00 AM", title: "Breakfast at Sisterfields", copy: "Jalan Kayu Cendana 7. Open from 7 AM to 9 PM every day." },
+              { time: "10:30 AM", title: "Morning at the beach", copy: "Nothing is scheduled.", kind: "flexible" },
+              { time: "1:00 PM", title: "Lunch at Merah Putih", copy: "Jalan Petitenget 100X. Indonesian food; lunch is from noon to 3 PM." },
+              { time: "4:00 PM", title: "Potato Head Beach Club (Seminyak)", copy: "Jalan Petitenget 51B. Open until midnight or later; stay for sunset." },
+              { time: "7:30 PM", title: "Dinner in Seminyak (your choice)", copy: "Nothing is booked.", kind: "flexible" }
             ]
           },
           {
-            title: "Uluwatu close",
-            rationale: "A final Bali day should feel broad, scenic, and simple, with one big coastal payoff instead of too many smaller plans.",
-            highlight: "Uluwatu cliffs",
-            timeShape: "Scenic coastal day with a stronger close",
-            weather: "Treat the southern coast as the whole point of the day rather than stacking more stops around it.",
-            itemTitle: "Uluwatu cliffs + final seafood dinner",
-            itemBody: "Build around one dramatic cliffside chapter, then let the evening close with a beach or seafood dinner instead of returning to busier sightseeing.",
-            fit: "It rounds out Bali with the kind of scenery that feels memorable without forcing one more packed day.",
+            title: "Water slides and Uluwatu",
+            rationale: "A water park in the morning and a clifftop temple at the end of the day.",
+            highlight: "Uluwatu Temple",
+            timeShape: "Water park, cliff temple, sunset drinks",
+            weather: "The drive south can be slow in the afternoon, so leave early.",
+            itemTitle: "Waterbom Bali + Uluwatu Temple + Single Fin",
+            itemBody: "Your named stops, in order: Waterbom Bali, Uluwatu Temple and drinks at Single Fin. The rest of the day is free time.",
+            fit: "You work your way south through the day.",
             timeline: [
-              { time: "10:00 AM", title: "Slow start toward Uluwatu", copy: "Begin a little later on purpose so the final day feels easier." },
-              { time: "12:00 PM", title: "Clifftop walk or beach below", copy: "Let the coastal landscape carry the middle of the day instead of overfilling it." },
-              { time: "1:30 PM", title: "Lunch at Mana Uluwatu", copy: "Keep lunch tied to the coast so the route stays clean." },
-              { time: "5:00 PM", title: "Uluwatu Temple or sunset setup", copy: "Use one late-day continuation that builds naturally toward the evening payoff." },
-              { time: "7:30 PM", title: "Seafood dinner at Jimbaran Bay", copy: "Finish with a classic Bali close that still feels easy and celebratory." }
+              { time: "9:30 AM", title: "Waterbom Bali", copy: "Jalan Kartika Plaza, Kuta. Open from 9 AM to 6 PM every day." },
+              { time: "1:00 PM", title: "Lunch in Kuta or on the way south (your choice)", copy: "Nothing is booked.", kind: "flexible" },
+              { time: "4:30 PM", title: "Uluwatu Temple", copy: "A sea temple on the cliffs. Cover your knees and shoulders. We haven't been able to confirm its hours, so check before you go." },
+              { time: "6:30 PM", title: "Drinks at Single Fin", copy: "On the cliff at Suluban beach. Open until 10 PM, and until 2 AM on Wednesdays and Sundays." },
+              { time: "8:00 PM", title: "Dinner in Uluwatu (your choice)", copy: "Nothing is booked.", kind: "flexible" }
+            ]
+          },
+          {
+            title: "Rice terraces and a special dinner",
+            rationale: "Green hills in the morning and the trip's big dinner in Ubud.",
+            highlight: "Mozaic",
+            timeShape: "Hills morning, free afternoon, booked dinner",
+            weather: "Hire a driver for the morning. Book Mozaic ahead.",
+            itemTitle: "Clear Cafe Ubud + Mozaic",
+            itemBody: "Your named stops, in order: lunch at Clear Cafe Ubud and dinner at Mozaic. The rest of the day is free time.",
+            fit: "The free afternoon leaves energy for a long dinner.",
+            timeline: [
+              { time: "8:30 AM", title: "Drive to the rice terraces north of Ubud", copy: "Go early, before the heat and the crowds.", kind: "flexible" },
+              { time: "12:30 PM", title: "Lunch at Clear Cafe Ubud", copy: "Jalan Hanoman 8. Open from 8 AM to 11 PM every day." },
+              { time: "2:00 PM", title: "Free afternoon", copy: "Rest before dinner.", kind: "flexible" },
+              { time: "6:30 PM", title: "Dinner at Mozaic (Ubud)", copy: "On Jalan Raya Sanggingan. The dining room is open from 6 PM to 10 PM every day." }
+            ]
+          },
+          {
+            title: "Last morning in Ubud",
+            rationale: "A bakery breakfast, a last walk, and time to pack.",
+            highlight: "Monsieur Spoon",
+            timeShape: "Bakery, short walk, then time to pack",
+            weather: "Allow extra time for traffic on the way to the airport.",
+            itemTitle: "Monsieur Spoon",
+            itemBody: "Your named stops, in order: breakfast at Monsieur Spoon. The rest of the day is free time.",
+            fit: "There is nothing booked, so it is easy to stop early.",
+            timeline: [
+              { time: "8:30 AM", title: "Breakfast at Monsieur Spoon (Ubud)", copy: "Jalan Hanoman 10. Opens at 7 AM every day." },
+              { time: "9:30 AM", title: "Last walk and shopping", copy: "Nothing is scheduled.", kind: "flexible" },
+              { time: "11:30 AM", title: "Pack and travel", copy: "Keep the rest of the day for checkout and the journey.", kind: "flexible" }
             ]
           }
         ],
@@ -8637,56 +9138,88 @@ window.HB_TRIP_HELPERS.getConcreteTripTemplates = function(city, areas) {
             ]
           }
         ],
+        // Rebuilt 2026-12-31 from places in the reviewed guide. "weather" holds closing days and booking notes.
         Lima: [
           {
-            title: "Miraflores opening day",
-            rationale: "Lima starts best when the first day stays coastal, food-led, and easy to navigate instead of trying to split the city too quickly.",
-            highlight: "Miraflores cliffs",
-            timeShape: "Coastal city day with a polished dinner",
-            weather: "Keep the opener in Miraflores so Lima feels smooth and approachable right away.",
-            itemTitle: "Miraflores walk + standout dinner",
-            itemBody: "Use the cliffs, parks, and one strong meal to shape the first day, then keep the evening close instead of pushing across the city.",
-            fit: "It opens Lima with one of its clearest and most comfortable rhythms.",
+            title: "The old center and Museo Larco",
+            rationale: "Colonial squares and Peruvian art, then ancient gold and pottery in a garden villa.",
+            highlight: "Museo Larco",
+            timeShape: "Old center, art museum, garden lunch, treasures",
+            weather: "MALI is closed on Mondays.",
+            itemTitle: "MALI + Café del Museo Larco + Museo Larco",
+            itemBody: "Your named stops, in order: MALI, lunch at Café del Museo Larco and Museo Larco. The rest of the day is free time.",
+            fit: "You start in the center and work back toward the coast.",
             timeline: [
-              { time: "9:00 AM", title: "Coffee in Miraflores", copy: "Begin in one readable district so the city feels clear from the start." },
-              { time: "10:30 AM", title: "Malecón and Parque del Amor walk", copy: "Use the late morning for the broad coastal version of Lima that feels easiest to enjoy." },
-              { time: "1:00 PM", title: "Lunch at La Mar", copy: "A strong lunch helps Lima immediately register as a food city instead of just a coastal base." },
-              { time: "4:30 PM", title: "Larcomar or cliffside pause", copy: "Use one softer continuation before the evening so the day still feels shaped." },
-              { time: "7:30 PM", title: "Dinner at Rafael", copy: "Finish with one polished first-night meal that still belongs to the same side of the city." }
+              { time: "9:30 AM", title: "Walk around the Plaza Mayor", copy: "See the cathedral and the old balconies.", kind: "flexible" },
+              { time: "11:30 AM", title: "MALI (Museo de Arte de Lima)", copy: "In Parque de la Exposición. Opens at 10 AM.", closedDays: ["mon"] },
+              { time: "1:30 PM", title: "Lunch at Café del Museo Larco", copy: "In the museum garden. Reserve online." },
+              { time: "3:00 PM", title: "Museo Larco", copy: "Avenida Bolívar 1515. Open from 9 AM to 7 PM every day." },
+              { time: "7:30 PM", title: "Dinner in Miraflores (your choice)", copy: "Nothing is booked.", kind: "flexible" }
             ]
           },
           {
-            title: "Barranco contrast day",
-            rationale: "A second Lima day works best when one more character-rich neighborhood carries the route instead of competing with too many separate ambitions.",
-            highlight: "Barranco",
-            timeShape: "Neighborhood day with room to linger",
-            weather: "Let Barranco shape the pace and keep the route compact so the day stays appealing rather than busy.",
-            itemTitle: "Barranco streets + longer lunch",
-            itemBody: "Build around Barranco’s art, cafes, and slower streets, then give the afternoon enough room to stay local and unhurried.",
-            fit: "It gives Lima a more personal, creative chapter after the smoother Miraflores opener.",
+            title: "Miraflores and the clifftop",
+            rationale: "A museum of memory, the path above the sea, and dinner beside ancient ruins.",
+            highlight: "Huaca Pucllana",
+            timeShape: "Museum, cliff walk, ceviche, sunset",
+            weather: "The museum is closed on Mondays. La Mar serves lunch only.",
+            itemTitle: "LUM + La Mar + Larcomar",
+            itemBody: "Your named stops, in order: LUM, lunch at La Mar, Larcomar and dinner at Restaurante Huaca Pucllana. The rest of the day is free time.",
+            fit: "It is one long walk along the cliffs.",
             timeline: [
-              { time: "9:30 AM", title: "Barranco morning walk", copy: "Begin where the city feels more textured and local instead of repeating the first day’s rhythm." },
-              { time: "11:30 AM", title: "Bridge of Sighs and cafe continuation", copy: "Let the neighborhood do the work instead of trying to force another major attraction." },
-              { time: "1:30 PM", title: "Lunch at Isolina", copy: "Use a longer lunch to keep the district-led day generous and memorable." },
-              { time: "4:30 PM", title: "Gallery or seaside continuation", copy: "Choose one close follow-through so the afternoon still feels shaped." },
-              { time: "7:30 PM", title: "Cocktails or dinner in Barranco", copy: "Finish in the same area so the neighborhood chapter feels complete." }
+              { time: "10:00 AM", title: "LUM (Lugar de la Memoria)", copy: "Bajada San Martín 151. Remembers the years of violence from 1980 to 2000.", closedDays: ["mon"] },
+              { time: "12:30 PM", title: "Lunch at La Mar (Miraflores)", copy: "Avenida La Mar 770. Ceviche; go early to avoid a wait." },
+              { time: "2:30 PM", title: "Walk the Malecón", copy: "Parks and views above the ocean.", kind: "flexible" },
+              { time: "5:00 PM", title: "Larcomar", copy: "Shops and terraces built into the cliff." },
+              { time: "7:00 PM", title: "Dinner at Restaurante Huaca Pucllana", copy: "Next to a floodlit adobe pyramid. Book online." }
             ]
           },
           {
-            title: "Centro and softer close",
-            rationale: "A final Lima day should still give the trip one historic contrast, but in a way that leaves enough room to end comfortably.",
-            highlight: "Historic center",
-            timeShape: "Historic day with a gentler final stretch",
-            weather: "Use the historic center as the main event, then let the rest of the day soften back down.",
-            itemTitle: "Centro walk + final coastal dinner",
-            itemBody: "Start with the historic center and one stronger lunch, then end the trip back near the coast for a calmer evening close.",
-            fit: "It rounds out Lima with a broader city view without making the final day feel too dense.",
+            title: "Barranco",
+            rationale: "Lima's arty district: old mansions, murals and a bar in a grand house.",
+            highlight: "Museo Pedro de Osma",
+            timeShape: "Mansion, long lunch, modern art, cocktails",
+            weather: "Both museums are closed on Mondays.",
+            itemTitle: "Museo Pedro de Osma + Isolina + MAC Lima",
+            itemBody: "Your named stops, in order: Museo Pedro de Osma, lunch at Isolina, MAC Lima and drinks at Ayahuasca Restobar. The rest of the day is free time.",
+            fit: "Everything is in one neighborhood.",
             timeline: [
-              { time: "9:00 AM", title: "Plaza Mayor and cathedral area", copy: "Use the morning for the city’s most historic chapter while the day still feels fresh." },
-              { time: "11:30 AM", title: "Monastery or old-streets continuation", copy: "Stay in the center long enough that the historic morning feels complete." },
-              { time: "1:00 PM", title: "Lunch at El Bodegón", copy: "Use lunch to slow the transition before the day eases back down." },
-              { time: "4:30 PM", title: "Return and coastal pause", copy: "Let the late afternoon feel lighter rather than adding another full district." },
-              { time: "7:30 PM", title: "Final dinner by the water", copy: "Finish with one easier evening that leaves Lima feeling balanced." }
+              { time: "10:30 AM", title: "Museo Pedro de Osma", copy: "Avenida Pedro de Osma 421. Colonial art in a seaside mansion.", closedDays: ["mon"] },
+              { time: "12:45 PM", title: "Lunch at Isolina (Barranco)", copy: "Avenida San Martín 101. Big plates of home-style cooking." },
+              { time: "2:45 PM", title: "MAC Lima", copy: "Avenida Grau 1511. Contemporary art, open until 7 PM.", closedDays: ["mon"] },
+              { time: "4:30 PM", title: "Wander past the murals to the Bridge of Sighs", copy: "Nothing is scheduled.", kind: "flexible" },
+              { time: "7:30 PM", title: "Drinks at Ayahuasca Restobar", copy: "Avenida San Martín 130, in an old mansion. It serves food too." }
+            ]
+          },
+          {
+            title: "Gold and a special dinner",
+            rationale: "A museum of gold and weapons, a free afternoon, and the trip's big dinner.",
+            highlight: "Maido",
+            timeShape: "Museum morning, free afternoon, booked dinner",
+            weather: "Maido is closed on Sundays; tables open two months ahead on the first of the month. The gold museum's site is old, so check its hours.",
+            itemTitle: "Museo Oro del Perú + Maido",
+            itemBody: "Your named stops, in order: Museo Oro del Perú and dinner at Maido. The rest of the day is free time.",
+            fit: "The free afternoon leaves energy for a long dinner.",
+            timeline: [
+              { time: "10:30 AM", title: "Museo Oro del Perú", copy: "Alonso de Molina 1100, in Surco. Take a taxi." },
+              { time: "1:00 PM", title: "Lunch in Miraflores (your choice)", copy: "Nothing is booked.", kind: "flexible" },
+              { time: "2:30 PM", title: "Free afternoon", copy: "Rest before dinner.", kind: "flexible" },
+              { time: "7:00 PM", title: "Dinner at Maido", copy: "Calle San Martín 399, Miraflores. Japanese and Peruvian cooking.", closedDays: ["sun"] }
+            ]
+          },
+          {
+            title: "Last morning in Miraflores",
+            rationale: "Good bread, a last look at the sea, and time to pack.",
+            highlight: "El Pan de la Chola",
+            timeShape: "Bakery, short walk, then time to pack",
+            weather: "Allow extra time for traffic on the way to the airport.",
+            itemTitle: "El Pan de la Chola",
+            itemBody: "Your named stops, in order: breakfast at El Pan de la Chola. The rest of the day is free time.",
+            fit: "There is nothing booked, so it is easy to stop early.",
+            timeline: [
+              { time: "9:00 AM", title: "Breakfast at El Pan de la Chola", copy: "Avenida Mariscal La Mar 918. Open from 7 AM to 9 PM every day." },
+              { time: "10:00 AM", title: "Last walk by the ocean", copy: "Nothing is scheduled.", kind: "flexible" },
+              { time: "12:00 PM", title: "Pack and travel", copy: "Keep the rest of the day for checkout and the journey.", kind: "flexible" }
             ]
           }
         ],
@@ -8862,56 +9395,89 @@ window.HB_TRIP_HELPERS.getConcreteTripTemplates = function(city, areas) {
             ]
           }
         ],
+        // Rebuilt 2026-12-31 from places in the reviewed guide. "weather" holds closing days and booking notes.
         Bogota: [
           {
-            title: "La Candelaria opening day",
-            rationale: "Bogota starts strongest when the first day stays inside the historic core and lets the old streets, plazas, and museum layer shape the pace.",
-            highlight: "La Candelaria + Plaza Bolívar",
-            timeShape: "Historic city day with one stronger close",
-            weather: "Keep the opening day compact and central so the altitude and city scale feel manageable right away.",
-            itemTitle: "La Candelaria walk + classic dinner",
-            itemBody: "Use La Candelaria for the morning and lunch, then keep the afternoon nearby and let one stronger evening meal close the day.",
-            fit: "It gives Bogota a clear first chapter without making the trip feel like a museum sprint.",
-            timeline: [
-              { time: "9:00 AM", title: "Coffee at Azahar in La Candelaria", copy: "Begin in the old center so the city's atmosphere arrives before the logistics do." },
-              { time: "10:30 AM", title: "Plaza Bolívar and old-streets walk", copy: "Let the district carry the morning instead of scattering the route too quickly." },
-              { time: "1:00 PM", title: "Lunch at Prudencia", copy: "A proper lunch helps the historic day feel generous instead of overstructured." },
-              { time: "4:00 PM", title: "Gold Museum or quieter courtyard pause", copy: "Choose one nearby continuation so the afternoon stays practical and shaped." },
-              { time: "7:30 PM", title: "Dinner at Casa San Isidro", copy: "Finish with one warmer evening that still belongs to the same side of the city." }
-            ]
-          },
-          {
-            title: "Monserrate + Chapinero day",
-            rationale: "One Bogota day should center on the city’s broadest viewpoint, then soften into a more lived-in neighborhood chapter.",
+            title: "Monserrate and Bolívar's house",
+            rationale: "Up the mountain in the clear morning air, then the liberator's garden.",
             highlight: "Monserrate",
-            timeShape: "Scenic city day with a neighborhood follow-through",
-            weather: "Go earlier for the hill so the rest of the day can stay slower and more comfortable.",
-            itemTitle: "Monserrate + Chapinero afternoon",
-            itemBody: "Use Monserrate as the clear morning anchor, then shift into Chapinero or Zona G for a longer lunch and an easier second half.",
-            fit: "It gives Bogota one standout city view without making the entire day feel vertical and heavy.",
+            timeShape: "Mountain morning, lunch with a view, house museum",
+            weather: "Bogotá is high up, so take the first day slowly. Ride up rather than walk. Quinta de Bolívar is closed on Mondays.",
+            itemTitle: "Monserrate + Casa Santa Clara + Quinta de Bolívar",
+            itemBody: "Your named stops, in order: Monserrate, lunch at Casa Santa Clara, Quinta de Bolívar and dinner at Salvo Patria. The rest of the day is free time.",
+            fit: "The house is at the foot of the mountain.",
             timeline: [
-              { time: "8:30 AM", title: "Early Monserrate outing", copy: "Go earlier so the city’s biggest view feels smoother and more worth the effort." },
-              { time: "11:00 AM", title: "Viewpoint continuation or slow descent", copy: "Stay with the mountain long enough that the morning feels complete." },
-              { time: "1:00 PM", title: "Lunch in Zona G", copy: "Use lunch to reset the day and move into a more comfortable district." },
-              { time: "4:30 PM", title: "Chapinero coffee or design pause", copy: "Let the second half stay neighborhood-led instead of forcing another big sight." },
-              { time: "7:30 PM", title: "Dinner at El Chato", copy: "Finish with a stronger meal in the same part of the city so the day lands cleanly." }
+              { time: "9:00 AM", title: "Monserrate", copy: "Take the funicular or the cable car from the lower station." },
+              { time: "12:00 PM", title: "Lunch at Casa Santa Clara (Monserrate)", copy: "At the top. Colombian dishes; book online." },
+              { time: "2:30 PM", title: "Quinta de Bolívar", copy: "Calle 21 No. 4A-30 Este. Open until 5 PM.", closedDays: ["mon"] },
+              { time: "4:00 PM", title: "Free time", copy: "Nothing is booked.", kind: "flexible" },
+              { time: "7:00 PM", title: "Dinner at Salvo Patria", copy: "Carrera 4 Bis No. 58-60. Book online and check its days." }
             ]
           },
           {
-            title: "Softer final Bogota stretch",
-            rationale: "The last Bogota day should feel more local and less monumental, with enough room to end comfortably at altitude.",
-            highlight: "Cafe and neighborhood close",
-            timeShape: "Lighter city day with one clear mood",
-            weather: "Treat the final day as a slower district day rather than trying to force another major landmark chapter.",
-            itemTitle: "Neighborhood cafes + final dinner",
-            itemBody: "Use one calmer district, a stronger lunch, and a final dinner that feels grounded in the city instead of repeating the bigger sightseeing days.",
-            fit: "It lets Bogota end with texture and calm rather than one more hard push.",
+            title: "La Candelaria",
+            rationale: "Gold, old houses and craft beer in the historic center.",
+            highlight: "Museo del Oro",
+            timeShape: "Gold museum, old houses, squares, beer",
+            weather: "Museo de Bogotá is closed on Tuesdays. Keep your phone out of sight in the street.",
+            itemTitle: "Museo del Oro + Museo de Bogotá + Bogotá Beer Company",
+            itemBody: "Your named stops, in order: Museo del Oro, Museo de Bogotá and drinks at Bogotá Beer Company. The rest of the day is free time.",
+            fit: "It is all on foot.",
             timeline: [
-              { time: "10:00 AM", title: "Slow coffee-led start", copy: "Begin later so the final day clearly feels easier." },
-              { time: "11:30 AM", title: "Neighborhood browse and local shops", copy: "Let one area shape the day rather than hopping between disconnected stops." },
-              { time: "1:30 PM", title: "Long lunch at Mesa Franca", copy: "Use lunch to make the day still feel intentional and worth showing up for." },
-              { time: "4:30 PM", title: "Easy park or cafe pause", copy: "Choose one softer follow-through instead of another larger outing." },
-              { time: "7:30 PM", title: "Final dinner at Leo", copy: "Finish with a close that feels relaxed and distinctly Bogota." }
+              { time: "9:30 AM", title: "Museo del Oro", copy: "One of the largest collections of ancient gold anywhere. We haven't been able to confirm its hours, so check before you go." },
+              { time: "11:30 AM", title: "Museo de Bogotá (Casa Sámano)", copy: "Carrera 4 No. 10-18. Open until 6 PM.", closedDays: ["tue"] },
+              { time: "12:45 PM", title: "Lunch in La Candelaria (your choice)", copy: "Nothing is booked.", kind: "flexible" },
+              { time: "2:15 PM", title: "Walk to Plaza de Bolívar", copy: "See the cathedral and the painted lanes.", kind: "flexible" },
+              { time: "4:30 PM", title: "Drinks at Bogotá Beer Company (Candelaria)", copy: "Carrera 3 No. 12-13. Opens at 3 PM." },
+              { time: "6:30 PM", title: "Dinner near your hotel (your choice)", copy: "Nothing is booked.", kind: "flexible" }
+            ]
+          },
+          {
+            title: "The market and the Botanical Garden",
+            rationale: "Fruit you have never seen, then a green afternoon.",
+            highlight: "Paloquemao",
+            timeShape: "Market morning, garden, ceviche dinner",
+            weather: "The garden is closed on Mondays. Go to the market early, when it is busiest.",
+            itemTitle: "Plaza de Mercado de Paloquemao + Jardín Botánico de Bogotá + Central Cevichería",
+            itemBody: "Your named stops, in order: breakfast at Plaza de Mercado de Paloquemao, Jardín Botánico de Bogotá and dinner at Central Cevichería. The rest of the day is free time.",
+            fit: "Both daytime stops are in the west of the city.",
+            timeline: [
+              { time: "8:30 AM", title: "Breakfast at Plaza de Mercado de Paloquemao", copy: "Avenida Calle 19 No. 25-04. Open from before dawn until 4:30 PM." },
+              { time: "10:45 AM", title: "Jardín Botánico de Bogotá", copy: "Avenida Calle 63 No. 68-95. Open until 5 PM.", closedDays: ["mon"] },
+              { time: "1:00 PM", title: "Lunch nearby (your choice)", copy: "Nothing is booked.", kind: "flexible" },
+              { time: "2:30 PM", title: "Free afternoon", copy: "Nothing is booked.", kind: "flexible" },
+              { time: "7:00 PM", title: "Dinner at Central Cevichería (Calle 85)", copy: "Carrera 13 No. 85-14. Open from noon every day." }
+            ]
+          },
+          {
+            title: "The north and a special dinner",
+            rationale: "A country house, a village swallowed by the city, and the trip's big dinner.",
+            highlight: "El Cielo",
+            timeShape: "House museum, Usaquén lunch, booked dinner",
+            weather: "Museo El Chicó is closed on Mondays, and El Cielo on Sundays and holiday Mondays.",
+            itemTitle: "Museo El Chicó + 80 Sillas + El Cielo",
+            itemBody: "Your named stops, in order: Museo El Chicó, lunch at 80 Sillas and dinner at El Cielo. The rest of the day is free time.",
+            fit: "The free afternoon leaves energy for a long dinner.",
+            timeline: [
+              { time: "10:00 AM", title: "Museo El Chicó", copy: "Carrera 7 No. 93-01. The museum closes from 1 PM to 2 PM.", closedDays: ["mon"] },
+              { time: "12:30 PM", title: "Lunch at 80 Sillas (Usaquén)", copy: "Calle 118 No. 6A-05. Seafood; opens at noon every day." },
+              { time: "2:30 PM", title: "Free afternoon", copy: "Rest before dinner.", kind: "flexible" },
+              { time: "7:00 PM", title: "Dinner at El Cielo (Bogotá)", copy: "Calle 70 No. 4-47. A set tasting menu; book online.", closedDays: ["sun"] }
+            ]
+          },
+          {
+            title: "Last morning in Quinta Camacho",
+            rationale: "A bakery, a last walk, and time to pack.",
+            highlight: "Brot",
+            timeShape: "Bakery, short walk, then time to pack",
+            weather: "Allow extra time for traffic on the way to the airport.",
+            itemTitle: "Brot",
+            itemBody: "Your named stops, in order: breakfast at Brot. The rest of the day is free time.",
+            fit: "There is nothing booked, so it is easy to stop early.",
+            timeline: [
+              { time: "9:00 AM", title: "Breakfast at Brot (Quinta Camacho)", copy: "Calle 70A No. 9-95. Opens by 7:30 AM every day." },
+              { time: "10:00 AM", title: "Last walk among the brick houses", copy: "Nothing is scheduled.", kind: "flexible" },
+              { time: "11:30 AM", title: "Pack and travel", copy: "Keep the rest of the day for checkout and the journey.", kind: "flexible" }
             ]
           }
         ],
@@ -9326,56 +9892,89 @@ window.HB_TRIP_HELPERS.getConcreteTripTemplates = function(city, areas) {
             ]
           }
         ],
+        // Rebuilt 2026-12-31 from places in the reviewed guide. "weather" holds closing days and booking notes.
         SaoPaulo: [
           {
-            title: "Jardins opening day",
-            rationale: "Sao Paulo starts best when the first day stays in one polished, walkable district and lets food and neighborhood rhythm do the work.",
-            highlight: "Jardins",
-            timeShape: "Urban opener with a stronger dinner",
-            weather: "Keep the opening day compact so the city feels energizing rather than sprawling.",
-            itemTitle: "Jardins walk + standout dinner",
-            itemBody: "Use Jardins and nearby Paulista edges for the day’s main shape, then let one stronger dinner close the evening instead of widening the route too quickly.",
-            fit: "It opens Sao Paulo with confidence and personality without overcomplicating the first full day.",
+            title: "Avenida Paulista",
+            rationale: "The city's great avenue and its best art, then Brazilian cooking.",
+            highlight: "MASP",
+            timeShape: "Museum, avenue lunch, photography, dinner",
+            weather: "Both museums are closed on Mondays. Jiquitaia has no dinner on Sundays or Mondays.",
+            itemTitle: "MASP + Le Jazz Café + IMS Paulista",
+            itemBody: "Your named stops, in order: MASP, lunch at Le Jazz Café, IMS Paulista and dinner at Jiquitaia. The rest of the day is free time.",
+            fit: "It is one straight walk.",
             timeline: [
-              { time: "9:00 AM", title: "Coffee at Coffee Lab in Jardins", copy: "Begin where the city feels polished and readable from the start." },
-              { time: "10:30 AM", title: "Jardins walk and Avenida Paulista edge", copy: "Let the district itself carry the morning instead of forcing a citywide loop." },
-              { time: "1:00 PM", title: "Lunch at Mani", copy: "A stronger lunch helps the city immediately register as a food destination." },
-              { time: "4:30 PM", title: "Museum or design-shop pause", copy: "Use one practical continuation so the day still feels shaped." },
-              { time: "8:00 PM", title: "Dinner at D.O.M.", copy: "Finish with a stronger meal in the same side of the city so the opener stays coherent." }
+              { time: "10:00 AM", title: "MASP", copy: "Avenida Paulista 1578. Paintings hung on glass. Book a time online.", closedDays: ["mon"] },
+              { time: "12:30 PM", title: "Lunch at Le Jazz Café (Avenida Paulista)", copy: "Avenida Paulista 1063. Open from 9 AM or earlier every day." },
+              { time: "2:15 PM", title: "IMS Paulista", copy: "Avenida Paulista 2424. Photography and film, open until 8 PM.", closedDays: ["mon"] },
+              { time: "4:15 PM", title: "Free time", copy: "Nothing is booked.", kind: "flexible" },
+              { time: "7:30 PM", title: "Dinner at Jiquitaia", copy: "Rua Coronel Oscar Porto 808. Opens at 7 PM.", closedDays: ["sun","mon"], closedNote: "No dinner on Sundays or Mondays." }
             ]
           },
           {
-            title: "Vila Madalena contrast day",
-            rationale: "A second Sao Paulo day should feel more creative and neighborhood-led, with room for cafes, street art, and a longer lunch.",
-            highlight: "Vila Madalena",
-            timeShape: "Creative neighborhood day with room to linger",
-            weather: "Let the district shape the pace rather than trying to pair it with too many unrelated stops.",
-            itemTitle: "Vila Madalena + long lunch",
-            itemBody: "Build around art, hilly streets, and a stronger lunch, then keep the second half of the day close by instead of chasing more variety.",
-            fit: "It gives Sao Paulo more texture and personality after the smoother Jardins opener.",
+            title: "Luz and the old center",
+            rationale: "Brazilian art, the Portuguese language and a drink above it all.",
+            highlight: "Pinacoteca",
+            timeShape: "Two museums, long lunch, skyline drinks",
+            weather: "The Pinacoteca is closed on Tuesdays and the language museum on Mondays. Take a taxi between stops after dark.",
+            itemTitle: "Pinacoteca de São Paulo + Museu da Língua Portuguesa + Bar da Dona Onça",
+            itemBody: "Your named stops, in order: Pinacoteca de São Paulo, Museu da Língua Portuguesa, lunch at Bar da Dona Onça and drinks at Terraço Itália. The rest of the day is free time.",
+            fit: "The two museums are across the road from each other.",
             timeline: [
-              { time: "9:30 AM", title: "Vila Madalena start", copy: "Begin where the city feels more expressive and less formal." },
-              { time: "11:30 AM", title: "Beco do Batman and cafe continuation", copy: "Stay with the district long enough that it feels absorbed instead of sampled." },
-              { time: "1:30 PM", title: "Lunch at Mocotó Café in Vila Madalena", copy: "Use a longer lunch to keep the day generous and neighborhood-led." },
-              { time: "4:30 PM", title: "Bookshop or gallery pause", copy: "Choose one softer continuation instead of another broad city crossing." },
-              { time: "8:00 PM", title: "Dinner at Cora", copy: "Finish where the district still feels lively without making the day too busy." }
+              { time: "10:00 AM", title: "Pinacoteca de São Paulo (Pina Luz)", copy: "Praça da Luz 2. Open until 6 PM, with last entry at 5 PM.", closedDays: ["tue"] },
+              { time: "12:00 PM", title: "Museu da Língua Portuguesa", copy: "In Luz station. Last entry is at 4:30 PM.", closedDays: ["mon"] },
+              { time: "1:45 PM", title: "Lunch at Bar da Dona Onça", copy: "In the Copan building on Avenida Ipiranga. Open from noon every day." },
+              { time: "3:30 PM", title: "Walk around the old center", copy: "See the Theatro Municipal and the Copan.", kind: "flexible" },
+              { time: "5:30 PM", title: "Drinks at Terraço Itália", copy: "Avenida Ipiranga 344, 41st floor. The bar opens at 3 PM every day." },
+              { time: "7:30 PM", title: "Dinner near your hotel (your choice)", copy: "Nothing is booked.", kind: "flexible" }
             ]
           },
           {
-            title: "Paulista and easier close",
-            rationale: "A final Sao Paulo day works best when one broad urban spine leads the route and the evening stays simpler.",
-            highlight: "Paulista corridor",
-            timeShape: "Big-city day with a calmer finish",
-            weather: "Use Paulista as the main chapter and keep the rest of the day measured rather than trying to squeeze in too much more.",
-            itemTitle: "Paulista day + final dinner",
-            itemBody: "Start with the city’s broadest central corridor, then move through one or two connected stops before an easier final dinner.",
-            fit: "It rounds out Sao Paulo with a fuller city view without making the trip end in overload.",
+            title: "Ibirapuera Park",
+            rationale: "Two museums under the trees, then the city's favorite food: pizza.",
+            highlight: "Ibirapuera Park",
+            timeShape: "Museums, park afternoon, pizza",
+            weather: "MAM is closed on Mondays. Check Museu Afro Brasil's hours before you go.",
+            itemTitle: "MAM São Paulo + Museu Afro Brasil + Bráz Pizzaria",
+            itemBody: "Your named stops, in order: MAM São Paulo, Museu Afro Brasil and dinner at Bráz Pizzaria. The rest of the day is free time.",
+            fit: "The museums are in the same park.",
             timeline: [
-              { time: "9:00 AM", title: "Paulista start", copy: "Use the morning for one of the city’s clearest urban backbones." },
-              { time: "11:30 AM", title: "MASP or cultural continuation", copy: "Add one connected anchor so the big-city day still feels shaped." },
-              { time: "1:00 PM", title: "Lunch at Rodeio", copy: "Keep lunch central so the route stays practical." },
-              { time: "4:30 PM", title: "Cafe or park-side pause", copy: "Let the afternoon soften rather than escalating into another major district." },
-              { time: "7:30 PM", title: "Final dinner at Fasano", copy: "Finish with a calmer close that balances the scale of the city." }
+              { time: "10:00 AM", title: "MAM São Paulo", copy: "Under the park's long canopy. Open until 6 PM.", closedDays: ["mon"] },
+              { time: "11:45 AM", title: "Museu Afro Brasil", copy: "By Gate 10. Art and history of Black Brazil." },
+              { time: "1:15 PM", title: "Lunch in or near the park (your choice)", copy: "Nothing is booked.", kind: "flexible" },
+              { time: "2:30 PM", title: "Walk or cycle in the park", copy: "Nothing is scheduled.", kind: "flexible" },
+              { time: "7:00 PM", title: "Dinner at Bráz Pizzaria (Pinheiros)", copy: "Rua Vupabussu 271. Book online or join the online line." }
+            ]
+          },
+          {
+            title: "Vila Madalena and a special dinner",
+            rationale: "Street art, a bakery lunch, and the trip's big dinner.",
+            highlight: "D.O.M.",
+            timeShape: "Murals, bakery, free afternoon, booked dinner",
+            weather: "D.O.M. is closed on Sundays.",
+            itemTitle: "Le Jazz Boulangerie + D.O.M.",
+            itemBody: "Your named stops, in order: lunch at Le Jazz Boulangerie and dinner at D.O.M.. The rest of the day is free time.",
+            fit: "This day suits a Monday, when the museums are closed.",
+            timeline: [
+              { time: "10:00 AM", title: "See the murals in Vila Madalena", copy: "Start at Beco do Batman.", kind: "flexible" },
+              { time: "12:30 PM", title: "Lunch at Le Jazz Boulangerie", copy: "Rua Joaquim Antunes 501, Pinheiros. Opens at 7:30 AM every day." },
+              { time: "2:30 PM", title: "Free afternoon", copy: "Rest before dinner.", kind: "flexible" },
+              { time: "7:30 PM", title: "Dinner at D.O.M.", copy: "Rua Barão de Capanema 549. Dinner starts at 7 PM; book ahead.", closedDays: ["sun"] }
+            ]
+          },
+          {
+            title: "Last morning in Jardins",
+            rationale: "A bakery that never closes, a last walk, and time to pack.",
+            highlight: "Galeria dos Pães",
+            timeShape: "Bakery, short walk, then time to pack",
+            weather: "Allow extra time for traffic on the way to the airport.",
+            itemTitle: "Galeria dos Pães",
+            itemBody: "Your named stops, in order: breakfast at Galeria dos Pães. The rest of the day is free time.",
+            fit: "There is nothing booked, so it is easy to stop early.",
+            timeline: [
+              { time: "9:00 AM", title: "Breakfast at Galeria dos Pães", copy: "Rua Estados Unidos 1645. Open 24 hours." },
+              { time: "10:00 AM", title: "Last walk and shopping in Jardins", copy: "Nothing is scheduled.", kind: "flexible" },
+              { time: "12:00 PM", title: "Pack and travel", copy: "Keep the rest of the day for checkout and the journey.", kind: "flexible" }
             ]
           }
         ],
@@ -9779,56 +10378,93 @@ window.HB_TRIP_HELPERS.getConcreteTripTemplates = function(city, areas) {
             ]
           }
         ],
+        // Rebuilt 2026-12-31 from places in the reviewed guide. "weather" holds closing days and booking notes.
         Helsinki: [
           {
-            title: "Harbour opening day",
-            rationale: "Helsinki starts best when the first day stays close to the harbor, design core, and one warm dinner instead of trying to prove too much at once.",
-            highlight: "Harbourfront + market feel",
-            timeShape: "Coastal city opener with a clean evening",
-            weather: "Keep the first day close to the center so Helsinki feels calm and legible right away.",
-            itemTitle: "Harbour walk + first-night dinner",
-            itemBody: "Use the harbor and design core as the day’s main shape, then let the evening stay compact and comfortable.",
-            fit: "It gives Helsinki a clear opening mood without making the route feel thin or overbuilt.",
+            title: "The city center",
+            rationale: "A library that feels like a living room, Finnish art and the white cathedral.",
+            highlight: "Helsinki Cathedral",
+            timeShape: "Library, museum, cathedral, classic dinner",
+            weather: "Ateneum is closed on Mondays. The cathedral can close for services.",
+            itemTitle: "Oodi Helsinki Central Library + Ateneum + Café Engel",
+            itemBody: "Your named stops, in order: Oodi Helsinki Central Library, Ateneum, lunch at Café Engel, Helsinki Cathedral, Helsinki City Museum and dinner at Sea Horse. The rest of the day is free time.",
+            fit: "It is all within a short walk.",
             timeline: [
-              { time: "9:00 AM", title: "Coffee at Café Esplanad", copy: "Begin where the city’s scale feels easiest to understand." },
-              { time: "10:30 AM", title: "Market square and waterfront walk", copy: "Let the waterfront carry the morning instead of scattering the route too quickly." },
-              { time: "1:00 PM", title: "Lunch at Juuri", copy: "Use lunch to help the city shift naturally into a more neighborhood-led chapter." },
-              { time: "4:30 PM", title: "Design-shop or chapel pause", copy: "Choose one smaller continuation so the day still feels shaped." },
-              { time: "7:30 PM", title: "Dinner at Savoy", copy: "Finish with a warmer city evening that still stays low-friction." }
+              { time: "10:00 AM", title: "Oodi Helsinki Central Library", copy: "Töölönlahdenkatu 4. Go up to the top floor." },
+              { time: "11:15 AM", title: "Ateneum", copy: "Kaivokatu 2, by the station. Finland's best-known paintings.", closedDays: ["mon"] },
+              { time: "1:15 PM", title: "Lunch at Café Engel", copy: "Aleksanterinkatu 26, facing the cathedral. Open every day." },
+              { time: "2:30 PM", title: "Helsinki Cathedral", copy: "On Senate Square. Check the visiting hours for your date." },
+              { time: "3:30 PM", title: "Helsinki City Museum", copy: "Aleksanterinkatu 16. Open until 5 PM or later every day." },
+              { time: "5:00 PM", title: "Free time", copy: "Nothing is booked.", kind: "flexible" },
+              { time: "7:00 PM", title: "Dinner at Sea Horse", copy: "Kapteeninkatu 11. Finnish classics since 1933." }
             ]
           },
           {
-            title: "Kallio contrast day",
-            rationale: "A second Helsinki day works best when it leans into a more local, cafe-led neighborhood and a slower middle.",
-            highlight: "Kallio",
-            timeShape: "Neighborhood day with room to linger",
-            weather: "Use one more local-feeling district as the whole chapter rather than widening the route unnecessarily.",
-            itemTitle: "Kallio walk + long lunch",
-            itemBody: "Build around cafes, side streets, and one stronger lunch, then keep the afternoon easy and connected.",
-            fit: "It gives Helsinki more personality after the cleaner harbor opener.",
+            title: "Suomenlinna and the harbor",
+            rationale: "A sea fortress by ferry, the old market hall and a hot sauna.",
+            highlight: "Suomenlinna",
+            timeShape: "Fortress morning, market, sauna",
+            weather: "The Old Market Hall is closed on Sundays. Dress for the wind on the island.",
+            itemTitle: "Suomenlinna + Old Market Hall + Allas Sea Pool",
+            itemBody: "Your named stops, in order: Suomenlinna, Old Market Hall and Allas Sea Pool. The rest of the day is free time.",
+            fit: "Everything starts from the same harbor.",
             timeline: [
-              { time: "9:30 AM", title: "Coffee at Way Bakery in Kallio", copy: "Begin where the city feels more lived-in and relaxed." },
-              { time: "11:30 AM", title: "Cafe and design continuation", copy: "Let the district itself carry the day instead of rushing onward." },
-              { time: "1:30 PM", title: "Lunch at Kuurna", copy: "Use lunch to keep the day generous and neighborhood-led." },
-              { time: "4:30 PM", title: "Park or waterfront pause", copy: "Use one softer continuation so the afternoon still feels intentional." },
-              { time: "7:30 PM", title: "Dinner at Grön", copy: "Finish with a comfortable evening that fits the city’s lower-key charm." }
+              { time: "10:00 AM", title: "Suomenlinna", copy: "Take the ferry from Market Square. The visitor center is by the main pier." },
+              { time: "1:00 PM", title: "Lunch on the island (your choice)", copy: "Nothing is booked.", kind: "flexible" },
+              { time: "3:00 PM", title: "Old Market Hall", copy: "Eteläranta 9. Food stalls, open until 6 PM.", closedDays: ["sun"] },
+              { time: "4:30 PM", title: "Allas Sea Pool", copy: "Katajanokanlaituri 2. Saunas and heated pools, open until 9 PM every day." },
+              { time: "7:30 PM", title: "Dinner near the harbor (your choice)", copy: "Nothing is booked.", kind: "flexible" }
             ]
           },
           {
-            title: "Island or sauna close",
-            rationale: "A final Helsinki day should preserve the city’s calm and use one clearly Finnish experience as the payoff.",
-            highlight: "Sauna or island outing",
-            timeShape: "Calm final day with one distinctive moment",
-            weather: "Treat one sauna or island chapter as enough rather than trying to outdo the earlier days.",
-            itemTitle: "Sauna or island day + final dinner",
-            itemBody: "Use one defining local experience, then let the rest of the day stay simple and restorative.",
-            fit: "It rounds out Helsinki with the kind of memory that feels specific to the place.",
+            title: "The rock church and modern art",
+            rationale: "A church cut into the rock, two bold museums and a tiny seaside café.",
+            highlight: "Temppeliaukio Church",
+            timeShape: "Church, two museums, café, Lapland dinner",
+            weather: "Amos Rex is closed on Tuesdays, Kiasma on Mondays and Lappi on Sundays.",
+            itemTitle: "Temppeliaukio Church + Amos Rex + Kiasma",
+            itemBody: "Your named stops, in order: Temppeliaukio Church, Amos Rex, Kiasma, coffee at Café Regatta and dinner at Lappi. The rest of the day is free time.",
+            fit: "The stops are linked by an easy walk or tram.",
             timeline: [
-              { time: "10:00 AM", title: "Coffee at Fazer Café", copy: "Begin later so the final day clearly feels softer." },
-              { time: "12:00 PM", title: "Suomenlinna outing or Löyly sauna chapter", copy: "Let one distinctive local experience carry the day." },
-              { time: "2:00 PM", title: "Lunch at Café Vanille on Suomenlinna", copy: "Keep lunch simple and connected to the day’s main chapter." },
-              { time: "5:00 PM", title: "Harbor or cafe pause", copy: "Use one quiet final beat rather than another bigger route." },
-              { time: "7:30 PM", title: "Final dinner at Olo", copy: "Finish with a comfortable close that suits the city’s calm tone." }
+              { time: "10:00 AM", title: "Temppeliaukio Church", copy: "Lutherinkatu 3. Check for services and concerts before you go." },
+              { time: "11:30 AM", title: "Amos Rex", copy: "Mannerheimintie 22-24. Opens at 11 AM.", closedDays: ["tue"] },
+              { time: "1:00 PM", title: "Lunch nearby (your choice)", copy: "Nothing is booked.", kind: "flexible" },
+              { time: "2:00 PM", title: "Kiasma", copy: "Mannerheiminaukio 2. Contemporary art, open until 5 PM or later.", closedDays: ["mon"] },
+              { time: "4:00 PM", title: "Coffee at Café Regatta", copy: "Merikannontie 8. A red cottage by the sea, open until 9 PM every day." },
+              { time: "5:00 PM", title: "Free time", copy: "Nothing is booked.", kind: "flexible" },
+              { time: "7:00 PM", title: "Dinner at Lappi", copy: "Annankatu 22. Food from Lapland; book online.", closedDays: ["sun"] }
+            ]
+          },
+          {
+            title: "A sauna by the sea and a special dinner",
+            rationale: "Old masters in a brewer's home, a waterfront sauna, and the trip's big dinner.",
+            highlight: "Löyly",
+            timeShape: "House museum, sauna, booked dinner",
+            weather: "The museum is closed on Mondays. Book the sauna and Olo ahead, and check which days Olo is open.",
+            itemTitle: "Sinebrychoff Art Museum + Löyly + Restaurant Olo",
+            itemBody: "Your named stops, in order: Sinebrychoff Art Museum, Löyly and dinner at Restaurant Olo. The rest of the day is free time.",
+            fit: "The day follows the south shore.",
+            timeline: [
+              { time: "11:00 AM", title: "Sinebrychoff Art Museum", copy: "Bulevardi 40. Paintings in a grand old home.", closedDays: ["mon"] },
+              { time: "12:45 PM", title: "Lunch nearby (your choice)", copy: "Nothing is booked.", kind: "flexible" },
+              { time: "3:00 PM", title: "Löyly", copy: "Hernesaarenranta 4. Take swimwear; you can jump in the sea." },
+              { time: "5:00 PM", title: "Free time", copy: "Rest before dinner.", kind: "flexible" },
+              { time: "7:00 PM", title: "Dinner at Restaurant Olo", copy: "Pohjoisesplanadi 5. Reserve online." }
+            ]
+          },
+          {
+            title: "Last morning in Ullanlinna",
+            rationale: "A cinnamon bun, a last walk by the sea, and time to pack.",
+            highlight: "Café Succès",
+            timeShape: "Café, seaside walk, then time to pack",
+            weather: "The train to the airport leaves from the central station.",
+            itemTitle: "Café Succès",
+            itemBody: "Your named stops, in order: breakfast at Café Succès. The rest of the day is free time.",
+            fit: "There is nothing booked, so it is easy to stop early.",
+            timeline: [
+              { time: "10:00 AM", title: "Breakfast at Café Succès", copy: "Korkeavuorenkatu 2. Famous for its cinnamon buns.", closedDays: ["sun"], closedNote: "On Sundays it opens at 11 AM." },
+              { time: "11:00 AM", title: "Last walk in Kaivopuisto park", copy: "Nothing is scheduled.", kind: "flexible" },
+              { time: "12:30 PM", title: "Pack and travel", copy: "Keep the rest of the day for checkout and the journey.", kind: "flexible" }
             ]
           }
         ],
@@ -9936,56 +10572,91 @@ window.HB_TRIP_HELPERS.getConcreteTripTemplates = function(city, areas) {
             ]
           }
         ],
+        // Rebuilt 2026-12-31 from places in the reviewed guide. "weather" holds closing days and booking notes.
         Queenstown: [
           {
-            title: "Lakeside opening day",
-            rationale: "Queenstown starts best when the first day stays close to the lakefront and town core instead of turning straight into a full excursion.",
-            highlight: "Lakeside town rhythm",
-            timeShape: "Scenic opener with a warm evening",
-            weather: "Keep the first day close to town so the landscape arrives without using too much energy too early.",
-            itemTitle: "Lakeside walk + first dinner",
-            itemBody: "Use the lakefront and one shorter scenic continuation, then let the evening stay easy and close by.",
-            fit: "It opens Queenstown with the right scenery and pace without forcing the biggest outing immediately.",
+            title: "The lake",
+            rationale: "A gentle first day: gardens, a famous burger and an old steamship.",
+            highlight: "TSS Earnslaw",
+            timeShape: "Lakeside walk, burger, steamship, dinner",
+            weather: "Check the sailing times when you book.",
+            itemTitle: "Fergburger + TSS Earnslaw + Eichardt's Bar",
+            itemBody: "Your named stops, in order: lunch at Fergburger, TSS Earnslaw, drinks at Eichardt's Bar and dinner at Blue Kanu. The rest of the day is free time.",
+            fit: "Everything is by the waterfront.",
             timeline: [
-              { time: "9:30 AM", title: "Coffee at Vudu Cafe & Larder", copy: "Begin where the landscape feels broad and immediate." },
-              { time: "11:00 AM", title: "Lakefront walk", copy: "Let the setting carry the day’s first chapter instead of overprogramming it." },
-              { time: "1:00 PM", title: "Lunch at Fergburger", copy: "Keep lunch central so the opener stays low-pressure." },
-              { time: "4:30 PM", title: "Queenstown Gardens continuation", copy: "Use one smaller scenic follow-through so the day still feels shaped." },
-              { time: "7:30 PM", title: "Dinner at Botswana Butchery", copy: "Finish with a first-night dinner that matches the destination’s mood." }
+              { time: "10:00 AM", title: "Walk through Queenstown Gardens", copy: "A flat path beside the lake.", kind: "flexible" },
+              { time: "12:00 PM", title: "Lunch at Fergburger", copy: "42 Shotover Street. Open from 7 AM to 2:30 AM; order ahead online to skip the line." },
+              { time: "2:00 PM", title: "TSS Earnslaw", copy: "Leaves from Steamer Wharf. A coal-fired steamship from 1912." },
+              { time: "5:00 PM", title: "Drinks at Eichardt's Bar", copy: "2 Marine Parade. Open from 11 AM to 10 PM; walk-ins only." },
+              { time: "6:00 PM", title: "Free time", copy: "Nothing is booked.", kind: "flexible" },
+              { time: "7:00 PM", title: "Dinner at Blue Kanu", copy: "16 Church Street. Asian and Pacific flavors; book ahead." }
             ]
           },
           {
-            title: "Arrowtown or adventure day",
-            rationale: "One Queenstown day should give a flagship outing proper room, whether that means Arrowtown, a drive, or a more active chapter.",
-            highlight: "Scenic outing",
-            timeShape: "Big-view day with protected recovery time",
-            weather: "Treat the main outing as the whole point of the day instead of surrounding it with too many extras.",
-            itemTitle: "Flagship outing + easy return",
-            itemBody: "Build the day around one major scenic or active chapter, then keep the evening easy and restorative back in town.",
-            fit: "It delivers the region’s strongest payoff without making the day feel punishing.",
+            title: "Arrowtown and Arthurs Point",
+            rationale: "A gold-rush village, a fast boat through a canyon and a hot pool.",
+            highlight: "Arrowtown",
+            timeShape: "Village morning, jet boat, hot pools",
+            weather: "Book the jet boat and the hot pools ahead.",
+            itemTitle: "Lakes District Museum + Arrowtown Chinese Settlement + Shotover Jet",
+            itemBody: "Your named stops, in order: Lakes District Museum, Arrowtown Chinese Settlement, Shotover Jet and Onsen Hot Pools. The rest of the day is free time.",
+            fit: "The afternoon stops are on the road back.",
             timeline: [
-              { time: "8:30 AM", title: "Early scenic departure", copy: "Start earlier so the day’s biggest chapter has enough room." },
-              { time: "11:30 AM", title: "Main outing continuation", copy: "Stay with the outing long enough that it feels complete and worthwhile." },
-              { time: "1:30 PM", title: "Lunch at Aosta in Arrowtown", copy: "Keep lunch tied to the main chapter rather than breaking the rhythm." },
-              { time: "5:00 PM", title: "Return and rest", copy: "Protect the late afternoon so the day still feels enjoyable." },
-              { time: "7:30 PM", title: "Dinner at Rātā", copy: "Finish softly so the main outing remains the memory." }
+              { time: "10:00 AM", title: "Lakes District Museum", copy: "49 Buckingham Street, Arrowtown. Open from 9 AM to 5 PM." },
+              { time: "11:15 AM", title: "Arrowtown Chinese Settlement", copy: "By Bush Creek. Restored huts of Chinese gold miners; always open." },
+              { time: "12:15 PM", title: "Lunch in Arrowtown (your choice)", copy: "Nothing is booked.", kind: "flexible" },
+              { time: "2:30 PM", title: "Shotover Jet", copy: "3 Arthurs Point Road. Children must be at least one meter tall." },
+              { time: "4:30 PM", title: "Onsen Hot Pools", copy: "160 Arthurs Point Road. Private pools above the river, open until 11 PM." },
+              { time: "7:00 PM", title: "Dinner in Queenstown (your choice)", copy: "Nothing is booked.", kind: "flexible" }
             ]
           },
           {
-            title: "Gentler final Queenstown stretch",
-            rationale: "The final Queenstown day should still feel scenic, but easier and more restorative than the biggest outing day.",
-            highlight: "Easy viewpoint or lakeside close",
-            timeShape: "Softer scenic final day",
-            weather: "Use one smaller scenic continuation and leave the rest broad and low-pressure.",
-            itemTitle: "Easy lake day + final dinner",
-            itemBody: "Let one relaxed outdoor beat, a longer lunch, and an easier evening shape the close of the trip.",
-            fit: "It rounds out Queenstown with balance and scenery instead of one more hard push.",
+            title: "Milford Sound",
+            rationale: "One long, unforgettable day among waterfalls and cliffs.",
+            highlight: "Milford Sound",
+            timeShape: "Scenic drive, cruise, late return",
+            weather: "The drive takes four hours or more each way. Take a coach or fly if you would rather not drive, and check the road is open.",
+            itemTitle: "RealNZ Milford Sound Signature Cruise",
+            itemBody: "Your named stops, in order: RealNZ Milford Sound Signature Cruise. The rest of the day is free time.",
+            fit: "The whole day is one trip, so nothing else is planned.",
             timeline: [
-              { time: "10:00 AM", title: "Slow lake start at Vudu Cafe", copy: "Begin later so the final day clearly feels softer." },
-              { time: "12:00 PM", title: "Tiki Trail or Queenstown Gardens stretch", copy: "Use one smaller outing so the day still feels chosen." },
-              { time: "1:30 PM", title: "Long lunch at The Boat Shed", copy: "Let lunch help keep the final day broad and enjoyable." },
-              { time: "4:30 PM", title: "Final town or waterfront pause", copy: "Choose one quiet close rather than another bigger route." },
-              { time: "7:30 PM", title: "Final dinner at Botswana Butchery", copy: "Finish with warmth and comfort instead of pressure." }
+              { time: "7:00 AM", title: "Leave for Milford Sound", copy: "Stop at the viewpoints on the way.", kind: "flexible" },
+              { time: "1:00 PM", title: "RealNZ Milford Sound Signature Cruise", copy: "Boats leave at 10:30 AM, 1 PM and 3:25 PM every day." },
+              { time: "3:30 PM", title: "Drive or fly back", copy: "Nothing is booked.", kind: "flexible" },
+              { time: "8:00 PM", title: "Dinner near your hotel (your choice)", copy: "Nothing is booked.", kind: "flexible" }
+            ]
+          },
+          {
+            title: "Kiwis, a bridge jump and a special dinner",
+            rationale: "Rare birds, the first bungy bridge, wine country, and the trip's big dinner.",
+            highlight: "Kawarau Bridge",
+            timeShape: "Birds, brunch, bungy, wine, booked dinner",
+            weather: "You can watch the bungy jumps without jumping. Choose a driver before the wine.",
+            itemTitle: "Kiwi Park + Bespoke Kitchen + Kawarau Bridge Bungy",
+            itemBody: "Your named stops, in order: Kiwi Park, lunch at Bespoke Kitchen, Kawarau Bridge Bungy, tasting at Kinross and dinner at The Grille by Eichardt's. The rest of the day is free time.",
+            fit: "The afternoon stops are along one road.",
+            timeline: [
+              { time: "9:30 AM", title: "Kiwi Park", copy: "51 Brecon Street. Time your visit for a kiwi feeding." },
+              { time: "12:00 PM", title: "Lunch at Bespoke Kitchen", copy: "9 Isle Street. Open until 3:30 PM every day." },
+              { time: "2:00 PM", title: "Kawarau Bridge Bungy", copy: "On State Highway 6. Open until 5 PM in summer." },
+              { time: "3:30 PM", title: "Tasting at Kinross", copy: "2300 Gibbston Highway. The cellar door closes at 5 PM." },
+              { time: "5:00 PM", title: "Free time", copy: "Rest before dinner.", kind: "flexible" },
+              { time: "7:30 PM", title: "Dinner at The Grille by Eichardt's", copy: "2 Marine Parade. Book ahead." }
+            ]
+          },
+          {
+            title: "Last morning by the lake",
+            rationale: "A good breakfast, a last look at the mountains, and time to pack.",
+            highlight: "Yonder",
+            timeShape: "Breakfast, lake walk, then time to pack",
+            weather: "Fog and snow can delay flights in winter, so check yours.",
+            itemTitle: "Yonder",
+            itemBody: "Your named stops, in order: breakfast at Yonder. The rest of the day is free time.",
+            fit: "There is nothing booked, so it is easy to stop early.",
+            timeline: [
+              { time: "9:00 AM", title: "Breakfast at Yonder", copy: "14 Church Street. Opens at 8 AM every day." },
+              { time: "10:15 AM", title: "Last walk by the lake", copy: "Nothing is scheduled.", kind: "flexible" },
+              { time: "12:00 PM", title: "Pack and travel", copy: "Keep the rest of the day for checkout and the journey.", kind: "flexible" }
             ]
           }
         ],

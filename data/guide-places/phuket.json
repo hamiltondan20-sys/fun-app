@@ -1,0 +1,163 @@
+{
+ "city": "Phuket, Thailand",
+ "retrievedOn": "2026-12-31",
+ "attribution": "© OpenStreetMap contributors, ODbL 1.0",
+ "places": [
+  {
+   "id": "plc_guide_phuket_siam-niramit-phuket",
+   "name": "Siam Niramit Phuket",
+   "kind": "landmark",
+   "address": "55/81 Moo 5 Chalermprakiat Road, Rassada, Mueang Phuket, Phuket 83000",
+   "url": "https://www.siamniramitphuket.com/experience/",
+   "checkedOn": "2026-11-01",
+   "lat": 7.93142,
+   "lng": 98.37723,
+   "osm": "node/3921137746",
+   "basis": "name and official website"
+  },
+  {
+   "id": "plc_guide_phuket_flying-hanuman",
+   "name": "Flying Hanuman",
+   "kind": "landmark",
+   "address": "89/16 Moo 6, Soi Namtok Kathu, Kathu, Phuket 83120",
+   "url": "https://www.flyinghanuman.com/",
+   "checkedOn": "2026-11-01",
+   "lat": 7.92482,
+   "lng": 98.32267,
+   "osm": "way/1189789892",
+   "basis": "name and official website"
+  },
+  {
+   "id": "plc_guide_phuket_chalong-bay-rum-distillery",
+   "name": "Chalong Bay Rum Distillery",
+   "kind": "bar",
+   "address": "14/2 Moo 2 Soi Palai 2, T. Chalong, A. Muang, Phuket 83130",
+   "url": "https://www.chalongbayrum.com/",
+   "checkedOn": "2026-11-01",
+   "lat": 7.84184,
+   "lng": 98.35212,
+   "osm": "node/4417402291",
+   "basis": "confirmed by hand: same official website"
+  },
+  {
+   "id": "plc_guide_phuket_blue-elephant-phuket",
+   "name": "Blue Elephant Phuket",
+   "kind": "meal",
+   "address": "96 Krabi, Tambon Talat Nuea, Amphoe Mueang Phuket, Chang Wat Phuket 83000",
+   "url": "https://www.blueelephant.com/phuket/",
+   "checkedOn": "2026-11-01",
+   "lat": 7.88607,
+   "lng": 98.38459,
+   "osm": "node/4728587890",
+   "basis": "name and official website"
+  },
+  {
+   "id": "plc_guide_phuket_raya",
+   "name": "Raya",
+   "kind": "meal",
+   "address": "48/1 Dibuk Road, Talad-Yai, Muang, Phuket 83000",
+   "url": "https://www.rayarestaurant.net/",
+   "checkedOn": "2026-11-01",
+   "lat": 7.88593,
+   "lng": 98.3909,
+   "osm": "node/4149451590",
+   "basis": "confirmed by hand: same street address"
+  },
+  {
+   "id": "plc_guide_phuket_creme-cafe-rawai",
+   "name": "Crème Café (Rawai)",
+   "kind": "cafe",
+   "address": "35/32 moo 1, Rawai, Mueang Phuket District, Phuket 83130",
+   "url": "https://www.cremecafephuket.com/",
+   "checkedOn": "2026-11-01",
+   "lat": 7.78145,
+   "lng": 98.31716,
+   "osm": "node/11726590835",
+   "basis": "confirmed by hand: same name, in Rawai"
+  },
+  {
+   "id": "plc_guide_phuket_catch-beach-club",
+   "name": "Catch Beach Club",
+   "kind": "bar",
+   "address": "BangTao Beach, 202/88, Choeng Thale, Thalang Phuket 83110",
+   "url": "https://www.catchbeachclub.com/",
+   "checkedOn": "2026-11-01",
+   "lat": 7.98858,
+   "lng": 98.28918,
+   "osm": "node/3014367766",
+   "basis": "name and official website"
+  },
+  {
+   "id": "plc_guide_phuket_pru",
+   "name": "PRU",
+   "kind": "meal",
+   "address": "60/1 Moo 6, Srisoonthorn Road, Cherngtalay, Thalang, Phuket",
+   "url": "https://www.prurestaurant.com/",
+   "checkedOn": "2026-11-01",
+   "lat": 8.03841,
+   "lng": 98.27655,
+   "osm": "way/1071122538",
+   "basis": "confirmed by hand: same street address"
+  },
+  {
+   "id": "plc_guide_phuket_ta-khai-rosewood-phuket",
+   "name": "Ta Khai (Rosewood Phuket)",
+   "kind": "meal",
+   "address": "88/28, 88/30-33 Muen-Ngern Road, Patong, Kathu, Phuket, 83150",
+   "url": "https://www.rosewoodhotels.com/en/phuket/dining",
+   "checkedOn": "2026-11-01",
+   "lat": 7.88644,
+   "lng": 98.27148,
+   "osm": "node/10692768605",
+   "basis": "name and street"
+  },
+  {
+   "id": "plc_guide_phuket_kan-eang-restaurant",
+   "name": "Kan Eang Restaurant",
+   "kind": "meal",
+   "address": "44/1 Moo 5, Viset Road, Rawai, Chalong, Phuket 83130",
+   "url": "https://www.kaneang.com/",
+   "checkedOn": "2026-11-01",
+   "lat": 7.8199,
+   "lng": 98.34442,
+   "osm": "node/1319826677",
+   "basis": "confirmed by hand: same street address"
+  },
+  {
+   "id": "plc_guide_phuket_mom-tris-kitchen",
+   "name": "Mom Tri's Kitchen",
+   "kind": "meal",
+   "address": "12 Kata Noi Road, Kata Noi Beach, Phuket 83100",
+   "url": "https://www.villaroyalephuket.com/",
+   "checkedOn": "2026-11-01",
+   "lat": 7.80992,
+   "lng": 98.29718,
+   "osm": "node/4677084899",
+   "basis": "name and street"
+  },
+  {
+   "id": "plc_guide_phuket_splash-jungle-water-park",
+   "name": "Splash Jungle Water Park",
+   "kind": "park",
+   "address": "65/47 Moo 4, Mai Khao, T. Mai Khao, A. Thalang, Phuket 83110",
+   "url": "https://www.splashjungle.com/",
+   "checkedOn": "2026-11-01",
+   "lat": 8.11729,
+   "lng": 98.30636,
+   "osm": "way/243013089",
+   "basis": "name of a one-of-a-kind sight"
+  },
+  {
+   "id": "plc_guide_phuket_andamanda-phuket",
+   "name": "Andamanda Phuket",
+   "kind": "park",
+   "address": "333/3 Moo 1, Tambon Kathu, Amphur Kathu, Phuket 83120",
+   "url": "https://www.andamandaphuket.com/contact-us",
+   "checkedOn": "2026-11-01",
+   "lat": 7.90256,
+   "lng": 98.36326,
+   "osm": "way/1032851977",
+   "basis": "name and official website"
+  }
+ ]
+}

@@ -1,0 +1,163 @@
+{
+ "city": "Bogota, Colombia",
+ "retrievedOn": "2026-12-31",
+ "attribution": "© OpenStreetMap contributors, ODbL 1.0",
+ "places": [
+  {
+   "id": "plc_guide_bogota_museo-de-arte-moderno-de-bogota-mambo",
+   "name": "Museo de Arte Moderno de Bogotá (MAMBO)",
+   "kind": "museum",
+   "address": "Calle 24 #6-00, Bogotá",
+   "url": "https://www.mambogota.com/visitanos/",
+   "checkedOn": "2026-12-05",
+   "lat": 4.61002,
+   "lng": -74.0693,
+   "osm": "way/24428804",
+   "basis": "name of a one-of-a-kind sight"
+  },
+  {
+   "id": "plc_guide_bogota_museo-de-bogota-casa-samano",
+   "name": "Museo de Bogotá (Casa Sámano)",
+   "kind": "museum",
+   "address": "Casa Sámano: 'Cra. 4 No. 10-18'",
+   "url": "https://www.idpc.gov.co/",
+   "checkedOn": "2026-12-05",
+   "lat": 4.59538,
+   "lng": -74.0729,
+   "osm": "node/4117023379",
+   "basis": "name and street address"
+  },
+  {
+   "id": "plc_guide_bogota_monserrate",
+   "name": "Monserrate",
+   "kind": "scenic",
+   "address": "Carrera 2 Este No. 21-48 Paseo Bolívar. Bogotá, Colombia",
+   "url": "https://monserrate.co/en/schedules-and-prices/",
+   "checkedOn": "2026-12-05",
+   "lat": 4.60562,
+   "lng": -74.05549,
+   "osm": "way/99625014",
+   "basis": "confirmed by hand: the church at the top"
+  },
+  {
+   "id": "plc_guide_bogota_casa-santa-clara-monserrate",
+   "name": "Casa Santa Clara (Monserrate)",
+   "kind": "meal",
+   "address": "Restaurant on Monserrate",
+   "url": "https://monserrate.co/en/about-monserrate/what-to-do/",
+   "checkedOn": "2026-12-05",
+   "lat": 4.60522,
+   "lng": -74.05547,
+   "osm": "node/3649508137",
+   "basis": "confirmed by hand: the hilltop complex it is in"
+  },
+  {
+   "id": "plc_guide_bogota_quinta-de-bolivar",
+   "name": "Quinta de Bolívar",
+   "kind": "museum",
+   "address": "Calle 21 No.4A - 30 Este - Bogotá D.C., Colombia",
+   "url": "https://www.quintadebolivar.gov.co/",
+   "checkedOn": "2026-12-05",
+   "lat": 4.60257,
+   "lng": -74.06285,
+   "osm": "way/617655800",
+   "basis": "name and street"
+  },
+  {
+   "id": "plc_guide_bogota_jardin-botanico-de-bogota",
+   "name": "Jardín Botánico de Bogotá",
+   "kind": "park",
+   "address": "Av. Calle 63 No. 68-95, Bogotá – Colombia",
+   "url": "https://jbb.gov.co/",
+   "checkedOn": "2026-12-05",
+   "lat": 4.6679,
+   "lng": -74.10009,
+   "osm": "way/24587421",
+   "basis": "confirmed by hand: same official website"
+  },
+  {
+   "id": "plc_guide_bogota_plaza-de-mercado-de-paloquemao",
+   "name": "Plaza de Mercado de Paloquemao",
+   "kind": "market",
+   "address": "Av. Calle 19 No. 25-04",
+   "url": "https://plazadepaloquemao.com/",
+   "checkedOn": "2026-12-05",
+   "lat": 4.61628,
+   "lng": -74.08419,
+   "osm": "way/713156703",
+   "basis": "name of a one-of-a-kind sight"
+  },
+  {
+   "id": "plc_guide_bogota_el-chato",
+   "name": "El Chato",
+   "kind": "meal",
+   "address": "Cl. 65 #4-76, Bogotá, Colombia",
+   "url": "https://elchato.co/",
+   "checkedOn": "2026-12-05",
+   "lat": 4.64793,
+   "lng": -74.05706,
+   "osm": "node/4783270423",
+   "basis": "name and official website"
+  },
+  {
+   "id": "plc_guide_bogota_salvo-patria",
+   "name": "Salvo Patria",
+   "kind": "meal",
+   "address": "Cra 4 bis # 58 - 60, Bogotá",
+   "url": "https://salvopatria.com/",
+   "checkedOn": "2026-12-05",
+   "lat": 4.64354,
+   "lng": -74.06007,
+   "osm": "node/13907869902",
+   "basis": "confirmed by hand: same street address"
+  },
+  {
+   "id": "plc_guide_bogota_80-sillas-usaquen",
+   "name": "80 Sillas (Usaquén)",
+   "kind": "meal",
+   "address": "Calle 118 # 6a-05, Usaquén, Bogotá",
+   "url": "https://takami.co/80-sillas/",
+   "checkedOn": "2026-12-05",
+   "lat": 4.69488,
+   "lng": -74.03162,
+   "osm": "node/850404975",
+   "basis": "name and street address"
+  },
+  {
+   "id": "plc_guide_bogota_central-cevicheria-calle-85",
+   "name": "Central Cevichería (Calle 85)",
+   "kind": "meal",
+   "address": "Kra 13 No. 85 - 14 (Chicó)",
+   "url": "https://takami.co/central-cevicheria/",
+   "checkedOn": "2026-12-05",
+   "lat": 4.66923,
+   "lng": -74.05351,
+   "osm": "node/849018766",
+   "basis": "confirmed by hand: same street address"
+  },
+  {
+   "id": "plc_guide_bogota_el-frances",
+   "name": "El Francés",
+   "kind": "meal",
+   "address": "Calle 80 No. 9-11 (Av. Cl. 80 #9-11), Chapinero, Bogotá ('El Nogal')",
+   "url": "https://takami.co/el-frances/",
+   "checkedOn": "2026-12-05",
+   "lat": 4.66307,
+   "lng": -74.05244,
+   "osm": "node/12174885557",
+   "basis": "name and street address"
+  },
+  {
+   "id": "plc_guide_bogota_brot-quinta-camacho",
+   "name": "Brot (Quinta Camacho)",
+   "kind": "bakery",
+   "address": "Calle 70a No 9-95",
+   "url": "https://www.brot.com.co/",
+   "checkedOn": "2026-12-05",
+   "lat": 4.65519,
+   "lng": -74.05914,
+   "osm": "node/4388455991",
+   "basis": "confirmed by hand: same street address"
+  }
+ ]
+}

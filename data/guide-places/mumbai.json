@@ -1,0 +1,151 @@
+{
+ "city": "Mumbai, India",
+ "retrievedOn": "2026-12-31",
+ "attribution": "© OpenStreetMap contributors, ODbL 1.0",
+ "places": [
+  {
+   "id": "plc_guide_mumbai_jehangir-art-gallery",
+   "name": "Jehangir Art Gallery",
+   "kind": "museum",
+   "address": "Jehangir Art Gallery, 161B, Mahatma Gandhi Road, Kala Ghoda, Fort, Mumbai, Maharashtra 400021",
+   "url": "https://www.jehangirartgallery.com/",
+   "checkedOn": "2026-10-28",
+   "lat": 18.92714,
+   "lng": 72.8316,
+   "osm": "way/206808197",
+   "basis": "name and street"
+  },
+  {
+   "id": "plc_guide_mumbai_gallery-chemould-prescott-road",
+   "name": "Gallery Chemould Prescott Road",
+   "kind": "museum",
+   "address": "3rd Floor, Queens Mansion, G Talwatkar Marg, Fort, Mumbai 400001",
+   "url": "https://www.gallerychemould.com/",
+   "checkedOn": "2026-10-28",
+   "lat": 18.93538,
+   "lng": 72.83219,
+   "osm": "node/9447540847",
+   "basis": "confirmed by hand: same official website"
+  },
+  {
+   "id": "plc_guide_mumbai_royal-opera-house",
+   "name": "Royal Opera House",
+   "kind": "landmark",
+   "address": "Mama Parmanand Marg, Mumbai 400004, Maharashtra, India",
+   "url": "https://www.royaloperahouse.in/",
+   "checkedOn": "2026-10-28",
+   "lat": 18.95605,
+   "lng": 72.81557,
+   "osm": "node/5085177522",
+   "basis": "name of a one-of-a-kind sight"
+  },
+  {
+   "id": "plc_guide_mumbai_global-vipassana-pagoda",
+   "name": "Global Vipassana Pagoda",
+   "kind": "landmark",
+   "address": "Next to Esselworld, Gorai Village, Borivali (West), Mumbai 400091",
+   "url": "https://www.globalpagoda.org/",
+   "checkedOn": "2026-10-28",
+   "lat": 19.22825,
+   "lng": 72.80595,
+   "osm": "way/44444571",
+   "basis": "confirmed by hand: the sight under its local or full name"
+  },
+  {
+   "id": "plc_guide_mumbai_haji-ali-dargah",
+   "name": "Haji Ali Dargah",
+   "kind": "landmark",
+   "address": "about 500 yards from the Mumbai shoreline in the middle of the Arabian Sea off Lala Lajpatrai Marg",
+   "url": "https://www.hajialidargah.in/",
+   "checkedOn": "2026-10-28",
+   "lat": 18.98282,
+   "lng": 72.80899,
+   "osm": "node/674769829",
+   "basis": "name and official website"
+  },
+  {
+   "id": "plc_guide_mumbai_masque",
+   "name": "Masque",
+   "kind": "meal",
+   "address": "Unit G2, Laxmi Woollen Mills, Shakti Mills Lane, off Dr. E. Moses Road, Mahalaxmi, Mumbai 400 011",
+   "url": "https://www.masquerestaurant.com/reservations",
+   "checkedOn": "2026-10-28",
+   "lat": 18.98982,
+   "lng": 72.82563,
+   "osm": "node/12184157097",
+   "basis": "name and street"
+  },
+  {
+   "id": "plc_guide_mumbai_ziya-the-oberoi",
+   "name": "Ziya (The Oberoi)",
+   "kind": "meal",
+   "address": "Nariman Point, Mumbai 400021, India",
+   "url": "https://www.oberoihotels.com/hotels-in-mumbai/restaurants/ziya/",
+   "checkedOn": "2026-10-28",
+   "lat": 18.92663,
+   "lng": 72.82048,
+   "osm": "node/13392180283",
+   "basis": "confirmed by hand: same name, at the hotel"
+  },
+  {
+   "id": "plc_guide_mumbai_fenix-the-oberoi",
+   "name": "Fenix (The Oberoi)",
+   "kind": "meal",
+   "address": "Nariman Point, Mumbai 400021, India",
+   "url": "https://www.oberoihotels.com/hotels-in-mumbai/dining/fenix",
+   "checkedOn": "2026-10-28",
+   "lat": 18.92698,
+   "lng": 72.82058,
+   "osm": "way/753875937",
+   "basis": "confirmed by hand: the hotel it is in"
+  },
+  {
+   "id": "plc_guide_mumbai_the-eau-bar-the-oberoi",
+   "name": "The Eau Bar (The Oberoi)",
+   "kind": "bar",
+   "address": "Nariman Point, Mumbai 400021, India",
+   "url": "https://www.oberoihotels.com/hotels-in-mumbai/dining/the-eau-bar",
+   "checkedOn": "2026-10-28",
+   "lat": 18.92698,
+   "lng": 72.82058,
+   "osm": "way/753875937",
+   "basis": "confirmed by hand: the hotel it is in"
+  },
+  {
+   "id": "plc_guide_mumbai_hakkasan-mumbai-bandra",
+   "name": "Hakkasan Mumbai (Bandra)",
+   "kind": "meal",
+   "address": "206 Krystal, Waterfield Road, Bandra, Mumbai, 400050",
+   "url": "https://hakkasangroup.com/venues/hakkasan-mumbai/",
+   "checkedOn": "2026-10-28",
+   "lat": 19.06062,
+   "lng": 72.83455,
+   "osm": "node/11296371126",
+   "basis": "name and street"
+  },
+  {
+   "id": "plc_guide_mumbai_swati-snacks-tardeo",
+   "name": "Swati Snacks (Tardeo)",
+   "kind": "meal",
+   "address": "Karai Estate, Opp Bhatia Hospital, Tardeo, Mumbai - 400007",
+   "url": "https://www.swatisnacks.com/",
+   "checkedOn": "2026-10-28",
+   "lat": 18.96649,
+   "lng": 72.81342,
+   "osm": "node/4657376591",
+   "basis": "confirmed by hand: same name, on the road opposite Bhatia Hospital"
+  },
+  {
+   "id": "plc_guide_mumbai_american-express-bakery-bandra",
+   "name": "American Express Bakery (Bandra)",
+   "kind": "bakery",
+   "address": "Villa Sushma, 87 Hill Road, Bandra West",
+   "url": "https://www.americanexpressbakery.com/",
+   "checkedOn": "2026-10-28",
+   "lat": 19.05464,
+   "lng": 72.82672,
+   "osm": "node/9408652356",
+   "basis": "name and street"
+  }
+ ]
+}

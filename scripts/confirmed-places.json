@@ -1462,6 +1462,598 @@
     "lng": 77.17364,
     "why": "the hotel it is in"
    }
+  },
+  "Bali, Indonesia": {
+   "Monkey Forest Ubud": {
+    "osm": "node/5201147426",
+    "lat": -8.51935,
+    "lng": 115.2607,
+    "why": "the main entrance, same official website"
+   },
+   "Sisterfields": {
+    "osm": "node/3737037449",
+    "lat": -8.68295,
+    "lng": 115.15756,
+    "why": "same official website"
+   },
+   "Merah Putih": {
+    "osm": "node/4312457996",
+    "lat": -8.67689,
+    "lng": 115.15452,
+    "why": "same street address and website"
+   },
+   "Potato Head Beach Club (Seminyak)": {
+    "osm": "way/260611621",
+    "lat": -8.67941,
+    "lng": 115.14996,
+    "why": "same street address"
+   },
+   "Waterbom Bali": {
+    "osm": "way/499650673",
+    "lat": -8.72826,
+    "lng": 115.17051,
+    "why": "same official website"
+   },
+   "Single Fin": {
+    "osm": "way/560610083",
+    "lat": -8.81501,
+    "lng": 115.08892,
+    "why": "same name, at Suluban beach"
+   },
+   "Clear Cafe Ubud": {
+    "osm": "node/4231244095",
+    "lat": -8.50929,
+    "lng": 115.26497,
+    "why": "same street address"
+   },
+   "Monsieur Spoon (Ubud)": {
+    "osm": "node/3925135059",
+    "lat": -8.5173,
+    "lng": 115.26375,
+    "why": "same name and street"
+   }
+  },
+  "Ho Chi Minh City, Vietnam": {
+   "M Bar (Hotel Majestic Saigon)": {
+    "osm": "way/193142038",
+    "lat": 10.77293,
+    "lng": 106.70607,
+    "why": "the hotel it is in"
+   },
+   "Catinat Lounge (Hotel Majestic Saigon)": {
+    "osm": "way/193142038",
+    "lat": 10.77293,
+    "lng": 106.70607,
+    "why": "the hotel it is in"
+   }
+  },
+  "Lima, Peru": {
+   "La Mar (Miraflores)": {
+    "osm": "way/368855108",
+    "lat": -12.11339,
+    "lng": -77.04535,
+    "why": "same street address"
+   },
+   "Isolina (Barranco)": {
+    "osm": "node/4764975921",
+    "lat": -12.14764,
+    "lng": -77.02238,
+    "why": "same street address"
+   },
+   "MAC Lima": {
+    "osm": "way/261982317",
+    "lat": -12.13673,
+    "lng": -77.02327,
+    "why": "same street address and website"
+   },
+   "Ayahuasca Restobar": {
+    "osm": "node/2686029065",
+    "lat": -12.14715,
+    "lng": -77.02217,
+    "why": "same street address and website"
+   },
+   "Café del Museo Larco": {
+    "osm": "way/387071625",
+    "lat": -12.07278,
+    "lng": -77.0709,
+    "why": "the museum it is in"
+   }
+  },
+  "Mumbai, India": {
+   "Ziya (The Oberoi)": {
+    "osm": "node/13392180283",
+    "lat": 18.92663,
+    "lng": 72.82048,
+    "why": "same name, at the hotel"
+   },
+   "The Eau Bar (The Oberoi)": {
+    "osm": "way/753875937",
+    "lat": 18.92698,
+    "lng": 72.82058,
+    "why": "the hotel it is in"
+   },
+   "Fenix (The Oberoi)": {
+    "osm": "way/753875937",
+    "lat": 18.92698,
+    "lng": 72.82058,
+    "why": "the hotel it is in"
+   },
+   "Swati Snacks (Tardeo)": {
+    "osm": "node/4657376591",
+    "lat": 18.96649,
+    "lng": 72.81342,
+    "why": "same name, on the road opposite Bhatia Hospital"
+   },
+   "Global Vipassana Pagoda": {
+    "osm": "way/44444571",
+    "lat": 19.22825,
+    "lng": 72.80595,
+    "why": "the sight under its local or full name"
+   },
+   "Gallery Chemould Prescott Road": {
+    "osm": "node/9447540847",
+    "lat": 18.93538,
+    "lng": 72.83219,
+    "why": "same official website"
+   }
+  },
+  "Jerusalem, Israel": {
+   "Dormition Abbey": {
+    "osm": "relation/3925223",
+    "lat": 31.77197,
+    "lng": 35.2289,
+    "why": "the sight under its local or full name"
+   },
+   "Basilica of the Agony (Gethsemane)": {
+    "osm": "way/137729554",
+    "lat": 31.7793,
+    "lng": 35.23977,
+    "why": "the same church, also called the Church of All Nations"
+   },
+   "Notre Dame Center Bistro": {
+    "osm": "way/55496091",
+    "lat": 31.78001,
+    "lng": 35.22572,
+    "why": "the center it is in, same street address"
+   },
+   "Notre Dame Center Rooftop Restaurant": {
+    "osm": "way/55496091",
+    "lat": 31.78001,
+    "lng": 35.22572,
+    "why": "the center it is in, same street address"
+   },
+   "Jerusalem Botanical Gardens": {
+    "osm": "way/44139577",
+    "lat": 31.77005,
+    "lng": 35.19997,
+    "why": "the sight under its local or full name"
+   }
+  },
+  "Tel Aviv, Israel": {
+   "Ilana Goor Museum": {
+    "osm": "node/2079072041",
+    "lat": 32.05337,
+    "lng": 34.75143,
+    "why": "same street address"
+   },
+   "Suzanne Dellal Centre": {
+    "osm": "way/218136753",
+    "lat": 32.06076,
+    "lng": 34.76425,
+    "why": "same street address"
+   },
+   "Cafe Xoho": {
+    "osm": "node/2079210797",
+    "lat": 32.08085,
+    "lng": 34.77018,
+    "why": "same street address"
+   },
+   "Shila": {
+    "osm": "node/2079224529",
+    "lat": 32.06489,
+    "lng": 34.76996,
+    "why": "the street address the guide checked; the map entry still shows its old home"
+   }
+  },
+  "Abu Dhabi, United Arab Emirates": {
+   "Hakkasan Abu Dhabi": {
+    "osm": "node/1229153012",
+    "lat": 24.46221,
+    "lng": 54.3184,
+    "why": "same name, at Emirates Palace"
+   },
+   "Erth": {
+    "osm": "node/10783767105",
+    "lat": 24.48385,
+    "lng": 54.35667,
+    "why": "same name, beside Qasr Al Hosn"
+   },
+   "Zuma Abu Dhabi": {
+    "osm": "node/8634876262",
+    "lat": 24.50047,
+    "lng": 54.38794,
+    "why": "same name, on Al Maryah Island"
+   },
+   "Pickl (Mamsha Soul Beach)": {
+    "osm": "node/9462156544",
+    "lat": 24.53904,
+    "lng": 54.40862,
+    "why": "same name, on Saadiyat Island"
+   },
+   "Buddha-Bar Beach (St. Regis Saadiyat Island)": {
+    "osm": "way/730778377",
+    "lat": 24.5409,
+    "lng": 54.42491,
+    "why": "same name, on Saadiyat beach"
+   },
+   "Al Fanar (Yas Mall)": {
+    "osm": "node/5042758644",
+    "lat": 24.48546,
+    "lng": 54.60737,
+    "why": "same name, on Yas Island"
+   }
+  },
+  "Doha, Qatar": {
+   "MIA Park": {
+    "osm": "relation/10671567",
+    "lat": 25.29554,
+    "lng": 51.53942,
+    "why": "the museum the park surrounds"
+   },
+   "Jiwan": {
+    "osm": "way/680315530",
+    "lat": 25.28789,
+    "lng": 51.54951,
+    "why": "the museum it is in"
+   },
+   "Spice Market (W Doha)": {
+    "osm": "way/150370229",
+    "lat": 25.32875,
+    "lng": 51.53011,
+    "why": "the hotel it is in"
+   },
+   "Hakkasan Doha": {
+    "osm": "way/1041993095",
+    "lat": 25.35085,
+    "lng": 51.53089,
+    "why": "same official website"
+   },
+   "Sarab Lounge (The St. Regis Doha)": {
+    "osm": "way/490138681",
+    "lat": 25.3503,
+    "lng": 51.52981,
+    "why": "the hotel it is in"
+   }
+  },
+  "Honolulu, United States": {
+   "Side Street Inn (Hopaka Street)": {
+    "osm": "way/12216493",
+    "lat": 21.29467,
+    "lng": -157.84763,
+    "why": "same street address"
+   },
+   "Island Vintage Coffee (Royal Hawaiian Center)": {
+    "osm": "node/2707157945",
+    "lat": 21.27832,
+    "lng": -157.82867,
+    "why": "same street address"
+   }
+  },
+  "Orlando, United States": {
+   "ICON Park": {
+    "osm": "way/332164261",
+    "lat": 28.4431,
+    "lng": -81.46881,
+    "why": "the sight under its local or full name"
+   },
+   "Scenic Boat Tour (Winter Park)": {
+    "osm": "node/8668480578",
+    "lat": 28.59789,
+    "lng": -81.34683,
+    "why": "same street address"
+   },
+   "The Glass Knife (Park Avenue)": {
+    "osm": "way/156929564",
+    "lat": 28.59888,
+    "lng": -81.35097,
+    "why": "same street address"
+   },
+   "The Courtesy": {
+    "osm": "way/135598298",
+    "lat": 28.58736,
+    "lng": -81.36309,
+    "why": "same street address"
+   },
+   "Kadence": {
+    "osm": "way/138713173",
+    "lat": 28.56904,
+    "lng": -81.346,
+    "why": "same street address"
+   }
+  },
+  "Denver, United States": {
+   "Denver Union Station": {
+    "osm": "way/25650822",
+    "lat": 39.75323,
+    "lng": -105.00009,
+    "why": "same street address"
+   },
+   "Tavernetta": {
+    "osm": "node/4733209291",
+    "lat": 39.75306,
+    "lng": -105.00165,
+    "why": "same street address"
+   },
+   "Death & Co Denver": {
+    "osm": "node/4371190455",
+    "lat": 39.75736,
+    "lng": -104.98653,
+    "why": "same street address"
+   },
+   "Denver Central Market": {
+    "osm": "node/9731956717",
+    "lat": 39.75949,
+    "lng": -104.98469,
+    "why": "same street address"
+   },
+   "Meow Wolf Denver: Convergence Station": {
+    "osm": "way/346482976",
+    "lat": 39.74083,
+    "lng": -105.0158,
+    "why": "same street address"
+   },
+   "Sam's No. 3 (Downtown)": {
+    "osm": "node/1040560173",
+    "lat": 39.74622,
+    "lng": -104.99567,
+    "why": "same street address"
+   }
+  },
+  "Quebec City, Canada": {
+   "Chez Boulay": {
+    "osm": "node/4330071790",
+    "lat": 46.81393,
+    "lng": -71.21084,
+    "why": "same street address"
+   },
+   "Plains of Abraham Museum": {
+    "osm": "node/4279287390",
+    "lat": 46.80703,
+    "lng": -71.21284,
+    "why": "same street address"
+   },
+   "Paillard (Rue Saint-Jean)": {
+    "osm": "node/1197052341",
+    "lat": 46.81372,
+    "lng": -71.21071,
+    "why": "same street address"
+   }
+  },
+  "Phuket, Thailand": {
+   "Chalong Bay Rum Distillery": {
+    "osm": "node/4417402291",
+    "lat": 7.84184,
+    "lng": 98.35212,
+    "why": "same official website"
+   },
+   "Kan Eang Restaurant": {
+    "osm": "node/1319826677",
+    "lat": 7.8199,
+    "lng": 98.34442,
+    "why": "same street address"
+   },
+   "PRU": {
+    "osm": "way/1071122538",
+    "lat": 8.03841,
+    "lng": 98.27655,
+    "why": "same street address"
+   },
+   "Crème Café (Rawai)": {
+    "osm": "node/11726590835",
+    "lat": 7.78145,
+    "lng": 98.31716,
+    "why": "same name, in Rawai"
+   },
+   "Raya": {
+    "osm": "node/4149451590",
+    "lat": 7.88593,
+    "lng": 98.3909,
+    "why": "same street address"
+   }
+  },
+  "Busan, South Korea": {
+   "Haeundae Blue Line Park": {
+    "osm": "way/1302530370",
+    "lat": 35.15817,
+    "lng": 129.17283,
+    "why": "Mipo station, where the train starts"
+   },
+   "SEA LIFE Busan Aquarium": {
+    "osm": "node/2470841117",
+    "lat": 35.15919,
+    "lng": 129.16102,
+    "why": "same name and street"
+   },
+   "Busan Air Cruise": {
+    "osm": "way/667458143",
+    "lat": 35.06892,
+    "lng": 129.02202,
+    "why": "same name and street"
+   },
+   "Busan Museum of Art": {
+    "osm": "way/458811965",
+    "lat": 35.16679,
+    "lng": 129.13698,
+    "why": "the sight under its local or full name"
+   },
+   "Palais de Chine (Grand Josun Busan)": {
+    "osm": "way/843161717",
+    "lat": 35.16015,
+    "lng": 129.16322,
+    "why": "the hotel it is in"
+   },
+   "Terarosa (F1963)": {
+    "osm": "way/475859904",
+    "lat": 35.17711,
+    "lng": 129.11493,
+    "why": "the F1963 building it is in"
+   },
+   "Michael's Urban Farm Table (F1963)": {
+    "osm": "way/475859904",
+    "lat": 35.17711,
+    "lng": 129.11493,
+    "why": "the F1963 building it is in"
+   },
+   "Praha993 (F1963)": {
+    "osm": "way/475859904",
+    "lat": 35.17711,
+    "lng": 129.11493,
+    "why": "the F1963 building it is in"
+   },
+   "Eobo Jechulso (F1963)": {
+    "osm": "way/475859904",
+    "lat": 35.17711,
+    "lng": 129.11493,
+    "why": "the F1963 building it is in"
+   }
+  },
+  "Bogota, Colombia": {
+   "Monserrate": {
+    "osm": "way/99625014",
+    "lat": 4.60562,
+    "lng": -74.05549,
+    "why": "the church at the top"
+   },
+   "Casa Santa Clara (Monserrate)": {
+    "osm": "node/3649508137",
+    "lat": 4.60522,
+    "lng": -74.05547,
+    "why": "the hilltop complex it is in"
+   },
+   "Salvo Patria": {
+    "osm": "node/13907869902",
+    "lat": 4.64354,
+    "lng": -74.06007,
+    "why": "same street address"
+   },
+   "Jardín Botánico de Bogotá": {
+    "osm": "way/24587421",
+    "lat": 4.6679,
+    "lng": -74.10009,
+    "why": "same official website"
+   },
+   "Central Cevichería (Calle 85)": {
+    "osm": "node/849018766",
+    "lat": 4.66923,
+    "lng": -74.05351,
+    "why": "same street address"
+   },
+   "Brot (Quinta Camacho)": {
+    "osm": "node/4388455991",
+    "lat": 4.65519,
+    "lng": -74.05914,
+    "why": "same street address"
+   }
+  },
+  "Cancun, Mexico": {
+   "Garrafón Reef Natural Park": {
+    "osm": "way/1150850472",
+    "lat": 21.20541,
+    "lng": -86.71651,
+    "why": "the sight under its local or full name"
+   },
+   "Zona Arqueológica El Meco": {
+    "osm": "way/157448231",
+    "lat": 21.21112,
+    "lng": -86.80404,
+    "why": "the sight under its local or full name"
+   },
+   "Xoximilco Cancún": {
+    "osm": "relation/18179096",
+    "lat": 20.99468,
+    "lng": -86.86267,
+    "why": "the sight under its local or full name"
+   },
+   "Fantino": {
+    "osm": "way/175941957",
+    "lat": 21.09323,
+    "lng": -86.76823,
+    "why": "the hotel it is in"
+   },
+   "El Café Mexicano": {
+    "osm": "way/175941957",
+    "lat": 21.09323,
+    "lng": -86.76823,
+    "why": "the hotel it is in"
+   }
+  },
+  "Sao Paulo, Brazil": {
+   "Le Jazz Café (Avenida Paulista)": {
+    "osm": "node/4896103324",
+    "lat": -23.56499,
+    "lng": -46.65268,
+    "why": "same street address"
+   },
+   "IMS Paulista": {
+    "osm": "way/315938639",
+    "lat": -23.55607,
+    "lng": -46.66193,
+    "why": "same street address"
+   },
+   "MAM São Paulo": {
+    "osm": "node/2812210894",
+    "lat": -23.58802,
+    "lng": -46.65548,
+    "why": "same official website"
+   },
+   "Galeria dos Pães": {
+    "osm": "way/1463765073",
+    "lat": -23.56603,
+    "lng": -46.66991,
+    "why": "same street address"
+   },
+   "Jiquitaia": {
+    "osm": "way/1036304932",
+    "lat": -23.5763,
+    "lng": -46.64564,
+    "why": "the street address the guide checked; the map entry still shows its old home"
+   }
+  },
+  "Helsinki, Finland": {
+   "Suomenlinna": {
+    "osm": "relation/187351",
+    "lat": 60.14439,
+    "lng": 24.9854,
+    "why": "the middle of the fortress islands; ferries leave from Market Square"
+   }
+  },
+  "Auckland, New Zealand": {
+   "Cable Bay": {
+    "osm": "way/1160791506",
+    "lat": -36.78769,
+    "lng": 175.00019,
+    "why": "same official website"
+   }
+  },
+  "Queenstown, New Zealand": {
+   "TSS Earnslaw": {
+    "osm": "way/1289605199",
+    "lat": -45.03325,
+    "lng": 168.6578,
+    "why": "Steamer Wharf, where it leaves from"
+   },
+   "Arrowtown Chinese Settlement": {
+    "osm": "relation/18526680",
+    "lat": -44.93819,
+    "lng": 168.82569,
+    "why": "the sight under its local or full name"
+   },
+   "Kinross": {
+    "osm": "node/5691853128",
+    "lat": -45.02851,
+    "lng": 168.9698,
+    "why": "same street address"
+   }
   }
  }
 }

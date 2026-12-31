@@ -1,0 +1,163 @@
+{
+ "city": "Cancun, Mexico",
+ "retrievedOn": "2026-12-31",
+ "attribution": "© OpenStreetMap contributors, ODbL 1.0",
+ "places": [
+  {
+   "id": "plc_guide_cancun_museo-maya-de-cancun",
+   "name": "Museo Maya de Cancún",
+   "kind": "museum",
+   "address": "Km 16 del boulevard Kukulcán, Zona Hotelera, Cancún",
+   "url": "https://www.inah.gob.mx/museos/museo-maya-de-cancun",
+   "checkedOn": "2026-11-01",
+   "lat": 21.07379,
+   "lng": -86.77716,
+   "osm": "way/250248208",
+   "basis": "name and official website"
+  },
+  {
+   "id": "plc_guide_cancun_zona-arqueologica-el-rey",
+   "name": "Zona Arqueológica El Rey",
+   "kind": "landmark",
+   "address": "kilómetro 18 del Bulevar Kukulcán, Zona Hotelera, Cancún",
+   "url": "https://www.inah.gob.mx/zonas/zona-arqueologica-el-rey",
+   "checkedOn": "2026-11-01",
+   "lat": 21.06115,
+   "lng": -86.78146,
+   "osm": "way/107446451",
+   "basis": "name and street"
+  },
+  {
+   "id": "plc_guide_cancun_zona-arqueologica-el-meco",
+   "name": "Zona Arqueológica El Meco",
+   "kind": "landmark",
+   "address": "kilómetro 2.7 de la carretera que comunica Puerto Juárez con Punta Sam",
+   "url": "https://www.inah.gob.mx/zonas/zona-arqueologica-el-meco",
+   "checkedOn": "2026-11-01",
+   "lat": 21.21112,
+   "lng": -86.80404,
+   "osm": "way/157448231",
+   "basis": "confirmed by hand: the sight under its local or full name"
+  },
+  {
+   "id": "plc_guide_cancun_garrafon-reef-natural-park",
+   "name": "Garrafón Reef Natural Park",
+   "kind": "park",
+   "address": "Carretera Garrafón Lote 9 Km 6, Supermanzana 9, 77400 Isla Mujeres",
+   "url": "https://www.garrafon.com/",
+   "checkedOn": "2026-11-01",
+   "lat": 21.20541,
+   "lng": -86.71651,
+   "osm": "way/1150850472",
+   "basis": "confirmed by hand: the sight under its local or full name"
+  },
+  {
+   "id": "plc_guide_cancun_xoximilco-cancun",
+   "name": "Xoximilco Cancún",
+   "kind": "scenic",
+   "address": "Cancun-Puerto Morelos Federal Highway, Km. 307, Puerto Morelos, Quintana Roo, C.P. 77580",
+   "url": "https://www.xoxicancun.com/",
+   "checkedOn": "2026-11-01",
+   "lat": 20.99468,
+   "lng": -86.86267,
+   "osm": "relation/18179096",
+   "basis": "confirmed by hand: the sight under its local or full name"
+  },
+  {
+   "id": "plc_guide_cancun_coco-bongo-cancun",
+   "name": "Coco Bongo Cancún",
+   "kind": "bar",
+   "address": "Blvd. Kukulcan Km 9.5 #30, Plaza Forum By The Sea, Zona Hotelera",
+   "url": "https://www.cocobongo.com/cancun",
+   "checkedOn": "2026-11-01",
+   "lat": 21.1329,
+   "lng": -86.74721,
+   "osm": "node/8330184151",
+   "basis": "name and official website"
+  },
+  {
+   "id": "plc_guide_cancun_puerto-madero-cancun",
+   "name": "Puerto Madero Cancún",
+   "kind": "meal",
+   "address": "Blvd. Kukulcán Km. 14.1, Zona Hotelera, 77500 Cancún, Quintana Roo",
+   "url": "https://www.puertomaderorestaurantes.com/cancun",
+   "checkedOn": "2026-11-01",
+   "lat": 21.0934,
+   "lng": -86.77049,
+   "osm": "node/5754899578",
+   "basis": "street address"
+  },
+  {
+   "id": "plc_guide_cancun_lorenzillos-cancun",
+   "name": "Lorenzillo's Cancún",
+   "kind": "meal",
+   "address": "Blvd. Kukulcán Km. 10,5 Cancún, Zona Hotelera, 77500 Quintana Roo",
+   "url": "https://www.lorenzillos.com.mx/",
+   "checkedOn": "2026-11-01",
+   "lat": 21.12143,
+   "lng": -86.7564,
+   "osm": "node/4777729623",
+   "basis": "name and street address"
+  },
+  {
+   "id": "plc_guide_cancun_la-habichuela",
+   "name": "La Habichuela",
+   "kind": "meal",
+   "address": "Calle Margaritas #25, Downtown, Cancún, Quintana Roo",
+   "url": "https://www.lahabichuela.com/",
+   "checkedOn": "2026-11-01",
+   "lat": 21.16212,
+   "lng": -86.82806,
+   "osm": "node/3282514887",
+   "basis": "name and street"
+  },
+  {
+   "id": "plc_guide_cancun_senor-frogs-cancun",
+   "name": "Señor Frog's Cancún",
+   "kind": "bar",
+   "address": "Blvd. Kukulcán km. 9.5, Punta Cancún, Hotel Zone, Cancún",
+   "url": "https://grupos.grupoandersons.com/en/srfrogs-cancun",
+   "checkedOn": "2026-11-01",
+   "lat": 21.13289,
+   "lng": -86.74767,
+   "osm": "node/10241234677",
+   "basis": "name and street"
+  },
+  {
+   "id": "plc_guide_cancun_el-cafe-mexicano",
+   "name": "El Café Mexicano",
+   "kind": "meal",
+   "address": "Kempinski Hotel Cancún, Retorno del Rey #36, 77500 Cancún",
+   "url": "https://kempinski.com/en/hotel-cancun/restaurants-bars/el-cafe-mexicano",
+   "checkedOn": "2026-11-01",
+   "lat": 21.09323,
+   "lng": -86.76823,
+   "osm": "way/175941957",
+   "basis": "confirmed by hand: the hotel it is in"
+  },
+  {
+   "id": "plc_guide_cancun_fantino",
+   "name": "Fantino",
+   "kind": "meal",
+   "address": "Kempinski Hotel Cancún, Retorno del Rey #36, 77500 Cancún",
+   "url": "https://www.kempinski.com/en/hotel-cancun/restaurants-bars/fantino",
+   "checkedOn": "2026-11-01",
+   "lat": 21.09323,
+   "lng": -86.76823,
+   "osm": "way/175941957",
+   "basis": "confirmed by hand: the hotel it is in"
+  },
+  {
+   "id": "plc_guide_cancun_cafe-antoinette-xpuhil",
+   "name": "Café Antoinette (Xpuhil)",
+   "kind": "bakery",
+   "address": "Calle Xpuhil, esquina con Av. Nichupte, 77500 Cancún, Q.R",
+   "url": "https://cafe-antoinette.com/location/index.html",
+   "checkedOn": "2026-11-01",
+   "lat": 21.14441,
+   "lng": -86.82933,
+   "osm": "node/4360304192",
+   "basis": "name and street"
+  }
+ ]
+}

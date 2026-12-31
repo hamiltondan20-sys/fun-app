@@ -1,0 +1,163 @@
+{
+ "city": "Busan, South Korea",
+ "retrievedOn": "2026-12-31",
+ "attribution": "© OpenStreetMap contributors, ODbL 1.0",
+ "places": [
+  {
+   "id": "plc_guide_busan_haeundae-beach",
+   "name": "Haeundae Beach",
+   "kind": "scenic",
+   "address": "",
+   "url": "https://www.haeundae.go.kr/tour/index.do?menuCd=DOM_000000302001003000",
+   "checkedOn": "2026-10-28",
+   "lat": 35.15778,
+   "lng": 129.15813,
+   "osm": "way/107531972",
+   "basis": "name of a one-of-a-kind sight"
+  },
+  {
+   "id": "plc_guide_busan_haeundae-blue-line-park",
+   "name": "Haeundae Blue Line Park",
+   "kind": "scenic",
+   "address": "Mipo Station: 부산광역시 해운대구 달맞이길62번길 13",
+   "url": "https://www.bluelinepark.com/tourFacilityList.do",
+   "checkedOn": "2026-10-28",
+   "lat": 35.15817,
+   "lng": 129.17283,
+   "osm": "way/1302530370",
+   "basis": "confirmed by hand: Mipo station, where the train starts"
+  },
+  {
+   "id": "plc_guide_busan_busan-air-cruise",
+   "name": "Busan Air Cruise",
+   "kind": "scenic",
+   "address": "부산광역시 서구 송도해변로 171",
+   "url": "https://www.busanaircruise.co.kr/",
+   "checkedOn": "2026-10-28",
+   "lat": 35.06892,
+   "lng": 129.02202,
+   "osm": "way/667458143",
+   "basis": "confirmed by hand: same name and street"
+  },
+  {
+   "id": "plc_guide_busan_sea-life-busan-aquarium",
+   "name": "SEA LIFE Busan Aquarium",
+   "kind": "museum",
+   "address": "48100 부산광역시 해운대구 해운대해변로 266(중동)",
+   "url": "https://www.visitsealife.com/busan/",
+   "checkedOn": "2026-10-28",
+   "lat": 35.15919,
+   "lng": 129.16102,
+   "osm": "node/2470841117",
+   "basis": "confirmed by hand: same name and street"
+  },
+  {
+   "id": "plc_guide_busan_f1963",
+   "name": "F1963",
+   "kind": "landmark",
+   "address": "부산광역시 수영구 구락로 123번길 20, F1963 (48212)",
+   "url": "https://www.f1963.org/",
+   "checkedOn": "2026-10-28",
+   "lat": 35.17711,
+   "lng": 129.11493,
+   "osm": "way/475859904",
+   "basis": "name of a one-of-a-kind sight"
+  },
+  {
+   "id": "plc_guide_busan_terarosa-f1963",
+   "name": "Terarosa (F1963)",
+   "kind": "cafe",
+   "address": "부산광역시 수영구 구락로 123번길 20, F1963",
+   "url": "https://www.f1963.org/",
+   "checkedOn": "2026-10-28",
+   "lat": 35.17711,
+   "lng": 129.11493,
+   "osm": "way/475859904",
+   "basis": "confirmed by hand: the F1963 building it is in"
+  },
+  {
+   "id": "plc_guide_busan_michaels-urban-farm-table-f1963",
+   "name": "Michael's Urban Farm Table (F1963)",
+   "kind": "meal",
+   "address": "부산광역시 수영구 구락로 123번길 20, F1963 (4th-floor rooftop)",
+   "url": "https://www.f1963.org/",
+   "checkedOn": "2026-10-28",
+   "lat": 35.17711,
+   "lng": 129.11493,
+   "osm": "way/475859904",
+   "basis": "confirmed by hand: the F1963 building it is in"
+  },
+  {
+   "id": "plc_guide_busan_praha993-f1963",
+   "name": "Praha993 (F1963)",
+   "kind": "bar",
+   "address": "부산광역시 수영구 구락로 123번길 20, F1963",
+   "url": "https://www.f1963.org/",
+   "checkedOn": "2026-10-28",
+   "lat": 35.17711,
+   "lng": 129.11493,
+   "osm": "way/475859904",
+   "basis": "confirmed by hand: the F1963 building it is in"
+  },
+  {
+   "id": "plc_guide_busan_kukje-gallery-busan-f1963",
+   "name": "Kukje Gallery Busan (F1963)",
+   "kind": "museum",
+   "address": "부산광역시 수영구 구락로 123번길 20, F1963",
+   "url": "https://www.f1963.org/",
+   "checkedOn": "2026-10-28",
+   "lat": 35.17746,
+   "lng": 129.11469,
+   "osm": "node/9669702540",
+   "basis": "name of a one-of-a-kind sight"
+  },
+  {
+   "id": "plc_guide_busan_eobo-jechulso-f1963",
+   "name": "Eobo Jechulso (F1963)",
+   "kind": "meal",
+   "address": "부산광역시 수영구 구락로 123번길 20, F1963",
+   "url": "https://www.f1963.org/",
+   "checkedOn": "2026-10-28",
+   "lat": 35.17711,
+   "lng": 129.11493,
+   "osm": "way/475859904",
+   "basis": "confirmed by hand: the F1963 building it is in"
+  },
+  {
+   "id": "plc_guide_busan_busan-museum-of-art",
+   "name": "Busan Museum of Art",
+   "kind": "museum",
+   "address": "부산광역시 해운대구 APEC로 58",
+   "url": "https://art.busan.go.kr/index.nm",
+   "checkedOn": "2026-10-28",
+   "lat": 35.16679,
+   "lng": 129.13698,
+   "osm": "way/458811965",
+   "basis": "confirmed by hand: the sight under its local or full name"
+  },
+  {
+   "id": "plc_guide_busan_museum-of-contemporary-art-busan",
+   "name": "Museum of Contemporary Art Busan",
+   "kind": "museum",
+   "address": "부산광역시 사하구 낙동남로 1191 (하단동)",
+   "url": "https://www.busan.go.kr/moca/show01",
+   "checkedOn": "2026-10-28",
+   "lat": 35.10943,
+   "lng": 128.94298,
+   "osm": "way/554488408",
+   "basis": "name of a one-of-a-kind sight"
+  },
+  {
+   "id": "plc_guide_busan_palais-de-chine-grand-josun-busan",
+   "name": "Palais de Chine (Grand Josun Busan)",
+   "kind": "meal",
+   "address": "부산광역시 해운대구 중동 해운대해변로 292, 5th floor",
+   "url": "https://gjb.josunhotel.com/main.do",
+   "checkedOn": "2026-10-28",
+   "lat": 35.16015,
+   "lng": 129.16322,
+   "osm": "way/843161717",
+   "basis": "confirmed by hand: the hotel it is in"
+  }
+ ]
+}

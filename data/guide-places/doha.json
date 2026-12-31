@@ -1,0 +1,115 @@
+{
+ "city": "Doha, Qatar",
+ "retrievedOn": "2026-12-31",
+ "attribution": "© OpenStreetMap contributors, ODbL 1.0",
+ "places": [
+  {
+   "id": "plc_guide_doha_museum-of-islamic-art",
+   "name": "Museum of Islamic Art",
+   "kind": "museum",
+   "address": "Off Al Corniche St Doha, Qatar",
+   "url": "https://mia.org.qa/en/visit",
+   "checkedOn": "2026-12-05",
+   "lat": 25.29554,
+   "lng": 51.53942,
+   "osm": "relation/10671567",
+   "basis": "name and official website"
+  },
+  {
+   "id": "plc_guide_doha_mia-park",
+   "name": "MIA Park",
+   "kind": "park",
+   "address": "Museum of Islamic Art, Off Al Corniche St Doha, Qatar",
+   "url": "https://mia.org.qa/en/visit",
+   "checkedOn": "2026-12-05",
+   "lat": 25.29554,
+   "lng": 51.53942,
+   "osm": "relation/10671567",
+   "basis": "confirmed by hand: the museum the park surrounds"
+  },
+  {
+   "id": "plc_guide_doha_national-museum-of-qatar",
+   "name": "National Museum of Qatar",
+   "kind": "museum",
+   "address": "Museum Park Street, Doha",
+   "url": "https://nmoq.org.qa/en/visit/",
+   "checkedOn": "2026-12-05",
+   "lat": 25.28789,
+   "lng": 51.54951,
+   "osm": "way/680315530",
+   "basis": "name and official website"
+  },
+  {
+   "id": "plc_guide_doha_mathaf-arab-museum-of-modern-art",
+   "name": "Mathaf: Arab Museum of Modern Art",
+   "kind": "museum",
+   "address": "Mathaf: Arab Museum of Modern Art, Education City, Doha, Qatar",
+   "url": "https://www.mathaf.org.qa/en/visit/",
+   "checkedOn": "2026-12-05",
+   "lat": 25.31062,
+   "lng": 51.41988,
+   "osm": "way/216062856",
+   "basis": "name and official website"
+  },
+  {
+   "id": "plc_guide_doha_qatar-national-library",
+   "name": "Qatar National Library",
+   "kind": "landmark",
+   "address": "",
+   "url": "https://www.qnl.qa/en/library-hours",
+   "checkedOn": "2026-12-05",
+   "lat": 25.31807,
+   "lng": 51.44162,
+   "osm": "way/159453474",
+   "basis": "name and official website"
+  },
+  {
+   "id": "plc_guide_doha_jiwan",
+   "name": "Jiwan",
+   "kind": "meal",
+   "address": "Fourth floor, National Museum of Qatar, Museum Park Street, Doha",
+   "url": "https://nmoq.org.qa/en/visit/jiwan",
+   "checkedOn": "2026-12-05",
+   "lat": 25.28789,
+   "lng": 51.54951,
+   "osm": "way/680315530",
+   "basis": "confirmed by hand: the museum it is in"
+  },
+  {
+   "id": "plc_guide_doha_sarab-lounge-the-saint-regis-doha",
+   "name": "Sarab Lounge (The St. Regis Doha)",
+   "kind": "cafe",
+   "address": "The St. Regis Doha, West Bay, Doha, Qatar, 14435",
+   "url": "https://www.marriott.com/en-us/hotels/dohxr-the-st-regis-doha/dining/",
+   "checkedOn": "2026-12-05",
+   "lat": 25.3503,
+   "lng": 51.52981,
+   "osm": "way/490138681",
+   "basis": "confirmed by hand: the hotel it is in"
+  },
+  {
+   "id": "plc_guide_doha_hakkasan-doha",
+   "name": "Hakkasan Doha",
+   "kind": "meal",
+   "address": "The St. Regis Doha, West Bay, Doha, Qatar, 14435",
+   "url": "https://www.marriott.com/en-us/hotels/dohxr-the-st-regis-doha/dining/",
+   "checkedOn": "2026-12-05",
+   "lat": 25.35085,
+   "lng": 51.53089,
+   "osm": "way/1041993095",
+   "basis": "confirmed by hand: same official website"
+  },
+  {
+   "id": "plc_guide_doha_spice-market-w-doha",
+   "name": "Spice Market (W Doha)",
+   "kind": "meal",
+   "address": "W Doha, West Bay, Zone 61, Street 831, Building 262, Doha, Qatar",
+   "url": "https://www.marriott.com/en-us/hotels/dohwh-w-doha/dining/",
+   "checkedOn": "2026-12-05",
+   "lat": 25.32875,
+   "lng": 51.53011,
+   "osm": "way/150370229",
+   "basis": "confirmed by hand: the hotel it is in"
+  }
+ ]
+}
