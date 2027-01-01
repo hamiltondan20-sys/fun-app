@@ -1,0 +1,151 @@
+{
+ "city": "Jeju, South Korea",
+ "retrievedOn": "2027-01-01",
+ "attribution": "© OpenStreetMap contributors, ODbL 1.0",
+ "places": [
+  {
+   "id": "plc_guide_jeju_geomun-oreum",
+   "name": "Geomun Oreum",
+   "kind": "scenic",
+   "address": "Tours depart from the Jeju World Natural Heritage Center, (63341) 제주특별자치도 제주시 조천읍 선교로 569-36",
+   "url": "https://www.jeju.go.kr/wnhcenter/black/visit.htm",
+   "checkedOn": "2026-12-02",
+   "lat": 33.45694,
+   "lng": 126.71464,
+   "osm": "way/375489404",
+   "basis": "confirmed by hand: the World Natural Heritage Center, where tours start"
+  },
+  {
+   "id": "plc_guide_jeju_jeju-national-museum",
+   "name": "Jeju National Museum",
+   "kind": "museum",
+   "address": "63284 제주특별자치도 제주시 일주동로 17",
+   "url": "https://jeju.museum.go.kr/",
+   "checkedOn": "2026-12-02",
+   "lat": 33.51338,
+   "lng": 126.54885,
+   "osm": "relation/20364165",
+   "basis": "name and official website"
+  },
+  {
+   "id": "plc_guide_jeju_jeju-folklore-and-natural-history-museum",
+   "name": "Jeju Folklore & Natural History Museum",
+   "kind": "museum",
+   "address": "63270",
+   "url": "https://www.jeju.go.kr/museum/index.htm",
+   "checkedOn": "2026-12-02",
+   "lat": 33.50623,
+   "lng": 126.53104,
+   "osm": "way/1513358325",
+   "basis": "name of a one-of-a-kind sight"
+  },
+  {
+   "id": "plc_guide_jeju_jeju-stone-park",
+   "name": "Jeju Stone Park",
+   "kind": "park",
+   "address": "제주특별자치도 제주시 조천읍 남조로 2023",
+   "url": "https://www.jeju.go.kr/jejustonepark/index.htm",
+   "checkedOn": "2026-12-02",
+   "lat": 33.4496,
+   "lng": 126.65879,
+   "osm": "way/375490037",
+   "basis": "name of a one-of-a-kind sight"
+  },
+  {
+   "id": "plc_guide_jeju_jeju-4-3-peace-memorial-hall",
+   "name": "Jeju 4·3 Peace Memorial Hall",
+   "kind": "museum",
+   "address": "제주특별자치도 제주시 명림로 430, 제주4·3평화기념관",
+   "url": "https://jeju43peace.or.kr/",
+   "checkedOn": "2026-12-02",
+   "lat": 33.45089,
+   "lng": 126.62057,
+   "osm": "way/375480027",
+   "basis": "name of a one-of-a-kind sight"
+  },
+  {
+   "id": "plc_guide_jeju_haenyeo-museum",
+   "name": "Haenyeo Museum",
+   "kind": "museum",
+   "address": "63362 제주특별자치도 제주시 구좌읍 해녀박물관길 26",
+   "url": "https://www.jeju.go.kr/haenyeo/index.htm",
+   "checkedOn": "2026-12-02",
+   "lat": 33.52358,
+   "lng": 126.86342,
+   "osm": "way/375882010",
+   "basis": "name of a one-of-a-kind sight"
+  },
+  {
+   "id": "plc_guide_jeju_jeju-museum-of-art",
+   "name": "Jeju Museum of Art",
+   "kind": "museum",
+   "address": "63079 제주특별자치도 제주시 1100로 2894-78 (연동)",
+   "url": "https://www.jeju.go.kr/jmoa/show/current.htm",
+   "checkedOn": "2026-12-02",
+   "lat": 33.45268,
+   "lng": 126.4894,
+   "osm": "node/2457564574",
+   "basis": "name of a one-of-a-kind sight"
+  },
+  {
+   "id": "plc_guide_jeju_jeju-mokgwana",
+   "name": "Jeju Mokgwana",
+   "kind": "landmark",
+   "address": "제주특별자치도 제주시 관덕로 25(삼도이동)",
+   "url": "https://www.jeju.go.kr/mokkwana/index.htm",
+   "checkedOn": "2026-12-02",
+   "lat": 33.51396,
+   "lng": 126.52204,
+   "osm": "way/1537196430",
+   "basis": "name of a one-of-a-kind sight"
+  },
+  {
+   "id": "plc_guide_jeju_bonte-museum",
+   "name": "Bonte Museum",
+   "kind": "museum",
+   "address": "제주특별자치도 서귀포시 안덕면 산록남로762번길 69",
+   "url": "https://www.bontemuseum.com/",
+   "checkedOn": "2026-12-02",
+   "lat": 33.30387,
+   "lng": 126.3925,
+   "osm": "way/645842845",
+   "basis": "name of a one-of-a-kind sight"
+  },
+  {
+   "id": "plc_guide_jeju_osulloc-tea-museum",
+   "name": "Osulloc Tea Museum",
+   "kind": "cafe",
+   "address": "제주특별자치도 서귀포시 안덕면 신화역사로 15",
+   "url": "https://www.osulloc.com/kr/ko/store-introduction/2",
+   "checkedOn": "2026-12-02",
+   "lat": 33.30595,
+   "lng": 126.28949,
+   "osm": "relation/5260535",
+   "basis": "name and official website"
+  },
+  {
+   "id": "plc_guide_jeju_hallim-park",
+   "name": "Hallim Park",
+   "kind": "park",
+   "address": "제주특별자치도 제주시 한림읍 한림로 300",
+   "url": "https://www.hallimpark.com/",
+   "checkedOn": "2026-12-02",
+   "lat": 33.38929,
+   "lng": 126.24029,
+   "osm": "way/372067002",
+   "basis": "name of a one-of-a-kind sight"
+  },
+  {
+   "id": "plc_guide_jeju_arte-museum-jeju",
+   "name": "ARTE MUSEUM Jeju",
+   "kind": "museum",
+   "address": "478 Eorimbi-ro, Aewol-eup, Jeju-si, Jeju-do",
+   "url": "https://www.artemuseum.com/JEJU",
+   "checkedOn": "2026-12-02",
+   "lat": 33.39661,
+   "lng": 126.34489,
+   "osm": "way/290489123",
+   "basis": "name and official website"
+  }
+ ]
+}

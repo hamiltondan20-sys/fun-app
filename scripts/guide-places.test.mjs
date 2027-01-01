@@ -246,13 +246,21 @@ test("the rebuilt city plans use only reviewed places, once each, on compact day
   const unchecked = ["Colosseum and Roman Forum", "Acropolis", "Wat Pho", "Hagia Sophia", "Museo del Prado", "Art Institute of Chicago",
     "Museo Nacional de Antropología", "Recoleta Cemetery", "Jardin Majorelle", "Grand Egyptian Museum", "Egyptian Museum",
     "Great Wall at Mutianyu", "Humayun's Tomb", "Red Fort", "Qutub Minar", "Uluwatu Temple", "War Remnants Museum",
-    "Chhatrapati Shivaji Maharaj Vastu Sangrahalaya", "Israel Museum", "Louvre Abu Dhabi", "Magic Kingdom", "Haedong Yonggungsa Temple", "Museo del Oro"];
+    "Chhatrapati Shivaji Maharaj Vastu Sangrahalaya", "Israel Museum", "Louvre Abu Dhabi", "Magic Kingdom", "Haedong Yonggungsa Temple", "Museo del Oro",
+    "Giraffe Centre", "Nairobi National Park", "Jantar Mantar", "Amber Fort", "Albert Hall Museum", "Nahargarh Fort", "San Agustin Church",
+    "Seongsan Ilchulbong", "City Wall", "Sultan Qaboos Grand Mosque", "Royal Opera House Muscat", "Amman Citadel", "Roman Theater",
+    "The Jordan Museum", "Luxor Museum", "Medinet Habu", "Ramesseum", "Bou Inania Madrasa", "Gur-e-Amir", "Bibi-Khanym Mosque", "Shah-i-Zinda",
+    "Ulugbek Observatory", "Afrasiab Museum", "Unfinished Obelisk", "Nubia Museum", "Basilica of Bom Jesus", "Du Fu Thatched Cottage Museum",
+    "Wenshu Monastery"];
   // Days that leave town, or cross a very large one, on purpose.
   const outings = ["The Getty and Griffith Observatory", "Instant noodles and Expo Park", "Heide and a special dinner", "Coral Gables and a special dinner",
     "Red Rock Canyon", "Hoover Dam and a special dinner", "The Aga Khan Museum and a special dinner", "The Museum of Anthropology and a special dinner",
     "Coyoacán and the south", "Anima Garden and a special dinner", "The peninsula and a special dinner", "Saqqara", "The Summer Palace and the hutongs",
     "Water slides and Uluwatu", "The great pagoda and Bandra", "The Grand Mosque and the palace", "Pearl Harbor", "Epic Universe and a special dinner", "Red Rocks",
-    "Zip lines and Kata", "El Meco, downtown and a floating party", "Arrowtown and Arthurs Point", "Kiwis, a bridge jump and a special dinner"];
+    "Zip lines and Kata", "El Meco, downtown and a floating party", "Arrowtown and Arthurs Point", "Kiwis, a bridge jump and a special dinner",
+    "Baby elephants, giraffes and Karen", "Sunrise Peak and the diving women", "A stone-age village and a special dinner", "Ras Mohammed",
+    "Water slides and SOHO Square", "Kalabsha and a special dinner", "Old Goa and a spice farm", "Giant pandas",
+    "An ancient city and a special dinner"];
   const fewestPins = { "New York, United States": 19, "Rome, Italy": 16, "Tokyo, Japan": 11, "Barcelona, Spain": 16,
     "Amsterdam, Netherlands": 18, "Athens, Greece": 13, "Bangkok, Thailand": 14, "Istanbul, Turkey": 13, "Kyoto, Japan": 15,
     "Lisbon, Portugal": 13, "Madrid, Spain": 17, "San Francisco, United States": 15, "Seoul, South Korea": 12, "Sydney, Australia": 15,
@@ -263,7 +271,11 @@ test("the rebuilt city plans use only reviewed places, once each, on compact day
     "Bali, Indonesia": 10, "Ho Chi Minh City, Vietnam": 12, "Lima, Peru": 14, "Mumbai, India": 10, "Jerusalem, Israel": 12, "Tel Aviv, Israel": 11,
     "Abu Dhabi, United Arab Emirates": 11, "Doha, Qatar": 9, "Honolulu, United States": 14, "Orlando, United States": 12, "Denver, United States": 15,
     "Quebec City, Canada": 14, "Phuket, Thailand": 8, "Busan, South Korea": 9, "Bogota, Colombia": 10, "Cancun, Mexico": 9, "Sao Paulo, Brazil": 14,
-    "Helsinki, Finland": 18, "Auckland, New Zealand": 14, "Queenstown, New Zealand": 14 };
+    "Helsinki, Finland": 18, "Auckland, New Zealand": 14, "Queenstown, New Zealand": 14,
+    "Nairobi, Kenya": 12, "Jaipur, India": 8, "Havana, Cuba": 14, "Medellin, Colombia": 9, "Manila, Philippines": 17, "Jeju, South Korea": 9,
+    "Xi'an, China": 6, "Casablanca, Morocco": 12, "Muscat, Oman": 5, "Amman, Jordan": 8, "Luxor, Egypt": 9, "Sharm El Sheikh, Egypt": 11,
+    "Fes, Morocco": 10, "Samarkand, Uzbekistan": 7, "Aswan, Egypt": 8, "Zanzibar, Tanzania": 7, "Goa, India": 8, "Chengdu, China": 9,
+    "Hangzhou, China": 11, "Macau, China": 14 };
   Object.entries(fewestPins).forEach(([city, fewest]) => {
     const { data } = cities.find((item) => item.city === city);
     const reviewed = Object.keys(ledger[city].placeSources).map((name) => ({ name }));

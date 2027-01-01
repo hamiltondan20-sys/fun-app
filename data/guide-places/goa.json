@@ -1,0 +1,115 @@
+{
+ "city": "Goa, India",
+ "retrievedOn": "2027-01-01",
+ "attribution": "© OpenStreetMap contributors, ODbL 1.0",
+ "places": [
+  {
+   "id": "plc_guide_goa_goa-state-museum",
+   "name": "Goa State Museum",
+   "kind": "museum",
+   "address": "Adil Shah Palace, Panaji, Goa 403001",
+   "url": "https://museum.goa.gov.in/",
+   "checkedOn": "2026-12-04",
+   "lat": 15.50072,
+   "lng": 73.83002,
+   "osm": "way/405523397",
+   "basis": "name of a one-of-a-kind sight"
+  },
+  {
+   "id": "plc_guide_goa_museum-of-christian-art",
+   "name": "Museum of Christian Art",
+   "kind": "museum",
+   "address": "Convent of Santa Monica, Holy Hill, next to the ruins of the St Augustine Monastery, Old Goa",
+   "url": "https://www.museumofchristianart.com/book-tickets",
+   "checkedOn": "2026-12-04",
+   "lat": 15.50125,
+   "lng": 73.90695,
+   "osm": "node/11623115969",
+   "basis": "name and official website"
+  },
+  {
+   "id": "plc_guide_goa_museum-of-goa",
+   "name": "Museum of Goa",
+   "kind": "museum",
+   "address": "Plot 79, Pilerne Industrial Estate",
+   "url": "https://www.museumofgoa.com/",
+   "checkedOn": "2026-12-04",
+   "lat": 15.52564,
+   "lng": 73.79531,
+   "osm": "node/4288424613",
+   "basis": "name of a one-of-a-kind sight"
+  },
+  {
+   "id": "plc_guide_goa_tropical-spice-plantation",
+   "name": "Tropical Spice Plantation",
+   "kind": "scenic",
+   "address": "H.No. A-14, Arla Bazar Keri, Ponda, Keri, Goa 403401",
+   "url": "https://www.tropicalspiceplantation.com/",
+   "checkedOn": "2026-12-04",
+   "lat": 15.45138,
+   "lng": 74.01325,
+   "osm": "way/200648628",
+   "basis": "confirmed by hand: the sight under its local or full name"
+  },
+  {
+   "id": "plc_guide_goa_artjuna-anjuna",
+   "name": "Artjuna (Anjuna)",
+   "kind": "cafe",
+   "address": "972, Market Rd, Monteiro Vaddo, Anjuna, Goa 403509",
+   "url": "https://www.artjuna.com/",
+   "checkedOn": "2026-12-04",
+   "lat": 15.58072,
+   "lng": 73.74759,
+   "osm": "node/4560482192",
+   "basis": "confirmed by hand: same street address"
+  },
+  {
+   "id": "plc_guide_goa_artjuna-panjim",
+   "name": "Artjuna (Panjim)",
+   "kind": "cafe",
+   "address": "3rd Floor, Satt Adhar House, 18th June Rd, Ozari, Panaji, Goa 403001",
+   "url": "https://www.artjuna.com/",
+   "checkedOn": "2026-12-04",
+   "lat": 15.49785,
+   "lng": 73.82583,
+   "osm": "node/13127685527",
+   "basis": "name and street"
+  },
+  {
+   "id": "plc_guide_goa_brittos",
+   "name": "Britto's",
+   "kind": "meal",
+   "address": "House No.7, 171, Calangute – Baga Rd, Saunta Vaddo, Baga, Goa – 403516",
+   "url": "https://brittosgoa.com/contact/",
+   "checkedOn": "2026-12-04",
+   "lat": 15.56135,
+   "lng": 73.74946,
+   "osm": "node/487081099",
+   "basis": "confirmed by hand: same name and street"
+  },
+  {
+   "id": "plc_guide_goa_the-fishermans-wharf-panjim",
+   "name": "The Fisherman's Wharf (Panjim)",
+   "kind": "meal",
+   "address": "House No 13, 139, 18th June Rd, beside Taj Vivanta, Campal, Panaji, Goa 403001",
+   "url": "https://www.thefishermanswharf.in/panjim-goa",
+   "checkedOn": "2026-12-04",
+   "lat": 15.49387,
+   "lng": 73.81962,
+   "osm": "node/4296088013",
+   "basis": "confirmed by hand: same name and street"
+  },
+  {
+   "id": "plc_guide_goa_marbela-beach-meso-and-beach-club",
+   "name": "Marbela Beach (Meso and beach club)",
+   "kind": "bar",
+   "address": "H.No. 782, Gawdewada, Morjim-Ashvem Road, Morjim, North Goa 403512",
+   "url": "https://www.marbelabeach.com/",
+   "checkedOn": "2026-12-04",
+   "lat": 15.63706,
+   "lng": 73.7206,
+   "osm": "way/265642303",
+   "basis": "confirmed by hand: the beach it is on"
+  }
+ ]
+}

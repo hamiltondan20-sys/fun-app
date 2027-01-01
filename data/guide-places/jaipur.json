@@ -1,0 +1,103 @@
+{
+ "city": "Jaipur, India",
+ "retrievedOn": "2027-01-01",
+ "attribution": "© OpenStreetMap contributors, ODbL 1.0",
+ "places": [
+  {
+   "id": "plc_guide_jaipur_city-palace",
+   "name": "City Palace",
+   "kind": "museum",
+   "address": "",
+   "url": "https://citypalace.org/visit",
+   "checkedOn": "2026-10-28",
+   "lat": 26.92621,
+   "lng": 75.82383,
+   "osm": "way/455720627",
+   "basis": "name of a one-of-a-kind sight"
+  },
+  {
+   "id": "plc_guide_jaipur_anokhi-museum-of-hand-printing",
+   "name": "Anokhi Museum of Hand Printing",
+   "kind": "museum",
+   "address": "Chanwar Palkiwalo ki Haveli, (Anokhi Haveli), Keri Gate, Amber, Jaipur-302028, INDIA",
+   "url": "https://www.anokhimuseum.com/opening-times",
+   "checkedOn": "2026-10-28",
+   "lat": 26.99252,
+   "lng": 75.85048,
+   "osm": "node/6296995185",
+   "basis": "confirmed by hand: the sight under its local or full name"
+  },
+  {
+   "id": "plc_guide_jaipur_amrapali-museum",
+   "name": "Amrapali Museum",
+   "kind": "museum",
+   "address": "Ground Floor, K-14/B, Ashok Marg, Panch Batti, C Scheme, Jaipur, Rajasthan",
+   "url": "https://www.amrapalimuseum.com/",
+   "checkedOn": "2026-10-28",
+   "lat": 26.91504,
+   "lng": 75.8019,
+   "osm": "node/10904671039",
+   "basis": "name and street address"
+  },
+  {
+   "id": "plc_guide_jaipur_niros",
+   "name": "Niros",
+   "kind": "meal",
+   "address": "Niros Restaurant, Mirza Ismail Road, Jaipur 302-001 Rajasthan (India)",
+   "url": "https://www.nirosindia.com/",
+   "checkedOn": "2026-10-28",
+   "lat": 26.91629,
+   "lng": 75.81148,
+   "osm": "node/4460472108",
+   "basis": "name and official website"
+  },
+  {
+   "id": "plc_guide_jaipur_chokhi-dhani-village-fair-and-restaurant",
+   "name": "Chokhi Dhani Village Fair & Restaurant",
+   "kind": "meal",
+   "address": "12 Miles Tonk Road via Vatika Jaipur, Rajasthan, India 303905",
+   "url": "https://www.chokhidhani.com/village-fair-restaurant-jaipur",
+   "checkedOn": "2026-10-28",
+   "lat": 26.76759,
+   "lng": 75.83611,
+   "osm": "node/8037689053",
+   "basis": "confirmed by hand: same street address"
+  },
+  {
+   "id": "plc_guide_jaipur_surya-mahal-the-oberoi-rajvilas",
+   "name": "Surya Mahal (The Oberoi Rajvilas)",
+   "kind": "meal",
+   "address": "Goner Road, Jaipur - 302031, India",
+   "url": "https://www.oberoihotels.com/hotels-in-jaipur-rajvilas-resort/restaurants/",
+   "checkedOn": "2026-10-28",
+   "lat": 26.87634,
+   "lng": 75.88381,
+   "osm": "node/746508847",
+   "basis": "confirmed by hand: the hotel it is in"
+  },
+  {
+   "id": "plc_guide_jaipur_rajwada-library-bar-the-oberoi-rajvilas",
+   "name": "Rajwada Library Bar (The Oberoi Rajvilas)",
+   "kind": "bar",
+   "address": "Goner Road, Jaipur - 302031, India",
+   "url": "https://www.oberoihotels.com/hotels-in-jaipur-rajvilas-resort/restaurants/",
+   "checkedOn": "2026-10-28",
+   "lat": 26.87634,
+   "lng": 75.88381,
+   "osm": "node/746508847",
+   "basis": "confirmed by hand: the hotel it is in"
+  },
+  {
+   "id": "plc_guide_jaipur_peshawri-itc-rajputana",
+   "name": "Peshawri (ITC Rajputana)",
+   "kind": "meal",
+   "address": "Palace Road, Jaipur 302006, Rajasthan, India",
+   "url": "https://www.itchotels.com/in/en/itcrajputana-jaipur",
+   "checkedOn": "2026-10-28",
+   "lat": 26.91967,
+   "lng": 75.7913,
+   "osm": "node/4706947494",
+   "basis": "confirmed by hand: same name, at the hotel"
+  }
+ ]
+}

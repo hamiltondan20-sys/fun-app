@@ -1,0 +1,103 @@
+{
+ "city": "Zanzibar, Tanzania",
+ "retrievedOn": "2027-01-01",
+ "attribution": "© OpenStreetMap contributors, ODbL 1.0",
+ "places": [
+  {
+   "id": "plc_guide_zanzibar_the-tea-house-emerson-spice",
+   "name": "The Tea House (Emerson Spice)",
+   "kind": "meal",
+   "address": "4044, Tharia Street, Kiponda, Stone Town, Zanzibar Tanzania",
+   "url": "https://emersonspice.com/dining/",
+   "checkedOn": "2026-12-04",
+   "lat": -6.1612,
+   "lng": 39.19208,
+   "osm": "node/3226753061",
+   "basis": "confirmed by hand: the hotel it is in"
+  },
+  {
+   "id": "plc_guide_zanzibar_secret-garden-emerson-spice",
+   "name": "Secret Garden (Emerson Spice)",
+   "kind": "meal",
+   "address": "4044, Tharia Street, Kiponda, Stone Town, Zanzibar Tanzania",
+   "url": "https://emersonspice.com/dining/",
+   "checkedOn": "2026-12-04",
+   "lat": -6.16101,
+   "lng": 39.19194,
+   "osm": "node/6073631840",
+   "basis": "confirmed by hand: same name, behind the hotel"
+  },
+  {
+   "id": "plc_guide_zanzibar_rooftop-lounge-bar-maru-maru-hotel",
+   "name": "Rooftop Lounge Bar (Maru Maru Hotel)",
+   "kind": "bar",
+   "address": "Gizenga Street, Stone Town, Zanzibar, Tanzania",
+   "url": "https://www.marumaruzanzibar.com/restaurant",
+   "checkedOn": "2026-12-04",
+   "lat": -6.16172,
+   "lng": 39.18963,
+   "osm": "way/355438874",
+   "basis": "confirmed by hand: the hotel it is in"
+  },
+  {
+   "id": "plc_guide_zanzibar_the-terrace-restaurant-maru-maru-hotel",
+   "name": "The Terrace Restaurant (Maru Maru Hotel)",
+   "kind": "meal",
+   "address": "Gizenga Street, Stone Town, Zanzibar, Tanzania",
+   "url": "https://www.marumaruzanzibar.com/restaurant",
+   "checkedOn": "2026-12-04",
+   "lat": -6.16172,
+   "lng": 39.18963,
+   "osm": "way/355438874",
+   "basis": "confirmed by hand: the hotel it is in"
+  },
+  {
+   "id": "plc_guide_zanzibar_coffee-shop-and-bakery-maru-maru-hotel",
+   "name": "Coffee Shop & Bakery (Maru Maru Hotel)",
+   "kind": "bakery",
+   "address": "Gizenga Street, Stone Town, Zanzibar, Tanzania",
+   "url": "https://www.marumaruzanzibar.com/restaurant",
+   "checkedOn": "2026-12-04",
+   "lat": -6.16172,
+   "lng": 39.18963,
+   "osm": "way/355438874",
+   "basis": "confirmed by hand: the hotel it is in"
+  },
+  {
+   "id": "plc_guide_zanzibar_dhow-palace-hotel",
+   "name": "Dhow Palace Hotel",
+   "kind": "landmark",
+   "address": "571 Bhagani Street, Zanzibar City, Tanzania",
+   "url": "https://www.dhowpalace-hotel.com/",
+   "checkedOn": "2026-12-04",
+   "lat": -6.16412,
+   "lng": 39.18758,
+   "osm": "node/1372275692",
+   "basis": "name and official website"
+  },
+  {
+   "id": "plc_guide_zanzibar_fishermans-seafood-and-grill-turaco-nung",
+   "name": "Fisherman's Seafood & Grill (Turaco Nungwi Resort)",
+   "kind": "meal",
+   "address": "Nungwi Village, Zanzibar, United Republic of Tanzania",
+   "url": "https://www.marriott.com/en-us/hotels/znznt-turaco-nungwi-resort-a-tribute-portfolio-hotel/dining",
+   "checkedOn": "2026-12-04",
+   "lat": -5.72429,
+   "lng": 39.29509,
+   "osm": "node/14098899801",
+   "basis": "confirmed by hand: same name, in Nungwi"
+  },
+  {
+   "id": "plc_guide_zanzibar_the-rock-restaurant",
+   "name": "The Rock Restaurant",
+   "kind": "meal",
+   "address": "Michamvi Pingwe",
+   "url": "https://www.therockrestaurantzanzibar.com/",
+   "checkedOn": "2026-12-04",
+   "lat": -6.15203,
+   "lng": 39.51941,
+   "osm": "node/2197344794",
+   "basis": "name and official website"
+  }
+ ]
+}

@@ -1,0 +1,91 @@
+{
+ "city": "Samarkand, Uzbekistan",
+ "retrievedOn": "2027-01-01",
+ "attribution": "© OpenStreetMap contributors, ODbL 1.0",
+ "places": [
+  {
+   "id": "plc_guide_samarkand_registan-ensemble",
+   "name": "Registan Ensemble",
+   "kind": "landmark",
+   "address": "город Самарканд, Площадь Регистан, медресе Тилля-Кари (Registan Square, Tilla-Kari Madrasa, Samarkand)",
+   "url": "https://registon.uz/",
+   "checkedOn": "2026-12-10",
+   "lat": 39.65478,
+   "lng": 66.97576,
+   "osm": "relation/17141741",
+   "basis": "confirmed by hand: same official website"
+  },
+  {
+   "id": "plc_guide_samarkand_eternal-city",
+   "name": "Eternal City",
+   "kind": "landmark",
+   "address": "Rowing canal, Konigil massif, Samarkand, 140319, Uzbekistan",
+   "url": "https://www.silkroad-samarkand.com/resort/eternal-city/",
+   "checkedOn": "2026-12-10",
+   "lat": 39.65384,
+   "lng": 67.06128,
+   "osm": "way/1409467501",
+   "basis": "confirmed by hand: the park it is in"
+  },
+  {
+   "id": "plc_guide_samarkand_olot-somsa-tea-house",
+   "name": "\"Olot Somsa\" Tea House",
+   "kind": "meal",
+   "address": "Rowing canal, Konigil massif, Samarkand, 140319, Uzbekistan (Eternal City)",
+   "url": "https://www.silkroad-samarkand.com/restaurants/olot-somsa-tea-house/",
+   "checkedOn": "2026-12-10",
+   "lat": 39.65384,
+   "lng": 67.06128,
+   "osm": "way/1409467501",
+   "basis": "confirmed by hand: the park it is in"
+  },
+  {
+   "id": "plc_guide_samarkand_the-el-sabor-meat-restaurant",
+   "name": "The El Sabor Meat Restaurant",
+   "kind": "meal",
+   "address": "Hilton Samarkand Regency, Rowing canal, Konigil massif, Samarkand, 140319, Uzbekistan",
+   "url": "https://www.silkroad-samarkand.com/restaurants/meat-restaurant-el-sabor/",
+   "checkedOn": "2026-12-10",
+   "lat": 39.6599,
+   "lng": 67.05945,
+   "osm": "way/1083693582",
+   "basis": "confirmed by hand: the hotel it is in"
+  },
+  {
+   "id": "plc_guide_samarkand_li-bai-lounge-bar",
+   "name": "Li Bai Lounge Bar",
+   "kind": "bar",
+   "address": "20th floor, Silk Road by Minyoun, Rowing canal, Konigil massif, Samarkand, 140319, Uzbekistan",
+   "url": "https://www.silkroad-samarkand.com/restaurants/li-bai/",
+   "checkedOn": "2026-12-10",
+   "lat": 39.65796,
+   "lng": 67.06777,
+   "osm": "way/1083693570",
+   "basis": "confirmed by hand: the hotel it is in"
+  },
+  {
+   "id": "plc_guide_samarkand_the-ipak-fusion-restaurant",
+   "name": "The Ipak Fusion Restaurant",
+   "kind": "meal",
+   "address": "1st floor, Silk Road by Minyoun, Rowing canal, Konigil massif, Samarkand, 140319, Uzbekistan",
+   "url": "https://www.silkroad-samarkand.com/restaurants/the-ipak-fusion-restaurant/",
+   "checkedOn": "2026-12-10",
+   "lat": 39.65796,
+   "lng": 67.06777,
+   "osm": "way/1083693570",
+   "basis": "confirmed by hand: the hotel it is in"
+  },
+  {
+   "id": "plc_guide_samarkand_platan",
+   "name": "Platan",
+   "kind": "meal",
+   "address": "2 Pushkin Street, Samarkand",
+   "url": "https://platan-hotel.uz/dining.html",
+   "checkedOn": "2026-12-10",
+   "lat": 39.65757,
+   "lng": 66.95574,
+   "osm": "node/3500853270",
+   "basis": "name and street address"
+  }
+ ]
+}

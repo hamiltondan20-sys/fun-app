@@ -1,0 +1,79 @@
+{
+ "city": "Xi'an, China",
+ "retrievedOn": "2027-01-01",
+ "attribution": "© OpenStreetMap contributors, ODbL 1.0",
+ "places": [
+  {
+   "id": "plc_guide_xi_an_shaanxi-history-museum",
+   "name": "Shaanxi History Museum",
+   "kind": "museum",
+   "address": "陕西省西安市雁塔区小寨东路91号 (91 Xiaozhai East Road, Yanta District)",
+   "url": "https://www.sxhm.com/guide.html",
+   "checkedOn": "2026-11-17",
+   "lat": 34.22591,
+   "lng": 108.95034,
+   "osm": "way/1419575277",
+   "basis": "name and official website"
+  },
+  {
+   "id": "plc_guide_xi_an_xian-beilin-museum",
+   "name": "Xi'an Beilin Museum",
+   "kind": "museum",
+   "address": "西安碑林博物馆（三学街15号） (15 Sanxuejie)",
+   "url": "https://beilin-museum.com/index.php?m=home&c=Lists&a=index&tid=68",
+   "checkedOn": "2026-11-17",
+   "lat": 34.25505,
+   "lng": 108.94813,
+   "osm": "way/256711574",
+   "basis": "name and official website"
+  },
+  {
+   "id": "plc_guide_xi_an_xian-banpo-museum",
+   "name": "Xi'an Banpo Museum",
+   "kind": "museum",
+   "address": "西安市东郊半坡路155号 (155 Banpo Road)",
+   "url": "https://www.banpomuseum.com.cn/index.php?m=content&c=index&a=lists&catid=8&kid=28",
+   "checkedOn": "2026-11-17",
+   "lat": 34.27402,
+   "lng": 109.04798,
+   "osm": "way/838033005",
+   "basis": "name and street"
+  },
+  {
+   "id": "plc_guide_xi_an_huaqing-palace",
+   "name": "Huaqing Palace",
+   "kind": "landmark",
+   "address": "陕西省西安市临潼区华清路3号 (3 Huaqing Road, Lintong District)",
+   "url": "https://www.hqc.cn/Play/",
+   "checkedOn": "2026-11-17",
+   "lat": 34.36495,
+   "lng": 109.20754,
+   "osm": "way/88216827",
+   "basis": "confirmed by hand: the sight under its local or full name"
+  },
+  {
+   "id": "plc_guide_xi_an_jing-xuan-the-ritz-carlton-xian",
+   "name": "Jing Xuan (The Ritz-Carlton, Xi'an)",
+   "kind": "meal",
+   "address": "No 50 Keji 2nd Road, Xi'an, Shaanxi, China, 710075",
+   "url": "https://www.ritzcarlton.com/en/hotels/china/xian/dining/jing-xuan",
+   "checkedOn": "2026-11-17",
+   "lat": 34.22524,
+   "lng": 108.89296,
+   "osm": "way/929222953",
+   "basis": "confirmed by hand: the hotel it is in"
+  },
+  {
+   "id": "plc_guide_xi_an_flair-the-ritz-carlton-xian",
+   "name": "Flair (The Ritz-Carlton, Xi'an)",
+   "kind": "bar",
+   "address": "No 50 Keji 2nd Road, Xi'an, Shaanxi, China, 710075",
+   "url": "https://www.ritzcarlton.com/en/hotels/china/xian/dining/flair",
+   "checkedOn": "2026-11-17",
+   "lat": 34.22524,
+   "lng": 108.89296,
+   "osm": "way/929222953",
+   "basis": "confirmed by hand: the hotel it is in"
+  }
+ ]
+}

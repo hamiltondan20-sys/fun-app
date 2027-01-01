@@ -1,0 +1,127 @@
+{
+ "city": "Fes, Morocco",
+ "retrievedOn": "2027-01-01",
+ "attribution": "© OpenStreetMap contributors, ODbL 1.0",
+ "places": [
+  {
+   "id": "plc_guide_fes_musee-al-batha-des-arts-de-lislam",
+   "name": "Musée Al Batha des Arts de l'Islam",
+   "kind": "museum",
+   "address": "5, Place Batha Oued Fejjaline, Fès",
+   "url": "https://fnm.ma/museums/44",
+   "checkedOn": "2026-11-17",
+   "lat": 34.06045,
+   "lng": -4.98274,
+   "osm": "node/1721711295",
+   "basis": "confirmed by hand: same official website"
+  },
+  {
+   "id": "plc_guide_fes_cafe-clock-fez",
+   "name": "Café Clock (Fez)",
+   "kind": "cafe",
+   "address": "7 Derb El Magana, Talaa Kbira, Fez",
+   "url": "https://www.cafeclock.com/contact-us",
+   "checkedOn": "2026-11-17",
+   "lat": 34.06234,
+   "lng": -4.98331,
+   "osm": "node/2237379907",
+   "basis": "name and street address"
+  },
+  {
+   "id": "plc_guide_fes_fez-cooking-school-palais-amani",
+   "name": "Fez Cooking School (Palais Amani)",
+   "kind": "meal",
+   "address": "12 Derb El Miter, Fes 30000, Morocco",
+   "url": "https://www.fezcookingschool.com/",
+   "checkedOn": "2026-11-17",
+   "lat": 34.06747,
+   "lng": -4.97206,
+   "osm": "way/1225769807",
+   "basis": "confirmed by hand: the hotel it is in"
+  },
+  {
+   "id": "plc_guide_fes_eden-palais-amani",
+   "name": "Eden (Palais Amani)",
+   "kind": "meal",
+   "address": "12 Derb El Miter, Oued Zhoune, 30000 Fès",
+   "url": "https://www.palaisamani.com/en/gastronomy/",
+   "checkedOn": "2026-11-17",
+   "lat": 34.06747,
+   "lng": -4.97206,
+   "osm": "way/1225769807",
+   "basis": "confirmed by hand: the hotel it is in"
+  },
+  {
+   "id": "plc_guide_fes_dar-roumana",
+   "name": "Dar Roumana",
+   "kind": "meal",
+   "address": "30 Derb el Amer, Zkak Roumane, Fes Medina",
+   "url": "https://www.darroumana.com/restaurant",
+   "checkedOn": "2026-11-17",
+   "lat": 34.0669,
+   "lng": -4.97819,
+   "osm": "node/2312523589",
+   "basis": "name and street"
+  },
+  {
+   "id": "plc_guide_fes_gayza-restaurant-riad-fes",
+   "name": "Gayza Restaurant (Riad Fès)",
+   "kind": "meal",
+   "address": "5 Derb Ben Slimane Zerbtana, 30 100, Fès",
+   "url": "https://riadfes.com/restaurant.html",
+   "checkedOn": "2026-11-17",
+   "lat": 34.06156,
+   "lng": -4.97947,
+   "osm": "node/5592124293",
+   "basis": "confirmed by hand: the hotel it is in"
+  },
+  {
+   "id": "plc_guide_fes_the-rooftop-riad-fes",
+   "name": "The Rooftop (Riad Fès)",
+   "kind": "bar",
+   "address": "5 Derb Ben Slimane Zerbtana, 30 100, Fès",
+   "url": "https://www.riadfes.com/",
+   "checkedOn": "2026-11-17",
+   "lat": 34.06156,
+   "lng": -4.97947,
+   "osm": "node/5592124293",
+   "basis": "confirmed by hand: the hotel it is in"
+  },
+  {
+   "id": "plc_guide_fes_the-golden-bar-palais-faraj",
+   "name": "The Golden Bar (Palais Faraj)",
+   "kind": "bar",
+   "address": "BAB ZIAT, Medina, 30000, Fes, Maroc",
+   "url": "https://www.palaisfaraj.com/",
+   "checkedOn": "2026-11-17",
+   "lat": 34.0575,
+   "lng": -4.97609,
+   "osm": "node/2952695752",
+   "basis": "confirmed by hand: the hotel it is in"
+  },
+  {
+   "id": "plc_guide_fes_restaurant-la-maison-bleue",
+   "name": "Restaurant La Maison Bleue",
+   "kind": "meal",
+   "address": "2 Place de L'Istiqlal, Batha",
+   "url": "https://www.maisonbleuefes.com/restaurants-bars-lounges/",
+   "checkedOn": "2026-11-17",
+   "lat": 34.06064,
+   "lng": -4.98184,
+   "osm": "node/2952717971",
+   "basis": "name and street"
+  },
+  {
+   "id": "plc_guide_fes_le-bistrot-barcelo-fes-medina",
+   "name": "Le Bistrot (Barceló Fès Medina)",
+   "kind": "meal",
+   "address": "53 Av Hassan II, 30000, Fes",
+   "url": "https://www.barcelo.com/en-gb/barcelo-fes-medina/cuisine/",
+   "checkedOn": "2026-11-17",
+   "lat": 34.04366,
+   "lng": -4.99719,
+   "osm": "node/4720125589",
+   "basis": "confirmed by hand: the hotel it is in"
+  }
+ ]
+}

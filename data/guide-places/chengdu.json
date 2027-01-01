@@ -1,0 +1,115 @@
+{
+ "city": "Chengdu, China",
+ "retrievedOn": "2027-01-01",
+ "attribution": "© OpenStreetMap contributors, ODbL 1.0",
+ "places": [
+  {
+   "id": "plc_guide_chengdu_chengdu-research-base-of-giant-panda-bre",
+   "name": "Chengdu Research Base of Giant Panda Breeding",
+   "kind": "park",
+   "address": "1375 Panda Avenue, Chenghua District, Chengdu City, Sichuan Province, China (panda.org.cn/en/)",
+   "url": "https://www.panda.org.cn/en/service/ticket/",
+   "checkedOn": "2026-11-17",
+   "lat": 30.74323,
+   "lng": 104.13293,
+   "osm": "way/941885688",
+   "basis": "name and official website"
+  },
+  {
+   "id": "plc_guide_chengdu_chengdu-museum",
+   "name": "Chengdu Museum",
+   "kind": "museum",
+   "address": "No. 1 Xiaohe Street, Qingyang District (west side of Tianfu Square, Chengdu)",
+   "url": "https://cdmuseum.com/en/zhinan/",
+   "checkedOn": "2026-11-17",
+   "lat": 30.65967,
+   "lng": 104.06113,
+   "osm": "way/929666443",
+   "basis": "name and official website"
+  },
+  {
+   "id": "plc_guide_chengdu_wuhou-shrine-museum",
+   "name": "Wuhou Shrine Museum",
+   "kind": "museum",
+   "address": "中国.成都市武侯祠大街231号 (231 Wuhouci Street)",
+   "url": "https://www.wuhouci.net.cn/",
+   "checkedOn": "2026-11-17",
+   "lat": 30.64784,
+   "lng": 104.04566,
+   "osm": "way/277942162",
+   "basis": "confirmed by hand: same official website"
+  },
+  {
+   "id": "plc_guide_chengdu_taikoo-li-chengdu",
+   "name": "Taikoo Li Chengdu",
+   "kind": "landmark",
+   "address": "Adjacent to the ancient Daci Temple and Chunxi Road commercial area",
+   "url": "https://www.taikooli-chengdu.com/en/AboutUs/ProjectSummary",
+   "checkedOn": "2026-11-17",
+   "lat": 30.65582,
+   "lng": 104.08097,
+   "osm": "way/430133363",
+   "basis": "confirmed by hand: the shopping district"
+  },
+  {
+   "id": "plc_guide_chengdu_jing-upper-house-chengdu",
+   "name": "Jing (Upper House Chengdu)",
+   "kind": "bar",
+   "address": "No. 81 Bitieshi Street, Jinjiang District, Chengdu, China 610021",
+   "url": "https://www.upperhouse.com/chengdu/restaurants-and-bars/jing",
+   "checkedOn": "2026-11-17",
+   "lat": 30.65402,
+   "lng": 104.08193,
+   "osm": "node/14232237332",
+   "basis": "confirmed by hand: the hotel it is in"
+  },
+  {
+   "id": "plc_guide_chengdu_mi-xun-teahouse-upper-house-chengdu",
+   "name": "Mi Xun Teahouse (Upper House Chengdu)",
+   "kind": "meal",
+   "address": "No. 81 Bitieshi Street, Jinjiang District, Chengdu, China 610021",
+   "url": "https://www.upperhouse.com/chengdu/restaurants-and-bars/mi-xun-teahouse",
+   "checkedOn": "2026-11-17",
+   "lat": 30.65402,
+   "lng": 104.08193,
+   "osm": "node/14232237332",
+   "basis": "confirmed by hand: the hotel it is in"
+  },
+  {
+   "id": "plc_guide_chengdu_the-temple-cafe-upper-house-chengdu",
+   "name": "The Temple Café (Upper House Chengdu)",
+   "kind": "cafe",
+   "address": "No. 81 Bitieshi Street, Jinjiang District, Chengdu, China 610021",
+   "url": "https://www.upperhouse.com/chengdu/restaurants-and-bars/the-temple-cafe",
+   "checkedOn": "2026-11-17",
+   "lat": 30.65402,
+   "lng": 104.08193,
+   "osm": "node/14232237332",
+   "basis": "confirmed by hand: the hotel it is in"
+  },
+  {
+   "id": "plc_guide_chengdu_yue-hin-niccolo-chengdu",
+   "name": "Yue Hin (Niccolo Chengdu)",
+   "kind": "meal",
+   "address": "Tower 3, Chengdu IFS, No.1 Section 3, Hongxing Road, Jinjiang District, Chengdu, Sichuan 610021, China",
+   "url": "https://niccolohotels.com/en/niccolo-chengdu/dining/yue-hin",
+   "checkedOn": "2026-11-17",
+   "lat": 30.6573,
+   "lng": 104.07975,
+   "osm": "way/653498823",
+   "basis": "confirmed by hand: Tower 3, where the hotel is"
+  },
+  {
+   "id": "plc_guide_chengdu_shi-heng-fan-dian-taikoo-li-chengdu",
+   "name": "Shi Heng Fan Dian (Taikoo Li Chengdu)",
+   "kind": "meal",
+   "address": "M052c+M052d, Level M, Taikoo Li Chengdu",
+   "url": "https://www.taikooli-chengdu.com/en/cdtkl/dining/shiheng/",
+   "checkedOn": "2026-11-17",
+   "lat": 30.65582,
+   "lng": 104.08097,
+   "osm": "way/430133363",
+   "basis": "confirmed by hand: the shopping district"
+  }
+ ]
+}

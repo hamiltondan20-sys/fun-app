@@ -1,0 +1,103 @@
+{
+ "city": "Aswan, Egypt",
+ "retrievedOn": "2027-01-01",
+ "attribution": "© OpenStreetMap contributors, ODbL 1.0",
+ "places": [
+  {
+   "id": "plc_guide_aswan_philae-temple",
+   "name": "Philae Temple",
+   "kind": "landmark",
+   "address": "Temples of Philae on the island of Agilkia, Aswan",
+   "url": "https://egymonuments.com/details/PhilaeTemple",
+   "checkedOn": "2026-11-22",
+   "lat": 24.02525,
+   "lng": 32.88419,
+   "osm": "way/93872388",
+   "basis": "name of a one-of-a-kind sight"
+  },
+  {
+   "id": "plc_guide_aswan_elephantine-island",
+   "name": "Elephantine Island",
+   "kind": "landmark",
+   "address": "Elephantine Island, Aswan: Island of Elephantine",
+   "url": "https://egymonuments.com/details/ElephantineIsland",
+   "checkedOn": "2026-11-22",
+   "lat": 24.09106,
+   "lng": 32.89011,
+   "osm": "way/5772018",
+   "basis": "confirmed by hand: the sight under its local or full name"
+  },
+  {
+   "id": "plc_guide_aswan_kalabsha-temple",
+   "name": "Kalabsha Temple",
+   "kind": "landmark",
+   "address": "New Kalabsha Island, Aswan: moved from its original site on Kalabsha Island to New Kalabsha Island",
+   "url": "https://egymonuments.com/details/TempleofKalabsha",
+   "checkedOn": "2026-11-22",
+   "lat": 23.96085,
+   "lng": 32.86746,
+   "osm": "way/251212300",
+   "basis": "confirmed by hand: the sight under its local or full name"
+  },
+  {
+   "id": "plc_guide_aswan_qubbat-al-hawa-cemetery",
+   "name": "Qubbat Al-Hawa Cemetery",
+   "kind": "landmark",
+   "address": "on the west bank of the Nile across the river from the northern tip of Elephantine Island, Aswan",
+   "url": "https://egymonuments.gov.eg/archaeological-sites/qubbat-al-hawa-cemetery-1/",
+   "checkedOn": "2026-11-22",
+   "lat": 24.10237,
+   "lng": 32.8905,
+   "osm": "way/325867305",
+   "basis": "confirmed by hand: the same tombs, also called the Tombs of the Nobles"
+  },
+  {
+   "id": "plc_guide_aswan_kato-dool-restaurant",
+   "name": "Kato Dool Restaurant",
+   "kind": "meal",
+   "address": "Gharb siheil, Aswan Governorate, Egypt",
+   "url": "https://www.katodool.com/katodool-restaurant/",
+   "checkedOn": "2026-11-22",
+   "lat": 24.07185,
+   "lng": 32.86427,
+   "osm": "node/12847438801",
+   "basis": "confirmed by hand: the hotel it is in"
+  },
+  {
+   "id": "plc_guide_aswan_lotus-restaurant-basma-hotel",
+   "name": "Lotus Restaurant (Basma Hotel)",
+   "kind": "meal",
+   "address": "Basma Hotel, Corniche El Nile St, Aswan",
+   "url": "https://basmahotel.com/restaurant/",
+   "checkedOn": "2026-11-22",
+   "lat": 24.07792,
+   "lng": 32.88754,
+   "osm": "way/1086451856",
+   "basis": "confirmed by hand: the hotel it is in"
+  },
+  {
+   "id": "plc_guide_aswan_sky-light-restaurant-basma-hotel",
+   "name": "Sky Light Restaurant (Basma Hotel)",
+   "kind": "meal",
+   "address": "Basma Hotel, Corniche El Nile St, Aswan",
+   "url": "https://basmahotel.com/restaurant/",
+   "checkedOn": "2026-11-22",
+   "lat": 24.07792,
+   "lng": 32.88754,
+   "osm": "way/1086451856",
+   "basis": "confirmed by hand: the hotel it is in"
+  },
+  {
+   "id": "plc_guide_aswan_vienna-bar-basma-hotel",
+   "name": "Vienna Bar (Basma Hotel)",
+   "kind": "bar",
+   "address": "Basma Hotel, Corniche El Nile St, Aswan",
+   "url": "https://basmahotel.com/restaurant/",
+   "checkedOn": "2026-11-22",
+   "lat": 24.07792,
+   "lng": 32.88754,
+   "osm": "way/1086451856",
+   "basis": "confirmed by hand: the hotel it is in"
+  }
+ ]
+}

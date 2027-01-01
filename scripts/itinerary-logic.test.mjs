@@ -591,8 +591,8 @@ for (const dayCount of [3, 5, 7]) {
 }
 
 test("cities with only three written days keep them in order and close with the generic last day", () => {
-  const { days } = buildCityTrip("Jeju", 7, []);
-  assert.equal(days[2].title, "Jungmun + tea-and-cliffs day");
+  const { days } = buildCityTrip("Hue", 7, []);
+  assert.equal(days[2].title, "Thuy Bieu and a softer final day");
   assert.equal(days[3].title, "Generic signature day");
   assert.equal(days[6].title, "Generic lighter close");
 });
@@ -912,7 +912,9 @@ test("days swap around written weekly closing days, and a stop that can't move i
     "Los Angeles", "Chicago", "Dubai", "Osaka", "Melbourne", "Miami", "Las Vegas", "Toronto", "Vancouver", "Montreal", "Mexico City", "Rio de Janeiro", "Buenos Aires",
     "Porto", "Marrakech", "Cape Town", "Cairo", "Beijing", "Shanghai", "Delhi",
     "Bali", "Ho Chi Minh City", "Lima", "Mumbai", "Jerusalem", "Tel Aviv", "Abu Dhabi", "Doha", "Honolulu", "Orlando", "Denver", "Quebec City", "Phuket", "Busan",
-    "Bogota", "Cancun", "Sao Paulo", "Helsinki", "Auckland", "Queenstown"].forEach((city) => {
+    "Bogota", "Cancun", "Sao Paulo", "Helsinki", "Auckland", "Queenstown",
+    "Nairobi", "Jaipur", "Havana", "Medellin", "Manila", "Jeju", "Xi'an", "Casablanca", "Muscat", "Amman", "Luxor", "Sharm El Sheikh", "Fes",
+    "Samarkand", "Aswan", "Zanzibar", "Goa", "Chengdu", "Hangzhou", "Macau"].forEach((city) => {
     for (let offset = 0; offset < 7; offset += 1) {
       const start = isoPlus("2027-02-01", offset);
       const trip = buildCityTrip(city, 5, [], start);

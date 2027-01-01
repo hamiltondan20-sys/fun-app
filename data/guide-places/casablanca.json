@@ -1,0 +1,151 @@
+{
+ "city": "Casablanca, Morocco",
+ "retrievedOn": "2027-01-01",
+ "attribution": "© OpenStreetMap contributors, ODbL 1.0",
+ "places": [
+  {
+   "id": "plc_guide_casablanca_hassan-ii-mosque",
+   "name": "Hassan II Mosque",
+   "kind": "landmark",
+   "address": "Boulevard Moulay Youssef, Casablanca 20000, Maroc",
+   "url": "https://fmh2.ma/en",
+   "checkedOn": "2026-11-23",
+   "lat": 33.60822,
+   "lng": -7.63247,
+   "osm": "relation/12679400",
+   "basis": "name of a one-of-a-kind sight"
+  },
+  {
+   "id": "plc_guide_casablanca_hassan-ii-mosque-museum",
+   "name": "Hassan II Mosque Museum",
+   "kind": "museum",
+   "address": "Boulevard Moulay Youssef, Casablanca 20000, Maroc",
+   "url": "https://fmh2.ma/en",
+   "checkedOn": "2026-11-23",
+   "lat": 33.6055,
+   "lng": -7.63048,
+   "osm": "node/5476241921",
+   "basis": "name of a one-of-a-kind sight"
+  },
+  {
+   "id": "plc_guide_casablanca_villa-carl-ficke-musee-de-la-memoire-de-",
+   "name": "Villa Carl Ficke – Musée de la mémoire de Casablanca",
+   "kind": "museum",
+   "address": "119, Boulevard de la Résistance — Casablanca",
+   "url": "https://fnm.ma/museums/46",
+   "checkedOn": "2026-11-23",
+   "lat": 33.58281,
+   "lng": -7.60914,
+   "osm": "node/14384492101",
+   "basis": "street address"
+  },
+  {
+   "id": "plc_guide_casablanca_morocco-mall",
+   "name": "Morocco Mall",
+   "kind": "market",
+   "address": "Angle Boulevard de la Corniche Boulevard de L'Océan Ain Diab, Casablanca, Maroc",
+   "url": "https://www.moroccomall.ma/",
+   "checkedOn": "2026-11-23",
+   "lat": 33.5757,
+   "lng": -7.70703,
+   "osm": "way/174580197",
+   "basis": "name of a one-of-a-kind sight"
+  },
+  {
+   "id": "plc_guide_casablanca_ricks-cafe",
+   "name": "Rick's Café",
+   "kind": "meal",
+   "address": "248, Boulevard Sour Jdid, Casablanca 20110, Morocco",
+   "url": "https://www.rickscafe.ma/",
+   "checkedOn": "2026-11-23",
+   "lat": 33.605,
+   "lng": -7.62041,
+   "osm": "node/2119486596",
+   "basis": "name and official website"
+  },
+  {
+   "id": "plc_guide_casablanca_le-cabestan",
+   "name": "Le Cabestan",
+   "kind": "meal",
+   "address": "90, Boulevard de la Corniche, Phare El Hank, Casablanca – Maroc",
+   "url": "https://www.le-cabestan.com/",
+   "checkedOn": "2026-11-23",
+   "lat": 33.60803,
+   "lng": -7.65533,
+   "osm": "node/2429583956",
+   "basis": "confirmed by hand: same name, by the El Hank lighthouse"
+  },
+  {
+   "id": "plc_guide_casablanca_bondi-coffee-kitchen",
+   "name": "Bondi Coffee Kitchen",
+   "kind": "cafe",
+   "address": "31 Rue Sebou",
+   "url": "https://bondicoffeekitchen.com/",
+   "checkedOn": "2026-11-23",
+   "lat": 33.58914,
+   "lng": -7.63178,
+   "osm": "node/5587129130",
+   "basis": "confirmed by hand: same street address"
+  },
+  {
+   "id": "plc_guide_casablanca_le-pain-quotidien-yasmine-plaza",
+   "name": "Le Pain Quotidien (Yasmine Plaza)",
+   "kind": "bakery",
+   "address": "Anfa Clubs, Tours végétales, Tour Jasmin - 1, 20000 Casablanca",
+   "url": "https://www.lepainquotidien.com/ma/en/stores",
+   "checkedOn": "2026-11-23",
+   "lat": 33.55961,
+   "lng": -7.65361,
+   "osm": "node/13220449410",
+   "basis": "confirmed by hand: same name, in the Anfa district"
+  },
+  {
+   "id": "plc_guide_casablanca_la-brasserie-royal-mansour-casablanca",
+   "name": "La Brasserie (Royal Mansour Casablanca)",
+   "kind": "meal",
+   "address": "27 Avenue des Forces Armées Royales, 20 250, Casablanca, Morocco",
+   "url": "https://www.royalmansour.com/en/casablanca/dining/la-brasserie/",
+   "checkedOn": "2026-11-23",
+   "lat": 33.59693,
+   "lng": -7.61448,
+   "osm": "node/2429582908",
+   "basis": "confirmed by hand: the hotel it is in"
+  },
+  {
+   "id": "plc_guide_casablanca_la-grande-table-marocaine-royal-mansour-",
+   "name": "La Grande Table Marocaine (Royal Mansour Casablanca)",
+   "kind": "meal",
+   "address": "27 Avenue des Forces Armées Royales, 20 250, Casablanca, Morocco",
+   "url": "https://www.royalmansour.com/en/casablanca/dining/la-grande-table-marocaine/",
+   "checkedOn": "2026-11-23",
+   "lat": 33.59693,
+   "lng": -7.61448,
+   "osm": "node/2429582908",
+   "basis": "confirmed by hand: the hotel it is in"
+  },
+  {
+   "id": "plc_guide_casablanca_le-casart-sofitel-casablanca-tour-blanch",
+   "name": "Le CasArt (Sofitel Casablanca Tour Blanche)",
+   "kind": "bar",
+   "address": "Rue Sidi Belyout, 20000, CASABLANCA, Morocco",
+   "url": "https://sofitel.accor.com/en/hotels/6811/B001.bar.html",
+   "checkedOn": "2026-11-23",
+   "lat": 33.59801,
+   "lng": -7.61395,
+   "osm": "node/3114995988",
+   "basis": "confirmed by hand: the hotel it is in"
+  },
+  {
+   "id": "plc_guide_casablanca_le-jasmine-le-doge",
+   "name": "Le Jasmine (Le Doge)",
+   "kind": "meal",
+   "address": "9, rue du Docteur Veyre 20070 Casablanca — Maroc",
+   "url": "https://www.hotelledoge.com/",
+   "checkedOn": "2026-11-23",
+   "lat": 33.59275,
+   "lng": -7.62346,
+   "osm": "node/3207308761",
+   "basis": "confirmed by hand: the hotel it is in"
+  }
+ ]
+}

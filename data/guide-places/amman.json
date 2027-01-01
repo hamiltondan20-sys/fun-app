@@ -1,0 +1,139 @@
+{
+ "city": "Amman, Jordan",
+ "retrievedOn": "2027-01-01",
+ "attribution": "© OpenStreetMap contributors, ODbL 1.0",
+ "places": [
+  {
+   "id": "plc_guide_amman_darat-al-funun",
+   "name": "Darat al Funun",
+   "kind": "museum",
+   "address": "13 Nadeem al Mallah St., Jabal al Weibdeh, Amman",
+   "url": "https://daratalfunun.org/?page_id=39",
+   "checkedOn": "2026-11-17",
+   "lat": 31.9542,
+   "lng": 35.93046,
+   "osm": "node/3907302486",
+   "basis": "name and street address"
+  },
+  {
+   "id": "plc_guide_amman_childrens-museum-jordan",
+   "name": "Children's Museum Jordan",
+   "kind": "museum",
+   "address": "King Abdullah II St C208, Amman, Jordan",
+   "url": "https://www.cmj.jo/visit/",
+   "checkedOn": "2026-11-17",
+   "lat": 31.98438,
+   "lng": 35.82602,
+   "osm": "way/264397040",
+   "basis": "name and official website"
+  },
+  {
+   "id": "plc_guide_amman_royal-film-commission-jabal-amman",
+   "name": "Royal Film Commission (Jabal Amman)",
+   "kind": "landmark",
+   "address": "1st Circle, Jabal Amman, 7 Omar Bin Al Khattab Street (off Rainbow Street)",
+   "url": "https://www.film.jo/",
+   "checkedOn": "2026-11-17",
+   "lat": 31.9488,
+   "lng": 35.93183,
+   "osm": "node/2355352101",
+   "basis": "name and street address"
+  },
+  {
+   "id": "plc_guide_amman_habibah-sweets-downtown-king-hussein-st",
+   "name": "Habibah Sweets (Downtown, King Hussein St.)",
+   "kind": "bakery",
+   "address": "Branch listed as Downtown - King Hussein St",
+   "url": "https://www.habibahsweets.com/",
+   "checkedOn": "2026-11-17",
+   "lat": 31.95263,
+   "lng": 35.93238,
+   "osm": "node/5681902821",
+   "basis": "confirmed by hand: same name and street"
+  },
+  {
+   "id": "plc_guide_amman_shams-el-balad",
+   "name": "Shams El Balad",
+   "kind": "meal",
+   "address": "69 Mu'ath Bin Jabal Street, Amman, Jordan 11181",
+   "url": "https://shamselbalad.com/",
+   "checkedOn": "2026-11-17",
+   "lat": 31.9506,
+   "lng": 35.92734,
+   "osm": "node/3328076970",
+   "basis": "name and official website"
+  },
+  {
+   "id": "plc_guide_amman_fakhreldin-restaurant-jabal-amman",
+   "name": "Fakhreldin Restaurant (Jabal Amman)",
+   "kind": "meal",
+   "address": "Taha Hussein St., Amman – Jabal Amman – 1st Circle",
+   "url": "https://www.fakhreldin.com/",
+   "checkedOn": "2026-11-17",
+   "lat": 31.95223,
+   "lng": 35.92031,
+   "osm": "way/200945991",
+   "basis": "name and street"
+  },
+  {
+   "id": "plc_guide_amman_dimitris-coffee-lweibdeh",
+   "name": "Dimitri's Coffee (Lweibdeh)",
+   "kind": "cafe",
+   "address": "Lweibdeh: Al-Baouneyah St. 17-15",
+   "url": "https://www.dimitriscoffee.com/",
+   "checkedOn": "2026-11-17",
+   "lat": 31.95647,
+   "lng": 35.9263,
+   "osm": "node/7104098853",
+   "basis": "confirmed by hand: same name and street"
+  },
+  {
+   "id": "plc_guide_amman_dimitris-coffee-sweifieh",
+   "name": "Dimitri's Coffee (Sweifieh)",
+   "kind": "cafe",
+   "address": "Sweifieh Village, Saleh Ali Zaki St. 55",
+   "url": "https://www.dimitriscoffee.com/",
+   "checkedOn": "2026-11-17",
+   "lat": 31.94746,
+   "lng": 35.86481,
+   "osm": "node/8903430631",
+   "basis": "name and street"
+  },
+  {
+   "id": "plc_guide_amman_zenith-the-saint-regis-amman",
+   "name": "Zenith (The St. Regis Amman)",
+   "kind": "meal",
+   "address": "5th Circle, Shafiq Al Hayek Street, Amman, Jordan, 11185",
+   "url": "https://www.marriott.com/en-us/hotels/ammxr-the-st-regis-amman/dining/",
+   "checkedOn": "2026-11-17",
+   "lat": 31.95774,
+   "lng": 35.87781,
+   "osm": "way/277242948",
+   "basis": "confirmed by hand: the hotel it is in"
+  },
+  {
+   "id": "plc_guide_amman_iris-tea-lounge-the-ritz-carlton-amman",
+   "name": "Iris Tea Lounge (The Ritz-Carlton, Amman)",
+   "kind": "cafe",
+   "address": "5th Circle, Al Kindi Street, Amman, Jordan, 11185",
+   "url": "https://www.ritzcarlton.com/en/hotels/ammrz-the-ritz-carlton-amman/dining/",
+   "checkedOn": "2026-11-17",
+   "lat": 31.96097,
+   "lng": 35.88193,
+   "osm": "node/10760618705",
+   "basis": "confirmed by hand: the hotel it is in"
+  },
+  {
+   "id": "plc_guide_amman_robertos-the-ritz-carlton-amman",
+   "name": "Roberto's (The Ritz-Carlton, Amman)",
+   "kind": "meal",
+   "address": "5th Circle, Al Kindi Street, Amman, Jordan, 11185",
+   "url": "https://www.ritzcarlton.com/en/hotels/ammrz-the-ritz-carlton-amman/dining/",
+   "checkedOn": "2026-11-17",
+   "lat": 31.96097,
+   "lng": 35.88193,
+   "osm": "node/10760618705",
+   "basis": "confirmed by hand: the hotel it is in"
+  }
+ ]
+}

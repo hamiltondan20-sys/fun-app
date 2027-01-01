@@ -1,0 +1,67 @@
+{
+ "city": "Muscat, Oman",
+ "retrievedOn": "2027-01-01",
+ "attribution": "© OpenStreetMap contributors, ODbL 1.0",
+ "places": [
+  {
+   "id": "plc_guide_muscat_national-museum-oman",
+   "name": "National Museum (Oman)",
+   "kind": "museum",
+   "address": "Wilayat of Muscat, Hillat an-Ni`am, as-Sa`idyyah School Street, opposite Qasr al-Alam Palace",
+   "url": "https://www.nm.gov.om/en/faq",
+   "checkedOn": "2026-12-05",
+   "lat": 23.61162,
+   "lng": 58.59358,
+   "osm": "way/269436905",
+   "basis": "name of a one-of-a-kind sight"
+  },
+  {
+   "id": "plc_guide_muscat_bait-al-zubair-museum",
+   "name": "Bait Al Zubair Museum",
+   "kind": "museum",
+   "address": "Al Saidiya St., Muscat, Sultanate of Oman",
+   "url": "https://www.baitalzubair.com/Booking/museum-r",
+   "checkedOn": "2026-12-05",
+   "lat": 23.61439,
+   "lng": 58.58961,
+   "osm": "node/4394766803",
+   "basis": "confirmed by hand: the sight under its local or full name"
+  },
+  {
+   "id": "plc_guide_muscat_zafran-cafe-bait-al-zubair",
+   "name": "Zafran Café (Bait Al Zubair)",
+   "kind": "cafe",
+   "address": "Within Bait Al Zubair, Al Saidiya St. Muscat, Sultanate Oman",
+   "url": "https://www.baitalzubair.com/Museum/Museum%20Section/zafran-caf%C3%A9",
+   "checkedOn": "2026-12-05",
+   "lat": 23.61439,
+   "lng": 58.58961,
+   "osm": "node/4394766803",
+   "basis": "confirmed by hand: the museum it is in"
+  },
+  {
+   "id": "plc_guide_muscat_bait-al-luban",
+   "name": "Bait Al Luban",
+   "kind": "meal",
+   "address": "Al Mina street, Muttrah Corniche, Muscat, Oman",
+   "url": "https://baitalluban.com",
+   "checkedOn": "2026-12-05",
+   "lat": 23.62459,
+   "lng": 58.56116,
+   "osm": "node/4712012067",
+   "basis": "name and official website"
+  },
+  {
+   "id": "plc_guide_muscat_dates-and-co-cafe-movenpick-ghala-muscat",
+   "name": "Dates & Co. Café (Mövenpick Ghala Muscat)",
+   "kind": "bakery",
+   "address": "Al Maaridh Street, Ghala Heights Complex, Adjacent to Sultan Qaboos St, 111, Muscat, Oman",
+   "url": "https://movenpick.accor.com/language-master/middle-east/oman/muscat/hotel-and-apartments-ghala-muscat/restaurants/date-and-co.html",
+   "checkedOn": "2026-12-05",
+   "lat": 23.58843,
+   "lng": 58.35941,
+   "osm": "node/12954086001",
+   "basis": "confirmed by hand: the hotel it is in"
+  }
+ ]
+}

@@ -1,0 +1,139 @@
+{
+ "city": "Sharm El Sheikh, Egypt",
+ "retrievedOn": "2027-01-01",
+ "attribution": "© OpenStreetMap contributors, ODbL 1.0",
+ "places": [
+  {
+   "id": "plc_guide_sharm_el_sheikh_ras-mohammed-national-park",
+   "name": "Ras Mohammed National Park",
+   "kind": "park",
+   "address": "South Sinai Governorate, where the Gulf of Suez meets the Gulf of Aqaba",
+   "url": "https://www.eeaa.gov.eg/Topics/85/36/65/Details",
+   "checkedOn": "2026-12-10",
+   "lat": 27.74959,
+   "lng": 34.23588,
+   "osm": "node/2083882864",
+   "basis": "confirmed by hand: the sight under its local or full name"
+  },
+  {
+   "id": "plc_guide_sharm_el_sheikh_hard-rock-cafe-sharm-el-sheikh",
+   "name": "Hard Rock Cafe Sharm el Sheikh",
+   "kind": "meal",
+   "address": "",
+   "url": "https://cafe.hardrock.com/sharm-el-sheikh/",
+   "checkedOn": "2026-12-10",
+   "lat": 27.90935,
+   "lng": 34.32399,
+   "osm": "node/279819697",
+   "basis": "confirmed by hand: same name, in Naama Bay"
+  },
+  {
+   "id": "plc_guide_sharm_el_sheikh_emperor-divers-marina-sharm-hotel",
+   "name": "Emperor Divers (Marina Sharm Hotel)",
+   "kind": "scenic",
+   "address": "Marina Sharm Hotel, on the southern corner of Na'ama Bay",
+   "url": "https://emperordivers.com/new-home-in-sharm",
+   "checkedOn": "2026-12-10",
+   "lat": 27.90701,
+   "lng": 34.32664,
+   "osm": "way/99362734",
+   "basis": "confirmed by hand: the hotel it is in, under its old name"
+  },
+  {
+   "id": "plc_guide_sharm_el_sheikh_red-sea-diving-college",
+   "name": "Red Sea Diving College",
+   "kind": "scenic",
+   "address": "Sultana Building, Naama Bay, PO Box 67, Sharm El Sheikh, South Sinai, Egypt",
+   "url": "https://www.redseacollege.com/",
+   "checkedOn": "2026-12-10",
+   "lat": 27.90941,
+   "lng": 34.32631,
+   "osm": "node/279809613",
+   "basis": "name of a one-of-a-kind sight"
+  },
+  {
+   "id": "plc_guide_sharm_el_sheikh_pomodoro-camel-dive-club",
+   "name": "Pomodoro (Camel Dive Club)",
+   "kind": "meal",
+   "address": "Camel Dive Club, Centre of Na'ama Bay, Sharm El Sheikh",
+   "url": "https://www.cameldive.com/food-and-drinks/",
+   "checkedOn": "2026-12-10",
+   "lat": 27.9095,
+   "lng": 34.32481,
+   "osm": "way/185274621",
+   "basis": "confirmed by hand: same official website"
+  },
+  {
+   "id": "plc_guide_sharm_el_sheikh_camel-rooftop",
+   "name": "Camel Rooftop",
+   "kind": "bar",
+   "address": "Camel Dive Club, Centre of Na'ama Bay, Sharm El Sheikh",
+   "url": "https://www.cameldive.com/food-and-drinks/",
+   "checkedOn": "2026-12-10",
+   "lat": 27.9095,
+   "lng": 34.32481,
+   "osm": "way/185274621",
+   "basis": "confirmed by hand: same official website"
+  },
+  {
+   "id": "plc_guide_sharm_el_sheikh_vanilla-cafe-camel-dive-club",
+   "name": "Vanilla Café (Camel Dive Club)",
+   "kind": "cafe",
+   "address": "Camel Dive Club, Centre of Na'ama Bay, Sharm El Sheikh",
+   "url": "https://www.cameldive.com/food-and-drinks/",
+   "checkedOn": "2026-12-10",
+   "lat": 27.9095,
+   "lng": 34.32481,
+   "osm": "way/185274621",
+   "basis": "confirmed by hand: same official website"
+  },
+  {
+   "id": "plc_guide_sharm_el_sheikh_rangoli-movenpick-resort-sharm-el-sheikh",
+   "name": "Rangoli (Mövenpick Resort Sharm El Sheikh)",
+   "kind": "meal",
+   "address": "Naama Bay, 46619 South Sinai, Sharm El Sheikh, Egypt",
+   "url": "https://movenpick.accor.com/en/hotels/sharm-el-sheikh/B4L5/restaurants/R002.html",
+   "checkedOn": "2026-12-10",
+   "lat": 27.91356,
+   "lng": 34.34015,
+   "osm": "relation/12204073",
+   "basis": "confirmed by hand: the hotel it is in"
+  },
+  {
+   "id": "plc_guide_sharm_el_sheikh_el-kababgy-movenpick-resort-sharm-el-she",
+   "name": "El Kababgy (Mövenpick Resort Sharm El Sheikh)",
+   "kind": "meal",
+   "address": "46619, SHARM EL SHEIKH, Egypt (Naama Bay)",
+   "url": "https://movenpick.accor.com/en/africa/egypt/sharm-el-sheikh/resort-sharm-el-sheikh/restaurants/el-kababgy.html",
+   "checkedOn": "2026-12-10",
+   "lat": 27.91356,
+   "lng": 34.34015,
+   "osm": "relation/12204073",
+   "basis": "confirmed by hand: the hotel it is in"
+  },
+  {
+   "id": "plc_guide_sharm_el_sheikh_pickalbatros-aqua-park-resort",
+   "name": "Pickalbatros Aqua Park Resort",
+   "kind": "landmark",
+   "address": "Om El Seed Cliff, 8762505, Sharm El Sheikh South Sinai, Egypt",
+   "url": "https://www.pickalbatros.com/aqua-park-resort-sharm-el-sheikh",
+   "checkedOn": "2026-12-10",
+   "lat": 27.85734,
+   "lng": 34.30931,
+   "osm": "way/1236841793",
+   "basis": "confirmed by hand: the same water park"
+  },
+  {
+   "id": "plc_guide_sharm_el_sheikh_soho-square",
+   "name": "SOHO Square",
+   "kind": "landmark",
+   "address": "",
+   "url": "https://www.soho-sharm.com/",
+   "checkedOn": "2026-12-10",
+   "lat": 27.96273,
+   "lng": 34.39391,
+   "osm": "node/9252983017",
+   "basis": "name of a one-of-a-kind sight"
+  }
+ ]
+}

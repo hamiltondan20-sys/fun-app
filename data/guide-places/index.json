@@ -3,9 +3,17 @@
   "slug": "abu-dhabi",
   "places": 13
  },
+ "Amman, Jordan": {
+  "slug": "amman",
+  "places": 11
+ },
  "Amsterdam, Netherlands": {
   "slug": "amsterdam",
   "places": 23
+ },
+ "Aswan, Egypt": {
+  "slug": "aswan",
+  "places": 8
  },
  "Athens, Greece": {
   "slug": "athens",
@@ -83,6 +91,14 @@
   "slug": "cape-town",
   "places": 23
  },
+ "Casablanca, Morocco": {
+  "slug": "casablanca",
+  "places": 12
+ },
+ "Chengdu, China": {
+  "slug": "chengdu",
+  "places": 9
+ },
  "Chiang Mai, Thailand": {
   "slug": "chiang-mai",
   "places": 11
@@ -127,6 +143,10 @@
   "slug": "edinburgh",
   "places": 23
  },
+ "Fes, Morocco": {
+  "slug": "fes",
+  "places": 10
+ },
  "Florence, Italy": {
   "slug": "florence",
   "places": 24
@@ -139,6 +159,10 @@
   "slug": "glasgow",
   "places": 24
  },
+ "Goa, India": {
+  "slug": "goa",
+  "places": 9
+ },
  "Granada, Spain": {
   "slug": "granada",
   "places": 26
@@ -146,6 +170,14 @@
  "Hamburg, Germany": {
   "slug": "hamburg",
   "places": 29
+ },
+ "Hangzhou, China": {
+  "slug": "hangzhou",
+  "places": 13
+ },
+ "Havana, Cuba": {
+  "slug": "havana",
+  "places": 18
  },
  "Helsinki, Finland": {
   "slug": "helsinki",
@@ -166,6 +198,14 @@
  "Istanbul, Turkey": {
   "slug": "istanbul",
   "places": 18
+ },
+ "Jaipur, India": {
+  "slug": "jaipur",
+  "places": 8
+ },
+ "Jeju, South Korea": {
+  "slug": "jeju",
+  "places": 12
  },
  "Jerusalem, Israel": {
   "slug": "jerusalem",
@@ -199,9 +239,17 @@
   "slug": "los-angeles",
   "places": 24
  },
+ "Luxor, Egypt": {
+  "slug": "luxor",
+  "places": 9
+ },
  "Lyon, France": {
   "slug": "lyon",
   "places": 25
+ },
+ "Macau, China": {
+  "slug": "macau",
+  "places": 15
  },
  "Madrid, Spain": {
   "slug": "madrid",
@@ -211,6 +259,10 @@
   "slug": "malaga",
   "places": 21
  },
+ "Manila, Philippines": {
+  "slug": "manila",
+  "places": 19
+ },
  "Marrakech, Morocco": {
   "slug": "marrakech",
   "places": 19
@@ -218,6 +270,10 @@
  "Marseille, France": {
   "slug": "marseille",
   "places": 22
+ },
+ "Medellin, Colombia": {
+  "slug": "medellin",
+  "places": 14
  },
  "Melbourne, Australia": {
   "slug": "melbourne",
@@ -246,6 +302,14 @@
  "Munich, Germany": {
   "slug": "munich",
   "places": 14
+ },
+ "Muscat, Oman": {
+  "slug": "muscat",
+  "places": 5
+ },
+ "Nairobi, Kenya": {
+  "slug": "nairobi",
+  "places": 16
  },
  "Naples, Italy": {
   "slug": "naples",
@@ -319,6 +383,10 @@
   "slug": "salzburg",
   "places": 28
  },
+ "Samarkand, Uzbekistan": {
+  "slug": "samarkand",
+  "places": 7
+ },
  "San Diego, United States": {
   "slug": "san-diego",
   "places": 22
@@ -354,6 +422,10 @@
  "Shanghai, China": {
   "slug": "shanghai",
   "places": 15
+ },
+ "Sharm El Sheikh, Egypt": {
+  "slug": "sharm-el-sheikh",
+  "places": 11
  },
  "Stockholm, Sweden": {
   "slug": "stockholm",
@@ -410,6 +482,14 @@
  "Washington, D.C., United States": {
   "slug": "washington",
   "places": 20
+ },
+ "Xi'an, China": {
+  "slug": "xi-an",
+  "places": 6
+ },
+ "Zanzibar, Tanzania": {
+  "slug": "zanzibar",
+  "places": 8
  },
  "Zurich, Switzerland": {
   "slug": "zurich",

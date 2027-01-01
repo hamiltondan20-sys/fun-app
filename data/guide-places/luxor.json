@@ -1,0 +1,115 @@
+{
+ "city": "Luxor, Egypt",
+ "retrievedOn": "2027-01-01",
+ "attribution": "© OpenStreetMap contributors, ODbL 1.0",
+ "places": [
+  {
+   "id": "plc_guide_luxor_karnak-temple",
+   "name": "Karnak Temple",
+   "kind": "landmark",
+   "address": "",
+   "url": "https://egymonuments.gov.eg/archaeological-sites/karnak/",
+   "checkedOn": "2026-11-22",
+   "lat": 25.71592,
+   "lng": 32.65784,
+   "osm": "relation/14358790",
+   "basis": "confirmed by hand: the sight under its local or full name"
+  },
+  {
+   "id": "plc_guide_luxor_luxor-temple",
+   "name": "Luxor Temple",
+   "kind": "landmark",
+   "address": "located around three kilometers to the south of Karnak Temple (Luxor, east bank)",
+   "url": "https://egymonuments.gov.eg/monuments/luxor-temple/",
+   "checkedOn": "2026-11-22",
+   "lat": 25.69953,
+   "lng": 32.63907,
+   "osm": "way/1079039494",
+   "basis": "name and official website"
+  },
+  {
+   "id": "plc_guide_luxor_valley-of-the-kings",
+   "name": "Valley of the Kings",
+   "kind": "landmark",
+   "address": "a desolate dry river valley across the river from the ancient city of Thebes (modern Luxor)",
+   "url": "https://egymonuments.gov.eg/archaeological-sites/valley-of-the-kings/",
+   "checkedOn": "2026-11-22",
+   "lat": 25.74049,
+   "lng": 32.60176,
+   "osm": "way/115773400",
+   "basis": "name of a one-of-a-kind sight"
+  },
+  {
+   "id": "plc_guide_luxor_temple-of-hatshepsut",
+   "name": "Temple of Hatshepsut",
+   "kind": "landmark",
+   "address": "at Deir al-Bahari, on the west back [sic] of Luxor",
+   "url": "https://egymonuments.gov.eg/monuments/hatshepsut-temple/",
+   "checkedOn": "2026-11-22",
+   "lat": 25.73784,
+   "lng": 32.60767,
+   "osm": "way/1079542368",
+   "basis": "confirmed by hand: the sight under its local or full name"
+  },
+  {
+   "id": "plc_guide_luxor_karnak-sound-and-light-show",
+   "name": "Karnak Sound and Light Show",
+   "kind": "landmark",
+   "address": "Karnak Temple, Luxor, Egypt",
+   "url": "https://www.soundandlight.show/en/show/karnak-show",
+   "checkedOn": "2026-11-22",
+   "lat": 25.7163,
+   "lng": 32.65964,
+   "osm": "way/115784223",
+   "basis": "confirmed by hand: the seating inside the temple"
+  },
+  {
+   "id": "plc_guide_luxor_al-sahaby-lane-restaurant",
+   "name": "Al-Sahaby Lane Restaurant",
+   "kind": "meal",
+   "address": "Al-Sahaby Lane Restaurant, Nefertiti Hotel, Al-Sahaby Street, Luxor's East Bank",
+   "url": "https://www.nefertitihotel.com/al-sahaby-lane-restaurant",
+   "checkedOn": "2026-11-22",
+   "lat": 25.7015,
+   "lng": 32.64233,
+   "osm": "node/6982647985",
+   "basis": "confirmed by hand: same name, near Luxor Temple"
+  },
+  {
+   "id": "plc_guide_luxor_nile-valley-hotel-and-restaurant",
+   "name": "Nile Valley Hotel & Restaurant",
+   "kind": "meal",
+   "address": "",
+   "url": "https://nilevalleyhotel.com/restaurant/",
+   "checkedOn": "2026-11-22",
+   "lat": 25.70429,
+   "lng": 32.63363,
+   "osm": "way/477379001",
+   "basis": "confirmed by hand: same name, by the public ferry"
+  },
+  {
+   "id": "plc_guide_luxor_karnak-restaurant-steigenberger-resort-a",
+   "name": "Karnak Restaurant (Steigenberger Resort Achti)",
+   "kind": "meal",
+   "address": "Khaled Ibn El Waleed Awameya 83951 Luxor",
+   "url": "https://hrewards.com/en/steigenberger-resort-achti-luxor/restaurant-bar",
+   "checkedOn": "2026-11-22",
+   "lat": 25.68207,
+   "lng": 32.62765,
+   "osm": "way/477387125",
+   "basis": "confirmed by hand: the hotel it is in"
+  },
+  {
+   "id": "plc_guide_luxor_sofra-restaurant-steigenberger-resort-ac",
+   "name": "Sofra Restaurant (Steigenberger Resort Achti)",
+   "kind": "meal",
+   "address": "Khaled Ibn El Waleed Awameya 83951 Luxor",
+   "url": "https://hrewards.com/en/steigenberger-resort-achti-luxor/restaurant-bar",
+   "checkedOn": "2026-11-22",
+   "lat": 25.68207,
+   "lng": 32.62765,
+   "osm": "way/477387125",
+   "basis": "confirmed by hand: the hotel it is in"
+  }
+ ]
+}

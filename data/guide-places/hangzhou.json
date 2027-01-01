@@ -1,0 +1,163 @@
+{
+ "city": "Hangzhou, China",
+ "retrievedOn": "2027-01-01",
+ "attribution": "© OpenStreetMap contributors, ODbL 1.0",
+ "places": [
+  {
+   "id": "plc_guide_hangzhou_west-lake",
+   "name": "West Lake",
+   "kind": "scenic",
+   "address": "Administrative committee: 浙江省杭州市西湖区龙井路1号",
+   "url": "https://westlake.hangzhou.gov.cn/col/col1598539/art/2026/art_d6ca5d4cb33c470b8132a9bec0908119.html",
+   "checkedOn": "2026-11-17",
+   "lat": 30.24598,
+   "lng": 120.14313,
+   "osm": "relation/2308774",
+   "basis": "confirmed by hand: the sight under its local or full name"
+  },
+  {
+   "id": "plc_guide_hangzhou_broken-bridge-duanqiao",
+   "name": "Broken Bridge (Duanqiao)",
+   "kind": "landmark",
+   "address": "断桥位于白堤东端 (eastern end of Bai Causeway)",
+   "url": "https://westlake.hangzhou.gov.cn/col/col1643935/art/2026/art_7556b4fce8f141e49f739c5fd2a3409f.html",
+   "checkedOn": "2026-11-17",
+   "lat": 30.26091,
+   "lng": 120.14703,
+   "osm": "way/1466925249",
+   "basis": "name of a one-of-a-kind sight"
+  },
+  {
+   "id": "plc_guide_hangzhou_huagang-guanyu-viewing-fish-at-flower-ha",
+   "name": "Huagang Guanyu (Viewing Fish at Flower Harbour)",
+   "kind": "park",
+   "address": "位于西湖西南角，东接苏堤，南北分别毗邻小南湖和西里湖",
+   "url": "https://westlake.hangzhou.gov.cn/col/col1643935/art/2026/art_dffdbc70626c442583a10acc2fe06507.html",
+   "checkedOn": "2026-11-17",
+   "lat": 30.23226,
+   "lng": 120.13428,
+   "osm": "way/975340430",
+   "basis": "confirmed by hand: the sight under its local or full name"
+  },
+  {
+   "id": "plc_guide_hangzhou_lingyin-temple",
+   "name": "Lingyin Temple",
+   "kind": "landmark",
+   "address": "浙江省杭州市灵隐路法云弄1号 (邮编：310013)",
+   "url": "https://www.lingyinsi.com/list_57.html",
+   "checkedOn": "2026-11-17",
+   "lat": 30.2428,
+   "lng": 120.0968,
+   "osm": "node/1218588822",
+   "basis": "name of a one-of-a-kind sight"
+  },
+  {
+   "id": "plc_guide_hangzhou_china-national-tea-museum-shuangfeng-sit",
+   "name": "China National Tea Museum (Shuangfeng site)",
+   "kind": "museum",
+   "address": "中国茶叶博物馆双峰馆区（龙井路88号）",
+   "url": "https://westlake.hangzhou.gov.cn/col/col1639433/art/2026/art_55e89d38962445ff9a0fdcf10676b460.html",
+   "checkedOn": "2026-11-17",
+   "lat": 30.23475,
+   "lng": 120.11555,
+   "osm": "way/161455677",
+   "basis": "confirmed by hand: same street address"
+  },
+  {
+   "id": "plc_guide_hangzhou_hangzhou-zoo",
+   "name": "Hangzhou Zoo",
+   "kind": "park",
+   "address": "地址：中国杭州市虎跑路40号，邮编310008",
+   "url": "https://www.hzzoo.com/",
+   "checkedOn": "2026-11-17",
+   "lat": 30.21568,
+   "lng": 120.13046,
+   "osm": "node/1259826992",
+   "basis": "name of a one-of-a-kind sight"
+  },
+  {
+   "id": "plc_guide_hangzhou_liangzhu-museum",
+   "name": "Liangzhu Museum",
+   "kind": "museum",
+   "address": "中国 · 杭州市余杭区美丽洲路1号",
+   "url": "https://www.lzmuseum.cn/LiangBoXinWen/2026945292944.html",
+   "checkedOn": "2026-11-17",
+   "lat": 30.37966,
+   "lng": 120.02313,
+   "osm": "way/433830824",
+   "basis": "confirmed by hand: the sight under its local or full name"
+  },
+  {
+   "id": "plc_guide_hangzhou_steam-house-amanfayun",
+   "name": "Steam House (Amanfayun)",
+   "kind": "meal",
+   "address": "22 Fayun Lane, West Lake Street, West Lake Scenic Area, Hangzhou 310013, China",
+   "url": "https://www.aman.com/resorts/amanfayun/dining",
+   "checkedOn": "2026-11-17",
+   "lat": 30.24121,
+   "lng": 120.09472,
+   "osm": "node/6652600986",
+   "basis": "confirmed by hand: the resort it is in"
+  },
+  {
+   "id": "plc_guide_hangzhou_jin-sha-four-seasons-hotel-hangzhou-at-w",
+   "name": "Jin Sha (Four Seasons Hotel Hangzhou at West Lake)",
+   "kind": "meal",
+   "address": "5 Lingyin Road, 310013 Hangzhou, China",
+   "url": "https://press.fourseasons.com/hangzhou/hotel-news/2026/michelin-starred-jin-sha-restaurant",
+   "checkedOn": "2026-11-17",
+   "lat": 30.25376,
+   "lng": 120.12407,
+   "osm": "way/976000575",
+   "basis": "street address"
+  },
+  {
+   "id": "plc_guide_hangzhou_west-lake-bistro-four-seasons-hotel-hang",
+   "name": "West Lake Bistro (Four Seasons Hotel Hangzhou at West Lake)",
+   "kind": "meal",
+   "address": "5 Lingyin Road, 310013 Hangzhou, China",
+   "url": "https://press.fourseasons.com/hangzhou/hotel-news/2026/autumn-programming",
+   "checkedOn": "2026-11-17",
+   "lat": 30.25376,
+   "lng": 120.12407,
+   "osm": "way/976000575",
+   "basis": "street address"
+  },
+  {
+   "id": "plc_guide_hangzhou_lobby-lounge-four-seasons-hotel-hangzhou",
+   "name": "Lobby Lounge (Four Seasons Hotel Hangzhou at West Lake)",
+   "kind": "bar",
+   "address": "5 Lingyin Road, 310013 Hangzhou, China",
+   "url": "https://press.fourseasons.com/hangzhou/hotel-facts/",
+   "checkedOn": "2026-11-17",
+   "lat": 30.25376,
+   "lng": 120.12407,
+   "osm": "way/976000575",
+   "basis": "street address"
+  },
+  {
+   "id": "plc_guide_hangzhou_song-four-seasons-hotel-hangzhou-at-hang",
+   "name": "Song (Four Seasons Hotel Hangzhou at Hangzhou Centre)",
+   "kind": "meal",
+   "address": "",
+   "url": "https://press.fourseasons.com/hangzhoucentre/hotel-news/2026/michelin-starred-song-restaurant",
+   "checkedOn": "2026-11-17",
+   "lat": 30.27534,
+   "lng": 120.16136,
+   "osm": "node/13769477410",
+   "basis": "confirmed by hand: the hotel it is in"
+  },
+  {
+   "id": "plc_guide_hangzhou_charm-four-seasons-hotel-hangzhou-at-han",
+   "name": "Charm (Four Seasons Hotel Hangzhou at Hangzhou Centre)",
+   "kind": "meal",
+   "address": "10th floor",
+   "url": "https://press.fourseasons.com/hangzhoucentre/hotel-news/2026/canalcations",
+   "checkedOn": "2026-11-17",
+   "lat": 30.27534,
+   "lng": 120.16136,
+   "osm": "node/13769477410",
+   "basis": "confirmed by hand: the hotel it is in"
+  }
+ ]
+}
