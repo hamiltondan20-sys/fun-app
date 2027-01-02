@@ -3,6 +3,10 @@
   "slug": "abu-dhabi",
   "places": 13
  },
+ "Agra, India": {
+  "slug": "agra",
+  "places": 14
+ },
  "Amman, Jordan": {
   "slug": "amman",
   "places": 11
@@ -115,6 +119,10 @@
   "slug": "copenhagen",
   "places": 27
  },
+ "Da Nang, Vietnam": {
+  "slug": "da-nang",
+  "places": 15
+ },
  "Delhi, India": {
   "slug": "delhi",
   "places": 8
@@ -191,9 +199,17 @@
   "slug": "ho-chi-minh-city",
   "places": 13
  },
+ "Hoi An, Vietnam": {
+  "slug": "hoi-an",
+  "places": 13
+ },
  "Honolulu, United States": {
   "slug": "honolulu",
   "places": 25
+ },
+ "Hue, Vietnam": {
+  "slug": "hue",
+  "places": 8
  },
  "Istanbul, Turkey": {
   "slug": "istanbul",
@@ -211,6 +227,14 @@
   "slug": "jerusalem",
   "places": 18
  },
+ "Koh Samui, Thailand": {
+  "slug": "koh-samui",
+  "places": 8
+ },
+ "Krabi, Thailand": {
+  "slug": "krabi",
+  "places": 7
+ },
  "Krakow, Poland": {
   "slug": "krakow",
   "places": 23
@@ -226,6 +250,10 @@
  "Las Vegas, United States": {
   "slug": "las-vegas",
   "places": 20
+ },
+ "Lhasa, China": {
+  "slug": "lhasa",
+  "places": 7
  },
  "Lima, Peru": {
   "slug": "lima",
@@ -295,6 +323,10 @@
   "slug": "montreal",
   "places": 22
  },
+ "Moscow, Russia": {
+  "slug": "moscow",
+  "places": 20
+ },
  "Mumbai, India": {
   "slug": "mumbai",
   "places": 12
@@ -327,6 +359,10 @@
   "slug": "nice",
   "places": 26
  },
+ "Oaxaca, Mexico": {
+  "slug": "oaxaca",
+  "places": 14
+ },
  "Orlando, United States": {
   "slug": "orlando",
   "places": 22
@@ -358,6 +394,10 @@
  "Prague, Czechia": {
   "slug": "prague",
   "places": 27
+ },
+ "Puerto Vallarta, Mexico": {
+  "slug": "puerto-vallarta",
+  "places": 14
  },
  "Quebec City, Canada": {
   "slug": "quebec-city",
@@ -454,6 +494,14 @@
  "Toronto, Canada": {
   "slug": "toronto",
   "places": 23
+ },
+ "Tulum, Mexico": {
+  "slug": "tulum",
+  "places": 7
+ },
+ "Udaipur, India": {
+  "slug": "udaipur",
+  "places": 13
  },
  "Valencia, Spain": {
   "slug": "valencia",

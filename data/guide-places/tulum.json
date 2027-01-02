@@ -1,0 +1,91 @@
+{
+ "city": "Tulum, Mexico",
+ "retrievedOn": "2027-01-02",
+ "attribution": "© OpenStreetMap contributors, ODbL 1.0",
+ "places": [
+  {
+   "id": "plc_guide_tulum_tulum-archaeological-zone",
+   "name": "Tulum Archaeological Zone",
+   "kind": "landmark",
+   "address": "Main entrance at km 230 of the Chetumal–Cancún federal highway (federal highway 307), about 128 km south of Cancún",
+   "url": "https://www.inah.gob.mx/zonas/99-zona-arqueologica-de-tulum",
+   "checkedOn": "2026-12-03",
+   "lat": 20.21457,
+   "lng": -87.42946,
+   "osm": "relation/16824245",
+   "basis": "name of a one-of-a-kind sight"
+  },
+  {
+   "id": "plc_guide_tulum_muyil-archaeological-zone",
+   "name": "Muyil Archaeological Zone",
+   "kind": "landmark",
+   "address": "'Carretera Federal 307 (Reforma Agraria-Puerto Juárez), a 25 km al suroeste de Tulum'",
+   "url": "https://www.inah.gob.mx/zonas/zona-arqueologica-de-muyil",
+   "checkedOn": "2026-12-03",
+   "lat": 20.07908,
+   "lng": -87.61548,
+   "osm": "node/8072900209",
+   "basis": "confirmed by hand: the village beside the ruins"
+  },
+  {
+   "id": "plc_guide_tulum_parque-del-jaguar-parque-nacional-tulum",
+   "name": "Parque del Jaguar (Parque Nacional Tulum)",
+   "kind": "park",
+   "address": "'entre los kilómetros 179 y 183 de la carretera federal número 307', with a southern entrance from the Tulum–Boca Paila road",
+   "url": "https://descubreanp.conanp.gob.mx/es/conanp/ANP?suri=169",
+   "checkedOn": "2026-12-03",
+   "lat": 20.18752,
+   "lng": -87.44357,
+   "osm": "node/14301280501",
+   "basis": "name of a one-of-a-kind sight"
+  },
+  {
+   "id": "plc_guide_tulum_xel-ha-park",
+   "name": "Xel-Há Park",
+   "kind": "scenic",
+   "address": "'Chetumal - Puerto Juarez Federal Highway, km 240', Xel-Há, Quintana Roo, C.P. 77780",
+   "url": "https://www.xelha.com",
+   "checkedOn": "2026-12-03",
+   "lat": 20.3185,
+   "lng": -87.35827,
+   "osm": "relation/16824265",
+   "basis": "confirmed by hand: same official website"
+  },
+  {
+   "id": "plc_guide_tulum_kapok-ahau-tulum",
+   "name": "Kapok (Ahau Tulum)",
+   "kind": "meal",
+   "address": "'Carr. Tulum–Boca Paila Km. 7.5, Zona Hotelera, 77760, Tulum, Q.R., Mexico' (ahautulum.com)",
+   "url": "https://www.ahautulum.com/dining",
+   "checkedOn": "2026-12-03",
+   "lat": 20.15204,
+   "lng": -87.45757,
+   "osm": "node/4346709989",
+   "basis": "confirmed by hand: the hotel it is in"
+  },
+  {
+   "id": "plc_guide_tulum_mia-tulum",
+   "name": "Mia Tulum",
+   "kind": "meal",
+   "address": "'Km 7.5, Zona Hotelera Tulum'",
+   "url": "https://www.miatulum.com",
+   "checkedOn": "2026-12-03",
+   "lat": 20.15481,
+   "lng": -87.45629,
+   "osm": "node/6413172985",
+   "basis": "confirmed by hand: same name, on the beach road"
+  },
+  {
+   "id": "plc_guide_tulum_nimeno-la-veleta",
+   "name": "Nimeño (La Veleta)",
+   "kind": "bakery",
+   "address": "'La Veleta (Calle 14 Sur)', Tulum",
+   "url": "https://www.nimeno.com/preguntas-frecuentes.html",
+   "checkedOn": "2026-12-03",
+   "lat": 20.20182,
+   "lng": -87.47708,
+   "osm": "node/12539756101",
+   "basis": "name and street"
+  }
+ ]
+}

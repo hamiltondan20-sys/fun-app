@@ -1,0 +1,103 @@
+{
+ "city": "Hue, Vietnam",
+ "retrievedOn": "2027-01-02",
+ "attribution": "© OpenStreetMap contributors, ODbL 1.0",
+ "places": [
+  {
+   "id": "plc_guide_hue_le-gouverneur-bar-azerai-la-residence",
+   "name": "Le Gouverneur Bar (Azerai La Residence)",
+   "kind": "bar",
+   "address": "05 Le Loi Street, Hue City, Vietnam",
+   "url": "https://azerai.com/azerai-la-residence-hue/dining/",
+   "checkedOn": "2026-11-23",
+   "lat": 16.45909,
+   "lng": 107.58015,
+   "osm": "way/240266283",
+   "basis": "confirmed by hand: the hotel it is in"
+  },
+  {
+   "id": "plc_guide_hue_madam-thu-45-vo-thi-sau",
+   "name": "Madam Thu (45 Vo Thi Sau)",
+   "kind": "meal",
+   "address": "Madam Thu 1: 45 Vo Thi Sau St, Phu Hoi Ward, Hue City",
+   "url": "https://madamthu.com/",
+   "checkedOn": "2026-11-23",
+   "lat": 16.4698,
+   "lng": 107.59578,
+   "osm": "node/5243743124",
+   "basis": "name and street address"
+  },
+  {
+   "id": "plc_guide_hue_kim-long-fine-dining-ancient-hue",
+   "name": "Kim Long Fine Dining (Ancient Hue)",
+   "kind": "meal",
+   "address": "Ancient Hue Garden Houses, 104/47 Kim Long, Thành phố Huế",
+   "url": "https://www.ancienthue.com.vn/facilities/kim-long-fine-dining",
+   "checkedOn": "2026-11-23",
+   "lat": 16.46272,
+   "lng": 107.56279,
+   "osm": "node/4388564794",
+   "basis": "confirmed by hand: same street address"
+  },
+  {
+   "id": "plc_guide_hue_van-xuan-bar-ancient-hue",
+   "name": "Vạn Xuân Bar (Ancient Hue)",
+   "kind": "bar",
+   "address": "Ancient Hue Garden Houses, 104/47 Kim Long, Thành phố Huế",
+   "url": "https://www.ancienthue.com.vn/facilities/van-xuan-evening-bar",
+   "checkedOn": "2026-11-23",
+   "lat": 16.46272,
+   "lng": 107.56279,
+   "osm": "node/4388564794",
+   "basis": "confirmed by hand: same street address"
+  },
+  {
+   "id": "plc_guide_hue_jules-ferry-restaurant-hotel-saigon-mori",
+   "name": "Jules Ferry Restaurant (Hotel Saigon Morin)",
+   "kind": "meal",
+   "address": "30 Le Loi St., Hue City, Viet Nam",
+   "url": "https://www.morinhotel.com.vn/dining",
+   "checkedOn": "2026-11-23",
+   "lat": 16.46666,
+   "lng": 107.58993,
+   "osm": "node/13432541512",
+   "basis": "name and street address"
+  },
+  {
+   "id": "plc_guide_hue_nam-phuong-silk-path-grand-hue",
+   "name": "Nam Phuong (Silk Path Grand Hue)",
+   "kind": "meal",
+   "address": "02 Le Loi Street, Hue, Vietnam",
+   "url": "https://www.silkpathhotel.com/dininghue/",
+   "checkedOn": "2026-11-23",
+   "lat": 16.45769,
+   "lng": 107.57992,
+   "osm": "way/251616147",
+   "basis": "confirmed by hand: the hotel it is in"
+  },
+  {
+   "id": "plc_guide_hue_olivio-silk-path-grand-hue",
+   "name": "Olivio (Silk Path Grand Hue)",
+   "kind": "meal",
+   "address": "02 Le Loi Street, Hue, Vietnam",
+   "url": "https://www.silkpathhotel.com/dininghue/",
+   "checkedOn": "2026-11-23",
+   "lat": 16.45769,
+   "lng": 107.57992,
+   "osm": "way/251616147",
+   "basis": "confirmed by hand: the hotel it is in"
+  },
+  {
+   "id": "plc_guide_hue_phu-cam-cathedral",
+   "name": "Phu Cam Cathedral",
+   "kind": "landmark",
+   "address": "Nhà thờ chính tòa Phủ Cam tọa lạc ở số 1 đường Đoàn Hữu Trưng (1 Doan Huu Trung Street), Phuoc Vinh ward",
+   "url": "https://tonggiaophanhue.org/tgp-hue/hat-thanh-pho-hue/luoc-su-giao-xu-chinh-toa-phu-cam/",
+   "checkedOn": "2026-11-23",
+   "lat": 16.45265,
+   "lng": 107.58773,
+   "osm": "way/118792054",
+   "basis": "confirmed by hand: same street address"
+  }
+ ]
+}

@@ -1,0 +1,91 @@
+{
+ "city": "Krabi, Thailand",
+ "retrievedOn": "2027-01-02",
+ "attribution": "© OpenStreetMap contributors, ODbL 1.0",
+ "places": [
+  {
+   "id": "plc_guide_krabi_hat-noppharat-thara-mu-ko-phi-phi-nation",
+   "name": "Hat Noppharat Thara–Mu Ko Phi Phi National Park",
+   "kind": "park",
+   "address": "No. 79 Moo 5, Ao Nang Sub-district, Mueang District, Krabi Province",
+   "url": "https://portal.dnp.go.th/Content/nationalpark?contentId=35169",
+   "checkedOn": "2026-11-25",
+   "lat": 8.02472,
+   "lng": 98.8144,
+   "osm": "relation/2969526",
+   "basis": "confirmed by hand: the middle of the park, off the coast; boats leave from Ao Nang"
+  },
+  {
+   "id": "plc_guide_krabi_khao-phanom-bencha-national-park",
+   "name": "Khao Phanom Bencha National Park",
+   "kind": "park",
+   "address": "170 Moo 4, Thap Prik Sub-district, Mueang Krabi District, Krabi Province 81000",
+   "url": "https://portal.dnp.go.th/Content/nationalpark?contentId=35183",
+   "checkedOn": "2026-11-25",
+   "lat": 8.27244,
+   "lng": 98.92465,
+   "osm": "relation/12092903",
+   "basis": "name of a one-of-a-kind sight"
+  },
+  {
+   "id": "plc_guide_krabi_sri-trang-phulay-bay",
+   "name": "Sri Trang (Phulay Bay)",
+   "kind": "meal",
+   "address": "111 Moo 3, Nongthalay, Muang, Krabi, Thailand, 81180",
+   "url": "https://www.ritzcarlton.com/en/hotels/kbvrz-phulay-bay-a-ritz-carlton-reserve/dining/",
+   "checkedOn": "2026-11-25",
+   "lat": 8.08556,
+   "lng": 98.74419,
+   "osm": "relation/19742125",
+   "basis": "confirmed by hand: the hotel it is in"
+  },
+  {
+   "id": "plc_guide_krabi_gaia-kitchen-and-bar-pakasai-resort",
+   "name": "GAIA Kitchen & Bar (Pakasai Resort)",
+   "kind": "cafe",
+   "address": "88 Moo 3, T.Ao Nang, A.Muang, Krabi 81180 Thailand",
+   "url": "https://www.pakasai.com/gaia-cafe-krabi/",
+   "checkedOn": "2026-11-25",
+   "lat": 8.0374,
+   "lng": 98.81934,
+   "osm": "relation/19880706",
+   "basis": "confirmed by hand: the hotel it is in"
+  },
+  {
+   "id": "plc_guide_krabi_sand-sea-restaurant-sand-sea-resort-rail",
+   "name": "Sand Sea Restaurant (Sand Sea Resort, Railay)",
+   "kind": "meal",
+   "address": "39 M.2 Railay Beach, Tumbon, Ao-Nang, Muang Distrist, Krabi 81000, Thailand",
+   "url": "https://www.krabisandsea.com/restaurant/",
+   "checkedOn": "2026-11-25",
+   "lat": 8.01091,
+   "lng": 98.83823,
+   "osm": "node/2046601243",
+   "basis": "confirmed by hand: same name, on Railay beach"
+  },
+  {
+   "id": "plc_guide_krabi_lae-lay-grill-ao-nang",
+   "name": "Lae Lay Grill (Ao Nang)",
+   "kind": "meal",
+   "address": "89 Moo 3, Ao Nang, Muang, Krabi, 81000",
+   "url": "https://www.laelaygrill.com/",
+   "checkedOn": "2026-11-25",
+   "lat": 8.0401,
+   "lng": 98.82292,
+   "osm": "node/4201532390",
+   "basis": "confirmed by hand: same official website"
+  },
+  {
+   "id": "plc_guide_krabi_beach-bar-aonang-villa-resort",
+   "name": "Beach Bar (Aonang Villa Resort)",
+   "kind": "bar",
+   "address": "113 Moo 2, Aonang Beach, Amphur Muang, Krabi 81180 Thailand",
+   "url": "https://www.aonangvilla.com/dining/beachbar/",
+   "checkedOn": "2026-11-25",
+   "lat": 8.03085,
+   "lng": 98.82376,
+   "osm": "relation/19799652",
+   "basis": "confirmed by hand: the hotel it is in"
+  }
+ ]
+}

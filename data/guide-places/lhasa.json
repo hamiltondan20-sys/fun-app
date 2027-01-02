@@ -1,0 +1,91 @@
+{
+ "city": "Lhasa, China",
+ "retrievedOn": "2027-01-02",
+ "attribution": "© OpenStreetMap contributors, ODbL 1.0",
+ "places": [
+  {
+   "id": "plc_guide_lhasa_potala-palace",
+   "name": "Potala Palace",
+   "kind": "landmark",
+   "address": "拉萨市城关区北京中路宫前巷35号",
+   "url": "https://wlt.xizang.gov.cn/xwzx_69/tzgg/202604/t20260424_536658.html",
+   "checkedOn": "2026-12-10",
+   "lat": 29.65757,
+   "lng": 91.11702,
+   "osm": "way/176772035",
+   "basis": "name of a one-of-a-kind sight"
+  },
+  {
+   "id": "plc_guide_lhasa_norbulingka",
+   "name": "Norbulingka",
+   "kind": "park",
+   "address": "拉萨市城关区罗布林卡路21号",
+   "url": "https://wlt.xizang.gov.cn/xccx/lytg/202610/t20261013_562429.html",
+   "checkedOn": "2026-12-10",
+   "lat": 29.6546,
+   "lng": 91.08998,
+   "osm": "way/61818452",
+   "basis": "name of a one-of-a-kind sight"
+  },
+  {
+   "id": "plc_guide_lhasa_tibet-museum",
+   "name": "Tibet Museum",
+   "kind": "museum",
+   "address": "拉萨市城关区罗布林卡路19号",
+   "url": "https://wlt.xizang.gov.cn/xccx/lytg/202609/t20260920_559836.html",
+   "checkedOn": "2026-12-10",
+   "lat": 29.65146,
+   "lng": 91.09762,
+   "osm": "node/345356778",
+   "basis": "confirmed by hand: same name and street"
+  },
+  {
+   "id": "plc_guide_lhasa_yan-ting-the-saint-regis-lhasa-resort",
+   "name": "Yan Ting (The St. Regis Lhasa Resort)",
+   "kind": "meal",
+   "address": "No.22, Jiangsu Road, Lhasa, Xizang, China, 850000",
+   "url": "https://www.marriott.com/en-us/hotels/lxaxr-the-st-regis-lhasa-resort/dining/",
+   "checkedOn": "2026-12-10",
+   "lat": 29.6485,
+   "lng": 91.13982,
+   "osm": "node/12352161846",
+   "basis": "confirmed by hand: the hotel it is in"
+  },
+  {
+   "id": "plc_guide_lhasa_social-the-saint-regis-lhasa-resort",
+   "name": "Social (The St. Regis Lhasa Resort)",
+   "kind": "meal",
+   "address": "No.22, Jiangsu Road, Lhasa, Xizang, China, 850000",
+   "url": "https://www.marriott.com/en-us/hotels/lxaxr-the-st-regis-lhasa-resort/dining/",
+   "checkedOn": "2026-12-10",
+   "lat": 29.6485,
+   "lng": 91.13982,
+   "osm": "node/12352161846",
+   "basis": "confirmed by hand: the hotel it is in"
+  },
+  {
+   "id": "plc_guide_lhasa_tubo-bar-the-saint-regis-lhasa-resort",
+   "name": "Tubo Bar (The St. Regis Lhasa Resort)",
+   "kind": "bar",
+   "address": "No.22, Jiangsu Road, Lhasa, Xizang, China, 850000",
+   "url": "https://www.marriott.com/en-us/hotels/lxaxr-the-st-regis-lhasa-resort/dining/",
+   "checkedOn": "2026-12-10",
+   "lat": 29.6485,
+   "lng": 91.13982,
+   "osm": "node/12352161846",
+   "basis": "confirmed by hand: the hotel it is in"
+  },
+  {
+   "id": "plc_guide_lhasa_tibet-natural-science-museum",
+   "name": "Tibet Natural Science Museum",
+   "kind": "museum",
+   "address": "",
+   "url": "https://wlt.xizang.gov.cn/xwzx_69/xydt/202601/t20260109_518380.html",
+   "checkedOn": "2026-12-10",
+   "lat": 29.64969,
+   "lng": 91.18101,
+   "osm": "way/622010398",
+   "basis": "confirmed by hand: the sight under its local or full name"
+  }
+ ]
+}

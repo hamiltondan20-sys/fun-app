@@ -41,6 +41,7 @@ const TURNED_DOWN = {
   "Bogota, Colombia": { "Museo El Chicó": "the map result is a university building on the same avenue", "Myriam Camhi (Parque 93)": "the map result is another branch" },
   "Cancun, Mexico": { "Fred's House": "the map result is a hotel at the same kilometer" },
   "Orlando, United States": { "Foxtail Coffee (Winter Park)": "the map result is another branch" },
+  "Agra, India": { "Panchhi Petha (Taj East Gate)": "the map result is the Sadar Bazaar branch" },
   "Queenstown, New Zealand": { "RealNZ Milford Sound Signature Cruise": "70 km away over the mountains; it would zoom the whole trip map out" },
   "Phuket, Thailand": { "John Gray's Sea Canoe": "the map result is an office in town, not where trips leave" }
 };

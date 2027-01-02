@@ -1,0 +1,163 @@
+{
+ "city": "Hoi An, Vietnam",
+ "retrievedOn": "2027-01-02",
+ "attribution": "© OpenStreetMap contributors, ODbL 1.0",
+ "places": [
+  {
+   "id": "plc_guide_hoi_an_museum-of-trade-ceramics",
+   "name": "Museum of Trade Ceramics",
+   "kind": "museum",
+   "address": "Số 80 đường Trần Phú - TP Hội An - Quảng Nam",
+   "url": "https://hoianheritage.net/baotang/Gom-su-mau-dich/BAO-TANG-GOM-SU-MAU-DICH-36.html",
+   "checkedOn": "2026-10-28",
+   "lat": 15.87727,
+   "lng": 108.32955,
+   "osm": "node/2076856032",
+   "basis": "confirmed by hand: same street address"
+  },
+  {
+   "id": "plc_guide_hoi_an_museum-of-folk-culture",
+   "name": "Museum of Folk Culture",
+   "kind": "museum",
+   "address": "nằm tại số 33 Nguyễn Thái Học",
+   "url": "https://www.hoianworldheritage.org.vn/vi/news/Bao-tang/Bao-tang-Van-hoa-dan-gian-326.hwh",
+   "checkedOn": "2026-10-28",
+   "lat": 15.87633,
+   "lng": 108.32991,
+   "osm": "way/631074714",
+   "basis": "confirmed by hand: same name and street"
+  },
+  {
+   "id": "plc_guide_hoi_an_japanese-covered-bridge-chua-cau",
+   "name": "Japanese Covered Bridge (Chùa Cầu)",
+   "kind": "landmark",
+   "address": "Nằm ở đoạn tiếp giáp đường Nguyễn Thị Minh Khai và Trần Phú",
+   "url": "https://www.hoianworldheritage.org.vn/vi/news/Diem-di-tich/Chua-Cau-8.hwh",
+   "checkedOn": "2026-10-28",
+   "lat": 15.87715,
+   "lng": 108.326,
+   "osm": "way/631074476",
+   "basis": "confirmed by hand: the sight under its local or full name"
+  },
+  {
+   "id": "plc_guide_hoi_an_tra-que-vegetable-village",
+   "name": "Tra Que Vegetable Village",
+   "kind": "scenic",
+   "address": "Làng rau Trà Quế thuộc xã Cẩm Hà, thành phố Hội An, cách trung tâm Khu phố cổ Hội An khoảng 2,5 km về phía Bắc",
+   "url": "https://www.hoianworldheritage.org.vn/vi/news/Lang-nghe/diem-tham-quan-lang-rau-tra-que-1902.hwh",
+   "checkedOn": "2026-10-28",
+   "lat": 15.90218,
+   "lng": 108.33773,
+   "osm": "node/13428118301",
+   "basis": "confirmed by hand: the village ticket entrance"
+  },
+  {
+   "id": "plc_guide_hoi_an_thanh-ha-pottery-village",
+   "name": "Thanh Ha Pottery Village",
+   "kind": "scenic",
+   "address": "Tổ dân phố Nam Diêu, phường Hội An Tây, thành phố Đà Nẵng",
+   "url": "https://www.hoianworldheritage.org.vn/vi/news/Le-hoi-su-kien/thong-tin-le-hoi-gio-to-nghe-gom-thanh-ha-2026-3058.hwh",
+   "checkedOn": "2026-10-28",
+   "lat": 15.87713,
+   "lng": 108.29899,
+   "osm": "node/4171964390",
+   "basis": "name of a one-of-a-kind sight"
+  },
+  {
+   "id": "plc_guide_hoi_an_hoi-an-memories-land",
+   "name": "Hoi An Memories Land",
+   "kind": "landmark",
+   "address": "88 Trần Quang Khải, phường Hội An Đông, Thành phố Đà Nẵng",
+   "url": "https://hoianmemoriesland.com/",
+   "checkedOn": "2026-10-28",
+   "lat": 15.8769,
+   "lng": 108.34074,
+   "osm": "node/13428118203",
+   "basis": "name of a one-of-a-kind sight"
+  },
+  {
+   "id": "plc_guide_hoi_an_vinwonders-nam-hoi-an",
+   "name": "VinWonders Nam Hoi An",
+   "kind": "landmark",
+   "address": "đường Võ Chí Công, Bình Minh, Thăng Bình, Quảng Nam",
+   "url": "https://vinwonders.com/en/vinwonders-nam-hoi-an/",
+   "checkedOn": "2026-10-28",
+   "lat": 15.78878,
+   "lng": 108.41079,
+   "osm": "way/782381624",
+   "basis": "name and street"
+  },
+  {
+   "id": "plc_guide_hoi_an_reaching-out-teahouse",
+   "name": "Reaching Out Teahouse",
+   "kind": "cafe",
+   "address": "131 Tran Phu Street, Hoi An, Quang nam 560000, Vietnam",
+   "url": "https://www.reachingoutvietnam.com/teahouse/location/",
+   "checkedOn": "2026-10-28",
+   "lat": 15.87704,
+   "lng": 108.32724,
+   "osm": "way/632030501",
+   "basis": "name and street address"
+  },
+  {
+   "id": "plc_guide_hoi_an_hoi-an-roastery-135-tran-phu",
+   "name": "Hoi An Roastery (135 Tran Phu)",
+   "kind": "cafe",
+   "address": "135 Tran Phu, Minh An, Hoi An",
+   "url": "https://www.hoianroastery.com/",
+   "checkedOn": "2026-10-28",
+   "lat": 15.87701,
+   "lng": 108.32869,
+   "osm": "node/4597386290",
+   "basis": "name and street address"
+  },
+  {
+   "id": "plc_guide_hoi_an_secret-garden",
+   "name": "Secret Garden",
+   "kind": "meal",
+   "address": "132/2 Trần Phu Str., Minh An ward, Hoi An city",
+   "url": "https://www.secretgardenhoian.com/",
+   "checkedOn": "2026-10-28",
+   "lat": 15.87775,
+   "lng": 108.32799,
+   "osm": "way/626704911",
+   "basis": "confirmed by hand: same name, in the lanes off Trần Phú"
+  },
+  {
+   "id": "plc_guide_hoi_an_mango-mango",
+   "name": "Mango Mango",
+   "kind": "meal",
+   "address": "45 Nguyễn Phúc Chu",
+   "url": "https://www.mangomangohoian.com/",
+   "checkedOn": "2026-10-28",
+   "lat": 15.87601,
+   "lng": 108.32582,
+   "osm": "node/2091401457",
+   "basis": "name and street address"
+  },
+  {
+   "id": "plc_guide_hoi_an_mai-fish",
+   "name": "Mai Fish",
+   "kind": "meal",
+   "address": "45 Nguyễn Thị Minh Khai",
+   "url": "https://www.mangomangohoian.com/",
+   "checkedOn": "2026-10-28",
+   "lat": 15.87741,
+   "lng": 108.32479,
+   "osm": "node/2091401455",
+   "basis": "name and street address"
+  },
+  {
+   "id": "plc_guide_hoi_an_mango-rooms",
+   "name": "Mango Rooms",
+   "kind": "meal",
+   "address": "37 Phan Bội Châu",
+   "url": "https://www.mangomangohoian.com/",
+   "checkedOn": "2026-10-28",
+   "lat": 15.8769,
+   "lng": 108.33402,
+   "osm": "node/7055486785",
+   "basis": "name and street address"
+  }
+ ]
+}

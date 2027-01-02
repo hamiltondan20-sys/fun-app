@@ -1,0 +1,103 @@
+{
+ "city": "Koh Samui, Thailand",
+ "retrievedOn": "2027-01-02",
+ "attribution": "© OpenStreetMap contributors, ODbL 1.0",
+ "places": [
+  {
+   "id": "plc_guide_koh_samui_vikasa-life-cafe",
+   "name": "Vikasa Life Cafe",
+   "kind": "cafe",
+   "address": "Samui Yoga Retreat Ltd., 211 Moo 4, T. Maret, Koh Samui, Suratthani, 84310, Thailand",
+   "url": "https://vikasa.com/life-cafe/",
+   "checkedOn": "2026-12-16",
+   "lat": 9.47749,
+   "lng": 100.06711,
+   "osm": "node/6711582107",
+   "basis": "confirmed by hand: the café at the retreat"
+  },
+  {
+   "id": "plc_guide_koh_samui_hip-restaurant",
+   "name": "HIP Restaurant",
+   "kind": "meal",
+   "address": "159/89 Moo 2 Chaweng Beach Road, Koh Samui, Surat Thani, Thailand 84320",
+   "url": "https://www.ark-bar.com/hip-restaurant/",
+   "checkedOn": "2026-12-16",
+   "lat": 9.5316,
+   "lng": 100.06512,
+   "osm": "node/1532948136",
+   "basis": "confirmed by hand: the hotel it is in"
+  },
+  {
+   "id": "plc_guide_koh_samui_sala-restaurant-choengmon",
+   "name": "SALA Restaurant, Choengmon",
+   "kind": "meal",
+   "address": "10/9 Moo 5, Baan Plai Laem, Koh Samui, Suratthani 84320 Thailand",
+   "url": "https://www.salahospitality.com/samui-choengmon/eat-drink/sala-samui-restaurant/",
+   "checkedOn": "2026-12-16",
+   "lat": 9.57256,
+   "lng": 100.0801,
+   "osm": "node/8132828569",
+   "basis": "confirmed by hand: the hotel it is in"
+  },
+  {
+   "id": "plc_guide_koh_samui_amaya-cafe",
+   "name": "Amaya Café",
+   "kind": "cafe",
+   "address": "14/3 Chaweng Beach Road, Bophut, Koh Samui, Surat Thani 84320 Thailand",
+   "url": "https://www.amari.com/koh-samui/dine/amaya-cafe",
+   "checkedOn": "2026-12-16",
+   "lat": 9.53692,
+   "lng": 100.06926,
+   "osm": "node/1668192014",
+   "basis": "confirmed by hand: the hotel it is in, under its old name"
+  },
+  {
+   "id": "plc_guide_koh_samui_prego-italian-restaurant",
+   "name": "Prego Italian Restaurant",
+   "kind": "meal",
+   "address": "14/3 Chaweng Beach Road, Bophut, Koh Samui, Surat Thani 84320 Thailand",
+   "url": "https://www.amari.com/koh-samui/dine/prego-italian-restaurant",
+   "checkedOn": "2026-12-16",
+   "lat": 9.5366,
+   "lng": 100.06863,
+   "osm": "node/1669637940",
+   "basis": "confirmed by hand: same name, on Chaweng Beach Road"
+  },
+  {
+   "id": "plc_guide_koh_samui_nikki-beach-koh-samui",
+   "name": "Nikki Beach Koh Samui",
+   "kind": "bar",
+   "address": "96/3 Moo 2, Tambon Lipa Noi, Amphoe Koh Samui, Chang Wat Surat Thani 84140, Thailand",
+   "url": "https://nikkibeach.com/koh-samui/dine-drink/nikki-beach-restaurant-beach-club/",
+   "checkedOn": "2026-12-16",
+   "lat": 9.49942,
+   "lng": 99.93495,
+   "osm": "node/1808086771",
+   "basis": "name and official website"
+  },
+  {
+   "id": "plc_guide_koh_samui_the-height",
+   "name": "The Height",
+   "kind": "meal",
+   "address": "208/66 Moo 4, Maret, Koh Samui, Suratthani 84310 Thailand",
+   "url": "https://www.silavadeeresort.com/dining/the-height/",
+   "checkedOn": "2026-12-16",
+   "lat": 9.46788,
+   "lng": 100.07035,
+   "osm": "way/528060225",
+   "basis": "confirmed by hand: the hotel it is in"
+  },
+  {
+   "id": "plc_guide_koh_samui_star-at-silavadee",
+   "name": "STAR at Silavadee",
+   "kind": "bar",
+   "address": "208/66 Moo 4, Maret, Koh Samui, Suratthani 84310 Thailand",
+   "url": "https://www.silavadeeresort.com/dining/star/",
+   "checkedOn": "2026-12-16",
+   "lat": 9.46788,
+   "lng": 100.07035,
+   "osm": "way/528060225",
+   "basis": "confirmed by hand: the hotel it is in"
+  }
+ ]
+}

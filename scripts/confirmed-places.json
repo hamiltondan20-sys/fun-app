@@ -2814,6 +2814,516 @@
     "lng": 113.54338,
     "why": "the hotel it is in"
    }
+  },
+  "Agra, India": {
+   "Panchhi Petha (Atam Market, Sadar Bazaar)": {
+    "osm": "node/2652490820",
+    "lat": 27.1592,
+    "lng": 78.01115,
+    "why": "same name, on Taj Road in Sadar Bazaar"
+   },
+   "Peshawri (ITC Mughal)": {
+    "osm": "way/346810595",
+    "lat": 27.16123,
+    "lng": 78.04413,
+    "why": "the hotel it is in"
+   },
+   "Fatehpur Sikri": {
+    "osm": "way/1564172826",
+    "lat": 27.09724,
+    "lng": 77.66523,
+    "why": "the sight under its local or full name"
+   },
+   "Grills by the Pool (Courtyard by Marriott Agra)": {
+    "osm": "node/12346180748",
+    "lat": 27.15631,
+    "lng": 78.05967,
+    "why": "the hotel it is in"
+   },
+   "Akbar's Tomb, Sikandara": {
+    "osm": "way/175509938",
+    "lat": 27.22042,
+    "lng": 77.9504,
+    "why": "the sight under its local or full name"
+   },
+   "Mariam's Tomb, Sikandara": {
+    "osm": "way/175659413",
+    "lat": 27.2153,
+    "lng": 77.94272,
+    "why": "the sight under its local or full name"
+   },
+   "Bellevue (The Oberoi Amarvilas)": {
+    "osm": "node/746665592",
+    "lat": 27.16793,
+    "lng": 78.04894,
+    "why": "the hotel it is in"
+   },
+   "Esphahan (The Oberoi Amarvilas)": {
+    "osm": "node/746665592",
+    "lat": 27.16793,
+    "lng": 78.04894,
+    "why": "the hotel it is in"
+   },
+   "The Lounge (The Oberoi Amarvilas)": {
+    "osm": "node/746665592",
+    "lat": 27.16793,
+    "lng": 78.04894,
+    "why": "the hotel it is in"
+   }
+  },
+  "Udaipur, India": {
+   "City Palace Museum": {
+    "osm": "node/936651777",
+    "lat": 24.57647,
+    "lng": 73.68358,
+    "why": "the sight under its local or full name"
+   },
+   "Crystal Gallery (Fateh Prakash Palace)": {
+    "osm": "node/7332544232",
+    "lat": 24.57499,
+    "lng": 73.68344,
+    "why": "the palace it is in"
+   },
+   "Bagore Ki Haveli Museum": {
+    "osm": "node/7332544542",
+    "lat": 24.57974,
+    "lng": 73.6824,
+    "why": "the sight under its local or full name"
+   },
+   "Vintage & Classic Car Collection": {
+    "osm": "node/3898009271",
+    "lat": 24.57605,
+    "lng": 73.69453,
+    "why": "the sight under its local or full name"
+   },
+   "Garden Restaurant (Garden Hotel)": {
+    "osm": "node/12424706202",
+    "lat": 24.57582,
+    "lng": 73.69487,
+    "why": "the hotel it is in"
+   },
+   "Jagmandir Island Palace Excursion": {
+    "osm": "way/31827192",
+    "lat": 24.56748,
+    "lng": 73.67807,
+    "why": "the island it goes to"
+   },
+   "Ambrai": {
+    "osm": "node/655410653",
+    "lat": 24.57816,
+    "lng": 73.68004,
+    "why": "same name, at Hanuman Ghat"
+   },
+   "Palki Khana (Shiv Niwas Palace)": {
+    "osm": "relation/10910637",
+    "lat": 24.57419,
+    "lng": 73.68353,
+    "why": "the hotel it is in"
+   },
+   "Paantya (Shiv Niwas Palace)": {
+    "osm": "relation/10910637",
+    "lat": 24.57419,
+    "lng": 73.68353,
+    "why": "the hotel it is in"
+   },
+   "Jharokha (Jagat Niwas Palace)": {
+    "osm": "node/11535042641",
+    "lat": 24.57841,
+    "lng": 73.68252,
+    "why": "the hotel it is in"
+   },
+   "Chandani (Jagat Niwas Palace)": {
+    "osm": "node/11535042641",
+    "lat": 24.57841,
+    "lng": 73.68252,
+    "why": "the hotel it is in"
+   },
+   "The Library Bar (The Leela Palace Udaipur)": {
+    "osm": "node/746505802",
+    "lat": 24.57816,
+    "lng": 73.67722,
+    "why": "the hotel it is in"
+   },
+   "Sheesh Mahal (The Leela Palace Udaipur)": {
+    "osm": "node/746505802",
+    "lat": 24.57816,
+    "lng": 73.67722,
+    "why": "the hotel it is in"
+   }
+  },
+  "Lhasa, China": {
+   "Tibet Museum": {
+    "osm": "node/345356778",
+    "lat": 29.65146,
+    "lng": 91.09762,
+    "why": "same name and street"
+   },
+   "Tibet Natural Science Museum": {
+    "osm": "way/622010398",
+    "lat": 29.64969,
+    "lng": 91.18101,
+    "why": "the sight under its local or full name"
+   },
+   "Yan Ting (The St. Regis Lhasa Resort)": {
+    "osm": "node/12352161846",
+    "lat": 29.6485,
+    "lng": 91.13982,
+    "why": "the hotel it is in"
+   },
+   "Tubo Bar (The St. Regis Lhasa Resort)": {
+    "osm": "node/12352161846",
+    "lat": 29.6485,
+    "lng": 91.13982,
+    "why": "the hotel it is in"
+   },
+   "Social (The St. Regis Lhasa Resort)": {
+    "osm": "node/12352161846",
+    "lat": 29.6485,
+    "lng": 91.13982,
+    "why": "the hotel it is in"
+   }
+  },
+  "Oaxaca, Mexico": {
+   "Museo de las Culturas de Oaxaca (Santo Domingo)": {
+    "osm": "node/5302483021",
+    "lat": 17.06592,
+    "lng": -96.72315,
+    "why": "the sight under its local or full name"
+   },
+   "Zandunga": {
+    "osm": "node/3367414693",
+    "lat": 17.06665,
+    "lng": -96.72448,
+    "why": "same name and street"
+   },
+   "Museo de Sitio de Monte Albán": {
+    "osm": "way/33653186",
+    "lat": 17.04656,
+    "lng": -96.76596,
+    "why": "the sight under its local or full name"
+   },
+   "Atzompa Archaeological Zone": {
+    "osm": "way/363538980",
+    "lat": 17.07883,
+    "lng": -96.78177,
+    "why": "the sight under its local or full name"
+   },
+   "Pitiona": {
+    "osm": "node/4058585772",
+    "lat": 17.06585,
+    "lng": -96.7245,
+    "why": "same name and street"
+   },
+   "Yagul Archaeological Zone": {
+    "osm": "way/203404955",
+    "lat": 16.95819,
+    "lng": -96.44905,
+    "why": "the sight under its local or full name"
+   },
+   "Mitla Archaeological Zone": {
+    "osm": "way/155180313",
+    "lat": 16.92729,
+    "lng": -96.3596,
+    "why": "the sight under its local or full name"
+   },
+   "Casa Oaxaca El Restaurante": {
+    "osm": "node/3409847093",
+    "lat": 17.0653,
+    "lng": -96.72238,
+    "why": "same street address"
+   },
+   "Campante Bar (Hotel Azul)": {
+    "osm": "node/3221075061",
+    "lat": 17.06416,
+    "lng": -96.72035,
+    "why": "the hotel it is in"
+   },
+   "Cocina Azul (Hotel Azul)": {
+    "osm": "node/3221075061",
+    "lat": 17.06416,
+    "lng": -96.72035,
+    "why": "the hotel it is in"
+   }
+  },
+  "Tulum, Mexico": {
+   "Kapok (Ahau Tulum)": {
+    "osm": "node/4346709989",
+    "lat": 20.15204,
+    "lng": -87.45757,
+    "why": "the hotel it is in"
+   },
+   "Mia Tulum": {
+    "osm": "node/6413172985",
+    "lat": 20.15481,
+    "lng": -87.45629,
+    "why": "same name, on the beach road"
+   },
+   "Xel-Há Park": {
+    "osm": "relation/16824265",
+    "lat": 20.3185,
+    "lng": -87.35827,
+    "why": "same official website"
+   },
+   "Muyil Archaeological Zone": {
+    "osm": "node/8072900209",
+    "lat": 20.07908,
+    "lng": -87.61548,
+    "why": "the village beside the ruins"
+   }
+  },
+  "Puerto Vallarta, Mexico": {
+   "Museo Naval México Vallarta": {
+    "osm": "node/3217453087",
+    "lat": 20.60859,
+    "lng": -105.23635,
+    "why": "same name and street"
+   },
+   "Daiquiri Dick's": {
+    "osm": "node/3211211987",
+    "lat": 20.60245,
+    "lng": -105.23817,
+    "why": "same name, by Los Muertos beach"
+   },
+   "Los Muertos Brewing (Zona Romántica)": {
+    "osm": "node/4087304817",
+    "lat": 20.60367,
+    "lng": -105.23492,
+    "why": "same name, in the Zona Romántica"
+   },
+   "La Palapa": {
+    "osm": "node/4085464405",
+    "lat": 20.59959,
+    "lng": -105.23887,
+    "why": "same name, on Los Muertos beach"
+   }
+  },
+  "Moscow, Russia": {
+   "Moscow Kremlin Museums": {
+    "osm": "relation/1359293",
+    "lat": 55.75065,
+    "lng": 37.61756,
+    "why": "Cathedral Square, where the museums are"
+   },
+   "Museum of Cosmonautics": {
+    "osm": "relation/18440666",
+    "lat": 55.82279,
+    "lng": 37.63975,
+    "why": "same street address"
+   },
+   "White Rabbit": {
+    "osm": "node/2463137962",
+    "lat": 55.74771,
+    "lng": 37.58188,
+    "why": "same name, at Smolenskaya Square"
+   },
+   "Coffeemania (Bolshaya Nikitskaya)": {
+    "osm": "node/1146881784",
+    "lat": 55.75654,
+    "lng": 37.60493,
+    "why": "same name and street"
+   }
+  },
+  "Da Nang, Vietnam": {
+   "Museum of Cham Sculpture": {
+    "osm": "way/302872188",
+    "lat": 16.06012,
+    "lng": 108.22308,
+    "why": "the sight under its local or full name"
+   },
+   "Da Nang Museum (31 Trần Phú)": {
+    "osm": "way/1368599361",
+    "lat": 16.07501,
+    "lng": 108.22393,
+    "why": "the same museum, on the same street"
+   },
+   "Madame Lân": {
+    "osm": "node/4352309392",
+    "lat": 16.08136,
+    "lng": 108.22297,
+    "why": "same name, by the river"
+   },
+   "Restaurant Epice (Pullman Danang Beach Resort)": {
+    "osm": "way/118614290",
+    "lat": 16.04031,
+    "lng": 108.25014,
+    "why": "the hotel it is in"
+   },
+   "Ba Na Hills": {
+    "osm": "node/10873187605",
+    "lat": 16.02575,
+    "lng": 108.03116,
+    "why": "the sight under its local or full name"
+   },
+   "XLIII Coffee Đà Nẵng (Ngô Thì Sĩ)": {
+    "osm": "way/1181332013",
+    "lat": 16.04808,
+    "lng": 108.24598,
+    "why": "same street address"
+   },
+   "La Maison 1888": {
+    "osm": "way/1330858333",
+    "lat": 16.1221,
+    "lng": 108.30602,
+    "why": "same name, at the resort"
+   },
+   "Ba Hưng Bakery (16 Phan Đăng Lưu)": {
+    "osm": "node/6656196518",
+    "lat": 16.03763,
+    "lng": 108.22191,
+    "why": "same street address"
+   }
+  },
+  "Hoi An, Vietnam": {
+   "Japanese Covered Bridge (Chùa Cầu)": {
+    "osm": "way/631074476",
+    "lat": 15.87715,
+    "lng": 108.326,
+    "why": "the sight under its local or full name"
+   },
+   "Museum of Trade Ceramics": {
+    "osm": "node/2076856032",
+    "lat": 15.87727,
+    "lng": 108.32955,
+    "why": "same street address"
+   },
+   "Secret Garden": {
+    "osm": "way/626704911",
+    "lat": 15.87775,
+    "lng": 108.32799,
+    "why": "same name, in the lanes off Trần Phú"
+   },
+   "Tra Que Vegetable Village": {
+    "osm": "node/13428118301",
+    "lat": 15.90218,
+    "lng": 108.33773,
+    "why": "the village ticket entrance"
+   },
+   "Museum of Folk Culture": {
+    "osm": "way/631074714",
+    "lat": 15.87633,
+    "lng": 108.32991,
+    "why": "same name and street"
+   }
+  },
+  "Hue, Vietnam": {
+   "Le Gouverneur Bar (Azerai La Residence)": {
+    "osm": "way/240266283",
+    "lat": 16.45909,
+    "lng": 107.58015,
+    "why": "the hotel it is in"
+   },
+   "Phu Cam Cathedral": {
+    "osm": "way/118792054",
+    "lat": 16.45265,
+    "lng": 107.58773,
+    "why": "same street address"
+   },
+   "Vạn Xuân Bar (Ancient Hue)": {
+    "osm": "node/4388564794",
+    "lat": 16.46272,
+    "lng": 107.56279,
+    "why": "same street address"
+   },
+   "Kim Long Fine Dining (Ancient Hue)": {
+    "osm": "node/4388564794",
+    "lat": 16.46272,
+    "lng": 107.56279,
+    "why": "same street address"
+   },
+   "Olivio (Silk Path Grand Hue)": {
+    "osm": "way/251616147",
+    "lat": 16.45769,
+    "lng": 107.57992,
+    "why": "the hotel it is in"
+   },
+   "Nam Phuong (Silk Path Grand Hue)": {
+    "osm": "way/251616147",
+    "lat": 16.45769,
+    "lng": 107.57992,
+    "why": "the hotel it is in"
+   }
+  },
+  "Krabi, Thailand": {
+   "Lae Lay Grill (Ao Nang)": {
+    "osm": "node/4201532390",
+    "lat": 8.0401,
+    "lng": 98.82292,
+    "why": "same official website"
+   },
+   "Beach Bar (Aonang Villa Resort)": {
+    "osm": "relation/19799652",
+    "lat": 8.03085,
+    "lng": 98.82376,
+    "why": "the hotel it is in"
+   },
+   "Sand Sea Restaurant (Sand Sea Resort, Railay)": {
+    "osm": "node/2046601243",
+    "lat": 8.01091,
+    "lng": 98.83823,
+    "why": "same name, on Railay beach"
+   },
+   "GAIA Kitchen & Bar (Pakasai Resort)": {
+    "osm": "relation/19880706",
+    "lat": 8.0374,
+    "lng": 98.81934,
+    "why": "the hotel it is in"
+   },
+   "Hat Noppharat Thara–Mu Ko Phi Phi National Park": {
+    "osm": "relation/2969526",
+    "lat": 8.02472,
+    "lng": 98.8144,
+    "why": "the middle of the park, off the coast; boats leave from Ao Nang"
+   },
+   "Sri Trang (Phulay Bay)": {
+    "osm": "relation/19742125",
+    "lat": 8.08556,
+    "lng": 98.74419,
+    "why": "the hotel it is in"
+   }
+  },
+  "Koh Samui, Thailand": {
+   "HIP Restaurant": {
+    "osm": "node/1532948136",
+    "lat": 9.5316,
+    "lng": 100.06512,
+    "why": "the hotel it is in"
+   },
+   "Prego Italian Restaurant": {
+    "osm": "node/1669637940",
+    "lat": 9.5366,
+    "lng": 100.06863,
+    "why": "same name, on Chaweng Beach Road"
+   },
+   "Amaya Café": {
+    "osm": "node/1668192014",
+    "lat": 9.53692,
+    "lng": 100.06926,
+    "why": "the hotel it is in, under its old name"
+   },
+   "SALA Restaurant, Choengmon": {
+    "osm": "node/8132828569",
+    "lat": 9.57256,
+    "lng": 100.0801,
+    "why": "the hotel it is in"
+   },
+   "Vikasa Life Cafe": {
+    "osm": "node/6711582107",
+    "lat": 9.47749,
+    "lng": 100.06711,
+    "why": "the café at the retreat"
+   },
+   "STAR at Silavadee": {
+    "osm": "way/528060225",
+    "lat": 9.46788,
+    "lng": 100.07035,
+    "why": "the hotel it is in"
+   },
+   "The Height": {
+    "osm": "way/528060225",
+    "lat": 9.46788,
+    "lng": 100.07035,
+    "why": "the hotel it is in"
+   }
   }
  }
 }

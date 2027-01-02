@@ -1,0 +1,163 @@
+{
+ "city": "Udaipur, India",
+ "retrievedOn": "2027-01-02",
+ "attribution": "© OpenStreetMap contributors, ODbL 1.0",
+ "places": [
+  {
+   "id": "plc_guide_udaipur_city-palace-museum",
+   "name": "City Palace Museum",
+   "kind": "museum",
+   "address": "",
+   "url": "https://www.hrhhotels.com/city-palace-museum.php",
+   "checkedOn": "2026-11-20",
+   "lat": 24.57647,
+   "lng": 73.68358,
+   "osm": "node/936651777",
+   "basis": "confirmed by hand: the sight under its local or full name"
+  },
+  {
+   "id": "plc_guide_udaipur_crystal-gallery-fateh-prakash-palace",
+   "name": "Crystal Gallery (Fateh Prakash Palace)",
+   "kind": "museum",
+   "address": "Housed in the Fateh Prakash Palace, upper gallery of the Durbar Hall Sabhagaar, within the City Palace, Udaipur",
+   "url": "https://www.hrhhotels.com/crystal-gallery.php",
+   "checkedOn": "2026-11-20",
+   "lat": 24.57499,
+   "lng": 73.68344,
+   "osm": "node/7332544232",
+   "basis": "confirmed by hand: the palace it is in"
+  },
+  {
+   "id": "plc_guide_udaipur_vintage-and-classic-car-collection",
+   "name": "Vintage & Classic Car Collection",
+   "kind": "museum",
+   "address": "original former Mewar State Motor Garage",
+   "url": "https://www.hrhhotels.com/vintage-classic-car-collection.php",
+   "checkedOn": "2026-11-20",
+   "lat": 24.57605,
+   "lng": 73.69453,
+   "osm": "node/3898009271",
+   "basis": "confirmed by hand: the sight under its local or full name"
+  },
+  {
+   "id": "plc_guide_udaipur_jagmandir-island-palace-excursion",
+   "name": "Jagmandir Island Palace Excursion",
+   "kind": "scenic",
+   "address": "Pick-up and drop at Rameshwar Ghat",
+   "url": "https://www.hrhhotels.com/boat-charters.php",
+   "checkedOn": "2026-11-20",
+   "lat": 24.56748,
+   "lng": 73.67807,
+   "osm": "way/31827192",
+   "basis": "confirmed by hand: the island it goes to"
+  },
+  {
+   "id": "plc_guide_udaipur_bagore-ki-haveli-museum",
+   "name": "Bagore Ki Haveli Museum",
+   "kind": "museum",
+   "address": "Bagore Ki Haveli, Gangaur Ghat, Udaipur Rajasthan - 313001",
+   "url": "https://wzccindia.com/bagore-ki-haveli-museum-a-historical-place/",
+   "checkedOn": "2026-11-20",
+   "lat": 24.57974,
+   "lng": 73.6824,
+   "osm": "node/7332544542",
+   "basis": "confirmed by hand: the sight under its local or full name"
+  },
+  {
+   "id": "plc_guide_udaipur_paantya-shiv-niwas-palace",
+   "name": "Paantya (Shiv Niwas Palace)",
+   "kind": "meal",
+   "address": "",
+   "url": "https://www.hrhhotels.com/hotels/shiv_niwas_palace/drink-dine.php",
+   "checkedOn": "2026-11-20",
+   "lat": 24.57419,
+   "lng": 73.68353,
+   "osm": "relation/10910637",
+   "basis": "confirmed by hand: the hotel it is in"
+  },
+  {
+   "id": "plc_guide_udaipur_palki-khana-shiv-niwas-palace",
+   "name": "Palki Khana (Shiv Niwas Palace)",
+   "kind": "cafe",
+   "address": "",
+   "url": "https://www.hrhhotels.com/hotels/shiv_niwas_palace/drink-dine.php",
+   "checkedOn": "2026-11-20",
+   "lat": 24.57419,
+   "lng": 73.68353,
+   "osm": "relation/10910637",
+   "basis": "confirmed by hand: the hotel it is in"
+  },
+  {
+   "id": "plc_guide_udaipur_garden-restaurant-garden-hotel",
+   "name": "Garden Restaurant (Garden Hotel)",
+   "kind": "meal",
+   "address": "",
+   "url": "https://www.hrhhotels.com/hotels/garden_hotel/drink-dine.php",
+   "checkedOn": "2026-11-20",
+   "lat": 24.57582,
+   "lng": 73.69487,
+   "osm": "node/12424706202",
+   "basis": "confirmed by hand: the hotel it is in"
+  },
+  {
+   "id": "plc_guide_udaipur_sheesh-mahal-the-leela-palace-udaipur",
+   "name": "Sheesh Mahal (The Leela Palace Udaipur)",
+   "kind": "meal",
+   "address": "Lobby Level, The Leela Palace Udaipur, PO Box No. 125, Udaipur 313 001, Rajasthan, on Lake Pichola",
+   "url": "https://www.theleela.com/the-leela-palace-udaipur/restaurants/sheesh-mahal",
+   "checkedOn": "2026-11-20",
+   "lat": 24.57816,
+   "lng": 73.67722,
+   "osm": "node/746505802",
+   "basis": "confirmed by hand: the hotel it is in"
+  },
+  {
+   "id": "plc_guide_udaipur_the-library-bar-the-leela-palace-udaipur",
+   "name": "The Library Bar (The Leela Palace Udaipur)",
+   "kind": "bar",
+   "address": "Lobby Level, The Leela Palace Udaipur, PO Box No. 125, Udaipur 313 001, Rajasthan",
+   "url": "https://www.theleela.com/the-leela-palace-udaipur/restaurants/the-library-bar",
+   "checkedOn": "2026-11-20",
+   "lat": 24.57816,
+   "lng": 73.67722,
+   "osm": "node/746505802",
+   "basis": "confirmed by hand: the hotel it is in"
+  },
+  {
+   "id": "plc_guide_udaipur_ambrai",
+   "name": "Ambrai",
+   "kind": "meal",
+   "address": "Hanuman Ghat Road, Outside Chandpole, Ambamata, Udaipur, Rajasthan 313001",
+   "url": "https://www.amethaveliudaipur.com/dining",
+   "checkedOn": "2026-11-20",
+   "lat": 24.57816,
+   "lng": 73.68004,
+   "osm": "node/655410653",
+   "basis": "confirmed by hand: same name, at Hanuman Ghat"
+  },
+  {
+   "id": "plc_guide_udaipur_jharokha-jagat-niwas-palace",
+   "name": "Jharokha (Jagat Niwas Palace)",
+   "kind": "meal",
+   "address": "23-25 Lalghat, Udaipur, Rajasthan, 313001",
+   "url": "https://www.jagatcollection.com/dining",
+   "checkedOn": "2026-11-20",
+   "lat": 24.57841,
+   "lng": 73.68252,
+   "osm": "node/11535042641",
+   "basis": "confirmed by hand: the hotel it is in"
+  },
+  {
+   "id": "plc_guide_udaipur_chandani-jagat-niwas-palace",
+   "name": "Chandani (Jagat Niwas Palace)",
+   "kind": "meal",
+   "address": "23-25 Lalghat, Udaipur, Rajasthan, 313001",
+   "url": "https://www.jagatcollection.com/dining",
+   "checkedOn": "2026-11-20",
+   "lat": 24.57841,
+   "lng": 73.68252,
+   "osm": "node/11535042641",
+   "basis": "confirmed by hand: the hotel it is in"
+  }
+ ]
+}
